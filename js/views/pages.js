@@ -41,8 +41,37 @@ const CONTENT = {
     title: "Contact",
     html: `
       <p>For feedback, corrections, medical review requests or partnership:</p>
-      <p><strong>Email:</strong> Replace with your official contact email before going live.</p>
-      <p>Please do not send real patient identifiable information.</p>
+      <a class="list-item" href="https://wa.me/256707042220?text=Hello%20StudyHub%20Medical%20Uganda" target="_blank" rel="noopener noreferrer">
+        <div class="list-item__main">
+          <div class="list-item__icon">💬</div>
+          <div>
+            <div class="list-item__title">WhatsApp</div>
+            <div class="list-item__meta">+256 707 042 220</div>
+          </div>
+        </div>
+        <span>›</span>
+      </a>
+      <a class="list-item" href="tel:+256704115459">
+        <div class="list-item__main">
+          <div class="list-item__icon">📞</div>
+          <div>
+            <div class="list-item__title">Phone (call only)</div>
+            <div class="list-item__meta">+256 704 115 459</div>
+          </div>
+        </div>
+        <span>›</span>
+      </a>
+      <a class="list-item" href="mailto:mmuzafaru13@gmail.com">
+        <div class="list-item__main">
+          <div class="list-item__icon">✉️</div>
+          <div>
+            <div class="list-item__title">Email</div>
+            <div class="list-item__meta">mmuzafaru13@gmail.com</div>
+          </div>
+        </div>
+        <span>›</span>
+      </a>
+      <p class="muted mt-3" style="font-size:0.85rem;">Please do not send real patient identifiable information.</p>
     `
   }
 };

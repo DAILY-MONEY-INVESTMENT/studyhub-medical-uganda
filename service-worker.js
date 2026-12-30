@@ -1,10 +1,10 @@
-const CACHE = "studyhub-v1-phase7";
+const CACHE = "studyhub-v1-phase8-final";
 const SHELL = [
   "./", "./index.html", "./manifest.json",
   "./css/style.css", "./css/layout.css", "./css/components.css", "./css/dark-mode.css",
   "./js/app.js", "./js/router.js", "./js/theme.js", "./js/offline.js", "./js/ui.js",
   "./js/bookmarks.js", "./js/progress.js", "./js/calculators.js", "./js/quiz-engine.js",
-  "./js/search-index.js", "./js/ads.js",
+  "./js/search-index.js", "./js/ads.js", "./js/install-prompt.js", "./js/security.js",
   "./js/views/dashboard.js", "./js/views/library.js", "./js/views/quiz.js",
   "./js/views/calculators.js", "./js/views/pharmacology.js", "./js/views/cases.js",
   "./js/views/procedures.js", "./js/views/documentation.js", "./js/views/dictionary.js",

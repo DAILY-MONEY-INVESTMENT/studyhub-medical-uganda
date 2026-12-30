@@ -14,6 +14,8 @@ const SHELL = [
   "./data/pharmacology.json", "./data/procedures.json", "./data/cases.json",
   "./data/questions/bank.json",
   "./assets/images/logo.svg", "./assets/icons/favicon.svg",
+  "./assets/icons/icon-192.png",
+  "./assets/icons/icon-512.png",
   "./pages/about.html", "./pages/privacy.html", "./pages/disclaimer.html", "./pages/contact.html"
 ];
 

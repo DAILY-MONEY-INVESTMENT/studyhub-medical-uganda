@@ -1,22 +1,23 @@
 const KEY = "sh-program";
 
 export const PROGRAMS = [
-  { id: "nursing", name: "Nursing", icon: "🧑‍⚕️", desc: "Certificate, Diploma & BSc Nursing" },
-  { id: "midwifery", name: "Midwifery", icon: "🤱", desc: "Midwifery & Maternal Health" },
+  { id: "nursing", name: "Nursing", icon: "🧑‍⚕️", desc: "Certificate & Diploma in Nursing (UNMEB)" },
+  { id: "midwifery", name: "Midwifery", icon: "🤱", desc: "Certificate & Diploma in Midwifery (UNMEB)" },
   { id: "medicine", name: "Medicine", icon: "🩺", desc: "MBChB / Medical Student" },
-  { id: "clinical-medicine", name: "Clinical Medicine", icon: "💉", desc: "Clinical Officers" },
-  { id: "allied-health", name: "Allied Health", icon: "🧪", desc: "Lab, Pharmacy, Public Health" }
+  { id: "clinical-medicine", name: "Clinical Medicine", icon: "💉", desc: "Diploma in Clinical Medicine & Community Health" },
+  { id: "allied-health", name: "Allied Health", icon: "🧪", desc: "Lab, Pharmacy, Public Health, Nutrition" }
 ];
 
-// Category lists per program
+// Category mappings derived from UNMEB syllabus and Nurses Revision Uganda curricula
 const CATEGORY_MAP = {
   nursing: [
-    "nursing-fundamentals", "medical-surgical-nursing", "anatomy", "physiology",
-    "pathology", "pharmacology", "microbiology", "parasitology",
+    "nursing-fundamentals", "medical-surgical-nursing",
+    "anatomy", "physiology", "pathology", "pharmacology",
+    "microbiology", "parasitology",
     "internal-medicine", "surgery", "paediatrics", "obgyn",
     "community-health", "mental-health", "emergency", "mch",
     "clinical-procedures", "tropical-medicine", "infectious-diseases",
-    "nutrition", "ethics", "first-aid"
+    "nutrition", "ethics", "first-aid", "research"
   ],
   midwifery: [
     "midwifery", "obgyn", "mch", "nursing-fundamentals",
@@ -36,8 +37,7 @@ const CATEGORY_MAP = {
     "internal-medicine", "surgery", "paediatrics", "obgyn",
     "community-health", "mental-health", "emergency",
     "clinical-procedures", "tropical-medicine", "infectious-diseases",
-    "nutrition", "ethics", "first-aid", "mch",
-    "nursing-fundamentals", "medical-surgical-nursing"
+    "nutrition", "ethics", "first-aid", "mch", "research"
   ],
   "allied-health": [
     "anatomy", "physiology", "pathology", "pharmacology", "microbiology", "parasitology",
@@ -46,13 +46,28 @@ const CATEGORY_MAP = {
   ]
 };
 
-// Subject priorities per program (subjects to show first / emphasise)
+// Subjects prioritised per program (aligned to UNMEB paper structure)
 const SUBJECT_HIGHLIGHT = {
-  nursing: ["vital-signs", "infection-prevention", "nursing-process", "respiratory-nursing", "cardiovascular-nursing"],
-  midwifery: ["normal-labour", "postnatal-care", "antenatal-care", "obstetric-emergencies", "child-health"],
-  medicine: ["cardiovascular-medicine", "respiratory-medicine", "endocrine", "general-surgery", "obstetric-emergencies"],
-  "clinical-medicine": ["cardiovascular-medicine", "respiratory-medicine", "common-childhood-illnesses", "obstetric-emergencies", "basic-procedures"],
-  "allied-health": ["cell-physiology", "bacteriology", "malnutrition", "research-methods", "principles"]
+  nursing: [
+    "vital-signs", "infection-prevention", "nursing-process",
+    "respiratory-nursing", "cardiovascular-nursing"
+  ],
+  midwifery: [
+    "normal-labour", "postnatal-care", "antenatal-care",
+    "obstetric-emergencies", "child-health"
+  ],
+  medicine: [
+    "cardiovascular-medicine", "respiratory-medicine", "endocrine",
+    "general-surgery", "obstetric-emergencies"
+  ],
+  "clinical-medicine": [
+    "cardiovascular-medicine", "respiratory-medicine",
+    "common-childhood-illnesses", "obstetric-emergencies", "basic-procedures"
+  ],
+  "allied-health": [
+    "cell-physiology", "bacteriology", "malnutrition",
+    "research-methods", "principles"
+  ]
 };
 
 export const Program = {

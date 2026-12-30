@@ -1,0 +1,10 @@
+[data-theme="dark"] {
+  --bg: #07182B; --surface: #0E2438; --surface-alt: #132C44;
+  --text: #E6F0FA; --text-muted: #9FB3C8; --border: #1F3A55;
+  --light-blue: #16324C;
+}
+[data-theme="dark"] body { background: var(--bg); color: var(--text); }
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3 { color: #E6F0FA; }
+[data-theme="dark"] .list-item__title { color: #E6F0FA; }
+[data-theme="dark"] .stat-value { color: #E6F0FA; }
+[data-theme="dark"] .bottom-nav { background: var(--surface); border-color: var(--border); }

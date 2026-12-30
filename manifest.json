@@ -1,0 +1,13 @@
+{
+  "name": "StudyHub Medical Uganda",
+  "short_name": "StudyHub UG",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0A2540",
+  "icons": [
+    { "src": "./assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

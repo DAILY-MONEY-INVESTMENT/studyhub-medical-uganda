@@ -1,0 +1,296 @@
+[
+  {
+    "id": "malaria-adult",
+    "title": "Adult with Fever — Suspected Malaria",
+    "category": "Tropical Medicine",
+    "difficulty": "medium",
+    "presentation": "A 28-year-old man from a rural district presents with 3 days of fever, chills, headache, and body aches. He reports no vomiting, no convulsions, and is able to drink. Temperature is 38.6 °C.",
+    "steps": [
+      {
+        "prompt": "What is your first assessment priority?",
+        "options": [
+          "Immediately give IV artesunate",
+          "Assess for danger signs and perform a malaria rapid diagnostic test (mRDT)",
+          "Discharge with paracetamol",
+          "Wait for laboratory results before any assessment"
+        ],
+        "correct": 1,
+        "explanation": "Assess for danger signs (convulsions, altered consciousness, respiratory distress) and confirm malaria with mRDT or blood smear before treatment."
+      },
+      {
+        "prompt": "The mRDT is positive, and there are no danger signs. What is the best next step?",
+        "options": [
+          "Give artemisinin-based combination therapy (ACT) per national guidelines and advise follow-up",
+          "Admit for IV quinine",
+          "Give antibiotics only",
+          "No treatment needed"
+        ],
+        "correct": 0,
+        "explanation": "Uncomplicated malaria is treated with an ACT per Uganda Clinical Guidelines. Advise completion of treatment and return if danger signs appear."
+      },
+      {
+        "prompt": "What key nursing education should be given before discharge?",
+        "options": [
+          "Only take medicine when fever returns",
+          "Complete full ACT course, use insecticide-treated nets, and return if danger signs appear",
+          "Stop treatment once fever settles",
+          "Avoid all fluids"
+        ],
+        "correct": 1,
+        "explanation": "Emphasise completing the full course, ITN use, and danger signs requiring urgent return."
+      }
+    ]
+  },
+  {
+    "id": "child-pneumonia",
+    "title": "Child with Cough and Fast Breathing",
+    "category": "Paediatrics",
+    "difficulty": "medium",
+    "presentation": "A 2-year-old child presents with cough and fever for 2 days. Respiratory rate is 52 breaths/min. There is chest indrawing. The child is able to drink.",
+    "steps": [
+      {
+        "prompt": "According to IMCI, how is this child classified?",
+        "options": [
+          "No pneumonia — simple cough",
+          "Pneumonia",
+          "Severe pneumonia or very severe disease",
+          "Asthma"
+        ],
+        "correct": 2,
+        "explanation": "Fast breathing plus chest indrawing indicates severe pneumonia according to IMCI. Refer urgently for injectable antibiotics and oxygen."
+      },
+      {
+        "prompt": "What is the immediate management priority?",
+        "options": [
+          "Send home with oral antibiotics",
+          "Give first dose of appropriate antibiotic, oxygen if available, and refer urgently",
+          "Wait for chest X-ray before treatment",
+          "Give cough syrup only"
+        ],
+        "correct": 1,
+        "explanation": "IMCI requires urgent referral with a first dose of injectable antibiotic, oxygen if needed, and supportive care."
+      },
+      {
+        "prompt": "Which danger sign should you teach the mother to watch for?",
+        "options": [
+          "Mild runny nose",
+          "Inability to drink, worsening breathing, or convulsions",
+          "Occasional sneezing",
+          "Mild tiredness"
+        ],
+        "correct": 1,
+        "explanation": "Teach caregivers to return urgently if the child cannot drink, breathes faster/worse, or has convulsions."
+      }
+    ]
+  },
+  {
+    "id": "preeclampsia",
+    "title": "Pregnant Woman with Severe Headache",
+    "category": "Obstetrics",
+    "difficulty": "hard",
+    "presentation": "A 32-year-old woman at 36 weeks gestation presents with severe headache, blurred vision, and swelling of the face and hands. Blood pressure is 168/112 mmHg. Urine dipstick shows proteinuria.",
+    "steps": [
+      {
+        "prompt": "What is the most likely diagnosis?",
+        "options": [
+          "Gestational hypertension without proteinuria",
+          "Severe pre-eclampsia",
+          "Normal pregnancy changes",
+          "Chronic hypertension only"
+        ],
+        "correct": 1,
+        "explanation": "Hypertension plus proteinuria and symptoms (headache, visual disturbance) after 20 weeks indicate severe pre-eclampsia."
+      },
+      {
+        "prompt": "What is the immediate management priority?",
+        "options": [
+          "Discharge home for rest",
+          "Admit, monitor BP, give antihypertensive/magnesium sulphate per protocol, and plan delivery",
+          "Only give painkillers",
+          "Wait until labour starts spontaneously"
+        ],
+        "correct": 1,
+        "explanation": "Severe pre-eclampsia requires admission, close monitoring, antihypertensives and magnesium sulphate per protocol, and timely delivery."
+      },
+      {
+        "prompt": "Which complication should be watched for closely?",
+        "options": [
+          "Eclampsia (convulsions)",
+          "Common cold",
+          "Dental caries",
+          "Anaemia only"
+        ],
+        "correct": 0,
+        "explanation": "Severe pre-eclampsia can progress to eclampsia (convulsions), which is life-threatening for mother and baby."
+      }
+    ]
+  },
+  {
+    "id": "dehydration-child",
+    "title": "Child with Acute Diarrhoea",
+    "category": "Paediatrics",
+    "difficulty": "medium",
+    "presentation": "An 18-month-old child has had watery diarrhoea for 2 days and vomiting twice. The child is restless, has sunken eyes, drinks eagerly, and skin pinch is slow.",
+    "steps": [
+      {
+        "prompt": "Classify the dehydration status.",
+        "options": [
+          "No dehydration",
+          "Some dehydration",
+          "Severe dehydration",
+          "Overhydration"
+        ],
+        "correct": 1,
+        "explanation": "Restlessness, sunken eyes, eager drinking, and slow skin pinch indicate some dehydration per IMCI."
+      },
+      {
+        "prompt": "What is the first-line treatment?",
+        "options": [
+          "IV fluids immediately",
+          "Oral rehydration salts (ORS) and zinc per IMCI",
+          "Antibiotics for all children",
+          "Anti-diarrhoeal medication"
+        ],
+        "correct": 1,
+        "explanation": "Some dehydration is treated with ORS and zinc. IV fluids are reserved for severe dehydration."
+      },
+      {
+        "prompt": "Which sign would indicate progression to severe dehydration?",
+        "options": [
+          "Drinking normally",
+          "Lethargy, very sunken eyes, skin pinch very slow, unable to drink",
+          "Mild thirst",
+          "Moist mucous membranes"
+        ],
+        "correct": 1,
+        "explanation": "Lethargy, very slow skin pinch, sunken eyes, and inability to drink indicate severe dehydration requiring urgent IV fluids."
+      }
+    ]
+  },
+  {
+    "id": "diabetes-adult",
+    "title": "Adult with Polyuria and Weight Loss",
+    "category": "Internal Medicine",
+    "difficulty": "medium",
+    "presentation": "A 45-year-old man presents with increased thirst, frequent urination, and weight loss over 2 months. Random blood glucose is 14 mmol/L. He has no acute symptoms.",
+    "steps": [
+      {
+        "prompt": "What is the most likely diagnosis?",
+        "options": [
+          "Diabetes mellitus",
+          "Malaria",
+          "Hypertension",
+          "Anaemia"
+        ],
+        "correct": 0,
+        "explanation": "Polyuria, polydipsia, weight loss, and hyperglycaemia suggest diabetes mellitus."
+      },
+      {
+        "prompt": "What is the best next step?",
+        "options": [
+          "Start insulin immediately without further assessment",
+          "Confirm with fasting glucose or HbA1c, assess complications, and start management per guidelines",
+          "Ignore and reassure",
+          "Give only antibiotics"
+        ],
+        "correct": 1,
+        "explanation": "Confirm diagnosis, assess for complications, and initiate management per national guidelines."
+      },
+      {
+        "prompt": "Which nursing education is most important?",
+        "options": [
+          "Stop medication when feeling well",
+          "Diet, exercise, medication adherence, foot care, and recognising hypoglycaemia",
+          "Avoid all carbohydrates completely",
+          "Only check glucose when very ill"
+        ],
+        "correct": 1,
+        "explanation": "Comprehensive education includes lifestyle, adherence, foot care, and recognition of hypoglycaemia."
+      }
+    ]
+  },
+  {
+    "id": "pph-emergency",
+    "title": "Postpartum Haemorrhage",
+    "category": "Obstetrics",
+    "difficulty": "hard",
+    "presentation": "A woman who delivered 30 minutes ago has heavy vaginal bleeding. The uterus is soft and boggy. Pulse is 118/min, blood pressure 88/56 mmHg. She looks pale.",
+    "steps": [
+      {
+        "prompt": "What is the most likely cause?",
+        "options": [
+          "Uterine atony",
+          "Retained placenta",
+          "Genital tract trauma",
+          "Coagulopathy"
+        ],
+        "correct": 0,
+        "explanation": "A soft, boggy uterus after delivery is classic for uterine atony, the most common cause of PPH."
+      },
+      {
+        "prompt": "What is the immediate management?",
+        "options": [
+          "Call for help, ABC, uterine massage, uterotonics, IV fluids/blood, monitor vitals",
+          "Send home for observation",
+          "Wait for bleeding to stop on its own",
+          "Give oral iron only"
+        ],
+        "correct": 0,
+        "explanation": "PPH is an emergency. Call for help, assess ABC, massage uterus, give uterotonics per protocol, secure IV access, and prepare blood."
+      },
+      {
+        "prompt": "Which sign indicates worsening shock?",
+        "options": [
+          "Rising blood pressure",
+          "Persistent tachycardia, falling BP, altered consciousness, reduced urine output",
+          "Warm dry skin",
+          "Normal mental state"
+        ],
+        "correct": 1,
+        "explanation": "Worsening shock shows persistent tachycardia, falling BP, altered consciousness, and reduced urine output."
+      }
+    ]
+  },
+  {
+    "id": "gastroenteritis-adult",
+    "title": "Adult with Acute Gastroenteritis",
+    "category": "Internal Medicine",
+    "difficulty": "easy",
+    "presentation": "A 30-year-old woman presents with 2 days of vomiting and watery diarrhoea. She is thirsty, has dry mucous membranes, and passes small amounts of urine. BP is 100/70 mmHg, pulse 98/min.",
+    "steps": [
+      {
+        "prompt": "What is the priority assessment?",
+        "options": [
+          "Assess hydration status and vital signs",
+          "Start antibiotics immediately",
+          "Give antiemetics and discharge",
+          "Ignore symptoms"
+        ],
+        "correct": 0,
+        "explanation": "Assess hydration status, vital signs, and ability to tolerate oral fluids before deciding management."
+      },
+      {
+        "prompt": "What is the first-line management for mild-moderate dehydration?",
+        "options": [
+          "IV fluids for all patients",
+          "Oral rehydration solution and monitoring",
+          "Antibiotics for all",
+          "Anti-diarrhoeals"
+        ],
+        "correct": 1,
+        "explanation": "ORS is first-line for mild-moderate dehydration in adults who can tolerate oral fluids."
+      },
+      {
+        "prompt": "Which sign indicates the need for IV fluids?",
+        "options": [
+          "Mild thirst",
+          "Severe dehydration, persistent vomiting, or inability to tolerate oral fluids",
+          "Mild tiredness",
+          "Dry mouth only"
+        ],
+        "correct": 1,
+        "explanation": "Severe dehydration, persistent vomiting, or inability to tolerate oral fluids requires IV rehydration."
+      }
+    ]
+  }
+]

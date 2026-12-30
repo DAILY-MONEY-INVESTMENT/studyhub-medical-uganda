@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://studyhub-medical-uganda.example/sitemap.xml

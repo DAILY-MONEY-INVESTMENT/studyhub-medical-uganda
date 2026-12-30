@@ -1,0 +1,134 @@
+{
+  "malaria": {
+    "id": "malaria",
+    "category": "tropical-medicine",
+    "subject": "vector-borne",
+    "title": "Malaria",
+    "review_status": "needs-medical-review",
+    "reference": "Uganda Clinical Guidelines; WHO Malaria Guidelines",
+    "sections": {
+      "definition": "Malaria is a life-threatening parasitic disease caused by Plasmodium species and transmitted by infected female Anopheles mosquitoes.",
+      "causes": "Plasmodium falciparum (most severe in Uganda), P. vivax, P. ovale, P. malariae, P. knowlesi.",
+      "risk_factors": ["Living in endemic areas", "Children under 5", "Pregnancy", "Low immunity", "Travel to endemic zones"],
+      "pathophysiology": "Parasites multiply in the liver then invade red blood cells, causing haemolysis, cytoadherence and microvascular obstruction.",
+      "clinical_manifestations": ["Fever", "Chills and rigors", "Headache", "Malaise", "Vomiting", "Anaemia", "Jaundice in severe cases"],
+      "investigations": ["Malaria rapid diagnostic test (mRDT)", "Blood smear for parasites", "Full blood count", "Renal and liver function in severe disease"],
+      "management_principles": "Confirm diagnosis; treat uncomplicated malaria with recommended artemisinin-based combination therapy per current national guidelines; manage severe malaria as an emergency with parenteral therapy and supportive care.",
+      "nursing_management": ["Monitor temperature", "Encourage fluids", "Observe for danger signs", "Administer prescribed antimalarials", "Provide health education on prevention"],
+      "complications": ["Severe anaemia", "Cerebral malaria", "Acute kidney injury", "Hypoglycaemia", "Pulmonary oedema"],
+      "prevention": ["Sleep under insecticide-treated nets", "Indoor residual spraying", "Prompt diagnosis and treatment", "Intermittent preventive treatment in pregnancy"],
+      "patient_education": "Explain the importance of completing treatment, using ITNs, and returning early if danger signs appear.",
+      "exam_points": "Know danger signs of severe malaria, first-line treatment per Uganda Clinical Guidelines, and preventive measures."
+    }
+  },
+  "hypertension": {
+    "id": "hypertension",
+    "category": "internal-medicine",
+    "subject": "cardiovascular-medicine",
+    "title": "Hypertension",
+    "review_status": "needs-medical-review",
+    "reference": "Uganda Clinical Guidelines; WHO Hypertension Guidelines",
+    "sections": {
+      "definition": "Hypertension is persistently elevated arterial blood pressure, generally defined as systolic ≥140 mmHg and/or diastolic ≥90 mmHg on repeated measurements.",
+      "causes": "Mostly primary (essential) hypertension; secondary causes include renal disease, endocrine disorders and pregnancy-related conditions.",
+      "risk_factors": ["Age", "Family history", "Obesity", "High salt intake", "Physical inactivity", "Alcohol", "Diabetes"],
+      "pathophysiology": "Complex interaction of genetic, environmental and neurohormonal factors affecting cardiac output and peripheral resistance.",
+      "clinical_manifestations": "Often asymptomatic; may present with headache, dizziness, visual disturbance, or complications.",
+      "investigations": ["Repeated BP measurement", "Urinalysis", "Blood glucose", "Renal function", "ECG where indicated"],
+      "management_principles": "Lifestyle modification plus pharmacotherapy per national guidelines; manage complications and refer when needed.",
+      "nursing_management": ["Accurate BP measurement", "Medication adherence support", "Lifestyle counselling", "Monitor for complications"],
+      "complications": ["Stroke", "Heart failure", "Chronic kidney disease", "Retinopathy", "Myocardial infarction"],
+      "prevention": ["Reduce salt", "Healthy diet", "Regular exercise", "Avoid smoking and excess alcohol"],
+      "patient_education": "Explain lifelong control, medication adherence, and warning signs of complications.",
+      "exam_points": "Know diagnostic thresholds, risk factors, target organ damage and first-line management."
+    }
+  },
+  "pneumonia": {
+    "id": "pneumonia",
+    "category": "internal-medicine",
+    "subject": "respiratory-medicine",
+    "title": "Pneumonia",
+    "review_status": "needs-medical-review",
+    "reference": "Uganda Clinical Guidelines; WHO IMCI",
+    "sections": {
+      "definition": "Pneumonia is infection of the lung parenchyma causing inflammation and fluid accumulation in alveoli.",
+      "causes": "Bacteria (e.g., Streptococcus pneumoniae), viruses, fungi; aspiration.",
+      "risk_factors": ["Young children", "Elderly", "Smoking", "Chronic lung disease", "Malnutrition", "HIV"],
+      "pathophysiology": "Pathogens reach alveoli, trigger inflammation and exudate, impairing gas exchange.",
+      "clinical_manifestations": ["Cough", "Fever", "Chest pain", "Tachypnoea", "Difficulty breathing", "Crepitations on auscultation"],
+      "investigations": ["Clinical assessment", "Chest X-ray where available", "Sputum/blood tests as indicated", "Oxygen saturation"],
+      "management_principles": "Assess severity; antibiotics per guidelines; oxygen and supportive care; refer severe cases.",
+      "nursing_management": ["Monitor vital signs", "Position for comfort", "Encourage fluids", "Administer prescribed antibiotics", "Chest physiotherapy if indicated"],
+      "complications": ["Pleural effusion", "Empyema", "Respiratory failure", "Sepsis"],
+      "prevention": ["Pneumococcal vaccination", "Hand hygiene", "Avoid smoking", "Good nutrition"],
+      "patient_education": "Complete antibiotics, return if breathing worsens, avoid smoking.",
+      "exam_points": "Know signs of severe pneumonia and criteria for referral."
+    }
+  },
+  "postpartum-haemorrhage": {
+    "id": "postpartum-haemorrhage",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "title": "Postpartum Haemorrhage (PPH)",
+    "review_status": "needs-medical-review",
+    "reference": "Uganda Clinical Guidelines; WHO PPH Recommendations",
+    "sections": {
+      "definition": "PPH is excessive bleeding after childbirth, commonly defined as blood loss ≥500 mL after vaginal birth or ≥1000 mL after caesarean section, or any bleeding causing haemodynamic instability.",
+      "causes": "The 4 Ts: Tone (uterine atony), Trauma, Tissue (retained placenta), Thrombin (coagulopathy).",
+      "risk_factors": ["Prolonged labour", "Multiple pregnancy", "Grand multiparity", "Previous PPH", "Anaemia", "Placenta praevia"],
+      "pathophysiology": "Failure of uterine contraction or genital tract trauma leads to uncontrolled bleeding and shock.",
+      "clinical_manifestations": ["Heavy vaginal bleeding", "Tachycardia", "Hypotension", "Pallor", "Altered consciousness"],
+      "investigations": ["Clinical assessment", "Haemoglobin", "Blood grouping and cross-match", "Coagulation profile"],
+      "management_principles": "Call for help; ABC; uterine massage; uterotonics per protocol; IV fluids/blood; identify and treat cause; escalate to surgery if needed.",
+      "nursing_management": ["Monitor vital signs and lochia", "Fundal massage", "Maintain IV access", "Keep patient warm", "Prepare for referral"],
+      "complications": ["Shock", "Acute kidney injury", "Disseminated intravascular coagulation", "Death"],
+      "prevention": ["Active management of third stage of labour", "Antenatal anaemia correction", "Skilled birth attendance"],
+      "patient_education": "Explain danger signs and importance of postnatal review.",
+      "exam_points": "Know the 4 Ts, initial resuscitation steps, and uterotonics used per guidelines."
+    }
+  },
+  "diabetes-mellitus": {
+    "id": "diabetes-mellitus",
+    "category": "internal-medicine",
+    "subject": "endocrine",
+    "title": "Diabetes Mellitus",
+    "review_status": "needs-medical-review",
+    "reference": "Uganda Clinical Guidelines; WHO Diabetes Guidelines",
+    "sections": {
+      "definition": "Diabetes mellitus is a group of metabolic disorders characterised by chronic hyperglycaemia due to defects in insulin secretion, insulin action, or both.",
+      "causes": "Type 1 (autoimmune), Type 2 (insulin resistance), gestational, and secondary causes.",
+      "risk_factors": ["Family history", "Obesity", "Physical inactivity", "Age", "Gestational diabetes history"],
+      "pathophysiology": "Impaired insulin signalling leads to hyperglycaemia; chronic complications arise from microvascular and macrovascular damage.",
+      "clinical_manifestations": ["Polyuria", "Polydipsia", "Polyphagia", "Weight loss", "Fatigue", "Recurrent infections"],
+      "investigations": ["Fasting blood glucose", "HbA1c", "Urinalysis", "Renal function", "Lipid profile"],
+      "management_principles": "Lifestyle modification, oral hypoglycaemics and/or insulin per guidelines, monitoring and complication screening.",
+      "nursing_management": ["Blood glucose monitoring", "Foot care education", "Insulin administration technique", "Diet counselling"],
+      "complications": ["Diabetic ketoacidosis", "Hypoglycaemia", "Retinopathy", "Nephropathy", "Neuropathy", "Foot ulcers"],
+      "prevention": ["Healthy lifestyle", "Weight control", "Screening in at-risk groups"],
+      "patient_education": "Teach self-monitoring, medication adherence, foot care and recognition of hypoglycaemia.",
+      "exam_points": "Differentiate Type 1 and Type 2; know diagnostic criteria and management principles."
+    }
+  },
+  "wound-dressing": {
+    "id": "wound-dressing",
+    "category": "clinical-procedures",
+    "subject": "basic-procedures",
+    "title": "Wound Dressing",
+    "review_status": "needs-medical-review",
+    "reference": "Uganda Clinical Guidelines; institutional IPC protocols",
+    "sections": {
+      "definition": "Wound dressing is a clinical procedure to clean, protect and promote healing of a wound.",
+      "causes": "N/A (procedure)",
+      "risk_factors": ["Infection", "Poor technique", "Immunosuppression", "Malnutrition"],
+      "pathophysiology": "Dressing supports healing by maintaining a clean environment and preventing infection.",
+      "clinical_manifestations": "Assess wound size, depth, exudate, edges and signs of infection.",
+      "investigations": ["Wound swab if infection suspected"],
+      "management_principles": "Aseptic technique, appropriate dressing selection, regular review, analgesia before procedure.",
+      "nursing_management": ["Prepare trolley", "Explain procedure", "Perform hand hygiene", "Use aseptic non-touch technique", "Document wound findings"],
+      "complications": ["Wound infection", "Delayed healing", "Pain", "Bleeding"],
+      "prevention": ["Hand hygiene", "Aseptic technique", "Adequate nutrition"],
+      "patient_education": "Keep dressing dry, report signs of infection.",
+      "exam_points": "Know sterile vs clean technique and steps of dressing."
+    }
+  }
+}

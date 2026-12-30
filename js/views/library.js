@@ -1,0 +1,174 @@
+import { el } from "../ui.js";
+import { Bookmarks } from "../bookmarks.js";
+import { Progress } from "../progress.js";
+
+async function loadJSON(path) {
+  const res = await fetch(path);
+  return res.json();
+}
+
+export async function renderLibrary() {
+  const wrap = el("div");
+  const cats = await loadJSON("./data/categories.json");
+  const progress = Progress.get();
+  const bookmarks = Bookmarks.getAll();
+
+  wrap.innerHTML = `
+    <h1>Medical Library</h1>
+    <div class="search-box">
+      <input id="lib-search" type="search" placeholder="Search categories, subjects, topics..." />
+    </div>
+    <div class="pill-row" id="cat-pills"></div>
+    <div id="lib-list" class="mt-4"></div>
+  `;
+
+  const listEl = wrap.querySelector("#lib-list");
+  const pillsEl = wrap.querySelector("#cat-pills");
+  const searchEl = wrap.querySelector("#lib-search");
+
+  const renderList = (items) => {
+    listEl.innerHTML = "";
+    if (!items.length) {
+      listEl.innerHTML = `<div class="card"><p class="muted">No categories match your search.</p></div>`;
+      return;
+    }
+    items.forEach(c => {
+      const a = el("a", "list-item");
+      a.href = `#/library/${c.id}`;
+      a.innerHTML = `
+        <div class="list-item__main">
+          <div class="list-item__icon">${c.icon}</div>
+          <div>
+            <div class="list-item__title">${c.name}</div>
+            <div class="list-item__meta">${c.desc || "Open category"}</div>
+          </div>
+        </div>
+        <span>›</span>`;
+      listEl.appendChild(a);
+    });
+  };
+
+  renderList(cats);
+
+  searchEl.addEventListener("input", () => {
+    const q = searchEl.value.trim().toLowerCase();
+    renderList(cats.filter(c => c.name.toLowerCase().includes(q) || (c.desc || "").toLowerCase().includes(q)));
+  });
+
+  // Quick access pills for bookmarked/recent (foundation)
+  if (bookmarks.length || progress.recentTopics.length) {
+    pillsEl.innerHTML = `<span class="muted" style="font-size:0.8rem;">Bookmarks: ${bookmarks.length} · Recent: ${progress.recentTopics.length}</span>`;
+  }
+
+  return wrap;
+}
+
+export async function renderCategory(categoryId) {
+  const wrap = el("div");
+  const cats = await loadJSON("./data/categories.json");
+  const cat = cats.find(c => c.id === categoryId);
+  if (!cat) {
+    wrap.innerHTML = `<a class="back-link" href="#/library">‹ Back to Library</a><div class="card"><p>Category not found.</p></div>`;
+    return wrap;
+  }
+  const subjectsData = await loadJSON("./data/subjects.json");
+  const subjects = subjectsData[categoryId] || [];
+
+  wrap.innerHTML = `
+    <a class="back-link" href="#/library">‹ Back to Library</a>
+    <h1>${cat.icon} ${cat.name}</h1>
+    <p class="muted">${cat.desc || ""}</p>
+    <div class="disclaimer-box">Educational content only. Always verify against current Uganda Clinical Guidelines and institutional protocols.</div>
+    <div id="subjects-list"></div>
+  `;
+  const list = wrap.querySelector("#subjects-list");
+  if (!subjects.length) {
+    list.innerHTML = `<div class="card"><p class="muted">Subjects for this category will be added in the next content phases.</p></div>`;
+  } else {
+    subjects.forEach(s => {
+      const div = document.createElement("div");
+      div.className = "card";
+      div.innerHTML = `<h3>${s.name}</h3>`;
+      const topicRow = document.createElement("div");
+      topicRow.className = "pill-row";
+      (s.topics || []).forEach(t => {
+        const a = document.createElement("a");
+        a.className = "pill";
+        a.href = `#/topic/${t}`;
+        a.textContent = t.replace(/-/g, " ").replace(/\b\w/g, ch => ch.toUpperCase());
+        topicRow.appendChild(a);
+      });
+      div.appendChild(topicRow);
+      list.appendChild(div);
+    });
+  }
+  return wrap;
+}
+
+export async function renderTopic(topicId) {
+  const wrap = el("div");
+  const topics = await loadJSON("./data/topics.json");
+  const t = topics[topicId];
+  if (!t) {
+    wrap.innerHTML = `<a class="back-link" href="#/library">‹ Back</a><div class="card"><h2>Topic not yet available</h2><p class="muted">This topic will be populated in upcoming content phases.</p></div>`;
+    return wrap;
+  }
+  Progress.recordTopicView(topicId);
+
+  const sections = t.sections || {};
+  const labels = {
+    definition: "Definition",
+    causes: "Causes",
+    risk_factors: "Risk Factors",
+    pathophysiology: "Pathophysiology",
+    clinical_manifestations: "Clinical Manifestations",
+    investigations: "Investigations",
+    management_principles: "Management Principles",
+    nursing_management: "Nursing Management",
+    complications: "Complications",
+    prevention: "Prevention",
+    patient_education: "Patient Education",
+    exam_points: "Examination Points"
+  };
+
+  const isBookmarked = Bookmarks.isBookmarked(topicId);
+
+  wrap.innerHTML = `
+    <a class="back-link" href="#/library/${t.category}">‹ Back to ${t.category.replace(/-/g, " ")}</a>
+    <div class="flex justify-between items-center" style="margin-bottom:10px;">
+      <h1 style="margin:0;">${t.title}</h1>
+      <button id="bm-btn" class="btn btn--secondary btn--sm">${isBookmarked ? "★ Saved" : "☆ Save"}</button>
+    </div>
+    <div class="disclaimer-box">
+      <strong>Review status:</strong> ${t.review_status || "draft"} · <strong>Reference:</strong> ${t.reference || "Pending verification"}
+    </div>
+    <div id="topic-sections"></div>
+  `;
+
+  const sectionsEl = wrap.querySelector("#topic-sections");
+  Object.keys(labels).forEach(key => {
+    const val = sections[key];
+    if (!val) return;
+    const sec = document.createElement("div");
+    sec.className = "topic-section";
+    sec.innerHTML = `<h3>${labels[key]}</h3>`;
+    if (Array.isArray(val)) {
+      const ul = document.createElement("ul");
+      val.forEach(item => { const li = document.createElement("li"); li.textContent = item; ul.appendChild(li); });
+      sec.appendChild(ul);
+    } else {
+      const p = document.createElement("p");
+      p.textContent = val;
+      sec.appendChild(p);
+    }
+    sectionsEl.appendChild(sec);
+  });
+
+  const bmBtn = wrap.querySelector("#bm-btn");
+  bmBtn.addEventListener("click", () => {
+    const now = Bookmarks.toggle(topicId);
+    bmBtn.textContent = now ? "★ Saved" : "☆ Save";
+  });
+
+  return wrap;
+}

@@ -1,0 +1,85 @@
+{
+  "anatomy": [
+    { "id": "cell-tissues", "name": "Cells & Tissues", "topics": ["cell-structure", "epithelial-tissue", "connective-tissue"] },
+    { "id": "skeletal-system", "name": "Skeletal System", "topics": ["bone-structure", "skull", "vertebral-column"] },
+    { "id": "cardiovascular-anatomy", "name": "Cardiovascular Anatomy", "topics": ["heart-structure", "blood-vessels", "circulation"] }
+  ],
+  "physiology": [
+    { "id": "cell-physiology", "name": "Cell Physiology", "topics": ["homeostasis", "transport-across-membranes"] },
+    { "id": "cardiovascular-physiology", "name": "Cardiovascular Physiology", "topics": ["cardiac-cycle", "blood-pressure-regulation"] }
+  ],
+  "pathology": [
+    { "id": "cell-injury", "name": "Cell Injury & Death", "topics": ["cell-injury", "necrosis-apoptosis"] },
+    { "id": "inflammation", "name": "Inflammation & Repair", "topics": ["acute-inflammation", "chronic-inflammation", "wound-healing"] }
+  ],
+  "pharmacology": [
+    { "id": "general-pharmacology", "name": "General Pharmacology", "topics": ["pharmacokinetics", "pharmacodynamics", "drug-administration-routes"] }
+  ],
+  "microbiology": [
+    { "id": "bacteriology", "name": "Bacteriology", "topics": ["gram-positive-bacteria", "gram-negative-bacteria"] }
+  ],
+  "parasitology": [
+    { "id": "protozoa", "name": "Protozoa", "topics": ["malaria-parasite", "amoebiasis"] }
+  ],
+  "internal-medicine": [
+    { "id": "cardiovascular-medicine", "name": "Cardiovascular Medicine", "topics": ["hypertension", "heart-failure"] },
+    { "id": "respiratory-medicine", "name": "Respiratory Medicine", "topics": ["pneumonia", "asthma"] },
+    { "id": "endocrine", "name": "Endocrine Disorders", "topics": ["diabetes-mellitus"] }
+  ],
+  "surgery": [
+    { "id": "general-surgery", "name": "General Surgery", "topics": ["wound-management", "surgical-site-infection"] }
+  ],
+  "paediatrics": [
+    { "id": "common-childhood-illnesses", "name": "Common Childhood Illnesses", "topics": ["paediatric-pneumonia", "diarrhoea-dehydration", "malaria-in-children"] }
+  ],
+  "obgyn": [
+    { "id": "antenatal-care", "name": "Antenatal Care", "topics": ["antenatal-visits", "danger-signs-pregnancy"] },
+    { "id": "obstetric-emergencies", "name": "Obstetric Emergencies", "topics": ["postpartum-haemorrhage", "preeclampsia-eclampsia"] }
+  ],
+  "community-health": [
+    { "id": "primary-health-care", "name": "Primary Health Care", "topics": ["phc-principles", "immunisation"] }
+  ],
+  "mental-health": [
+    { "id": "common-mental-disorders", "name": "Common Mental Disorders", "topics": ["depression", "anxiety-disorders"] }
+  ],
+  "emergency": [
+    { "id": "resuscitation", "name": "Resuscitation", "topics": ["basic-life-support", "shock-management"] }
+  ],
+  "nursing-fundamentals": [
+    { "id": "vital-signs", "name": "Vital Signs", "topics": ["temperature", "pulse", "respiration", "blood-pressure"] },
+    { "id": "infection-prevention", "name": "Infection Prevention", "topics": ["hand-hygiene", "aseptic-technique"] },
+    { "id": "nursing-process", "name": "Nursing Process", "topics": ["assessment", "nursing-diagnosis", "planning", "implementation", "evaluation"] }
+  ],
+  "medical-surgical-nursing": [
+    { "id": "respiratory-nursing", "name": "Respiratory Nursing", "topics": ["pneumonia-nursing-care", "oxygen-therapy"] },
+    { "id": "cardiovascular-nursing", "name": "Cardiovascular Nursing", "topics": ["heart-failure-nursing-care"] }
+  ],
+  "mch": [
+    { "id": "child-health", "name": "Child Health", "topics": ["growth-monitoring", "immunisation-schedule"] }
+  ],
+  "midwifery": [
+    { "id": "normal-labour", "name": "Normal Labour", "topics": ["stages-of-labour", "partograph"] },
+    { "id": "postnatal-care", "name": "Postnatal Care", "topics": ["postnatal-visits", "breastfeeding-support"] }
+  ],
+  "clinical-procedures": [
+    { "id": "basic-procedures", "name": "Basic Procedures", "topics": ["wound-dressing", "urinary-catheterisation", "iv-cannulation"] }
+  ],
+  "tropical-medicine": [
+    { "id": "vector-borne", "name": "Vector-Borne Diseases", "topics": ["malaria", "dengue"] }
+  ],
+  "infectious-diseases": [
+    { "id": "common-infections", "name": "Common Infections", "topics": ["tuberculosis", "hiv-aids"] }
+  ],
+  "nutrition": [
+    { "id": "malnutrition", "name": "Malnutrition", "topics": ["protein-energy-malnutrition", "micronutrient-deficiencies"] }
+  ],
+  "ethics": [
+    { "id": "principles", "name": "Ethical Principles", "topics": ["autonomy", "beneficence", "confidentiality"] }
+  ],
+  "research": [
+    { "id": "research-methods", "name": "Research Methods", "topics": ["study-designs", "sampling"] }
+  ],
+  "first-aid": [
+    { "id": "basic-first-aid", "name": "Basic First Aid", "topics": ["bleeding-control", "fracture-immobilisation", "cpr"] }
+  ]
+}

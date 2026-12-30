@@ -18,9 +18,16 @@ export async function renderDashboard() {
     </div>
 
     <div class="card">
-      <h3>Choose Your Program</h3>
-      <p class="muted" style="font-size:0.85rem;">Your library and learning content will be tailored to this program.</p>
-      <div id="program-list" class="mt-3"></div>
+      <div class="flex justify-between items-center">
+        <h3 style="margin:0;">Your Program</h3>
+        ${currentProgram ? `<span class="badge badge--verified">${Program.name(currentProgram)}</span>` : ""}
+      </div>
+      ${currentProgram
+        ? `<p class="muted" style="font-size:0.85rem;margin-top:6px;">Library and learning content are tailored to <strong>${Program.name(currentProgram)}</strong>.</p>
+           <a href="#/library" class="btn btn--primary btn--block mt-3">Open My Library</a>
+           <button id="change-program" class="btn btn--secondary btn--block mt-2">Change Program</button>`
+        : `<p class="muted" style="font-size:0.85rem;margin-top:6px;">Choose your program to get tailored content.</p>
+           <div id="program-list" class="mt-3"></div>`}
     </div>
 
     <div class="card challenge-card">
@@ -53,31 +60,43 @@ export async function renderDashboard() {
   `;
 
   const list = wrap.querySelector("#program-list");
-  PROGRAMS.forEach(prog => {
-    const active = prog.id === currentProgram;
-    const btn = document.createElement("button");
-    btn.className = "list-item";
-    btn.style.width = "100%";
-    btn.style.textAlign = "left";
-    btn.style.cursor = "pointer";
-    btn.style.background = active ? "var(--light-blue)" : "var(--surface)";
-    btn.style.borderColor = active ? "var(--teal)" : "var(--border)";
-    btn.innerHTML = `
-      <div class="list-item__main">
-        <div class="list-item__icon">${prog.icon}</div>
-        <div>
-          <div class="list-item__title">${prog.name} ${active ? "✓" : ""}</div>
-          <div class="list-item__meta">${prog.desc}</div>
+  const changeBtn = wrap.querySelector("#change-program");
+
+  const renderPrograms = () => {
+    if (!list) return;
+    PROGRAMS.forEach(prog => {
+      const btn = document.createElement("button");
+      btn.className = "list-item";
+      btn.style.width = "100%";
+      btn.style.textAlign = "left";
+      btn.style.cursor = "pointer";
+      btn.style.background = "var(--surface)";
+      btn.innerHTML = `
+        <div class="list-item__main">
+          <div class="list-item__icon">${prog.icon}</div>
+          <div>
+            <div class="list-item__title">${prog.name}</div>
+            <div class="list-item__meta">${prog.desc}</div>
+          </div>
         </div>
-      </div>
-      <span>›</span>
-    `;
-    btn.addEventListener("click", () => {
-      Program.set(prog.id);
-      location.hash = "#/library";
+        <span>›</span>
+      `;
+      btn.addEventListener("click", () => {
+        Program.set(prog.id);
+        location.reload();
+      });
+      list.appendChild(btn);
     });
-    list.appendChild(btn);
-  });
+  };
+
+  renderPrograms();
+
+  if (changeBtn) {
+    changeBtn.addEventListener("click", () => {
+      Program.clear();
+      location.reload();
+    });
+  }
 
   const recentEl = wrap.querySelector("#recent-list");
   if (p.recentTopics && p.recentTopics.length) {

@@ -323,32 +323,14 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The cell is the basic structural and functional unit of life. Human cells contain a nucleus, cytoplasm, and organelles surrounded by a cell membrane.",
-      "causes": "Not a disease. This topic describes normal cell structure and function.",
-      "risk_factors": [
-        "No risk factors — normal anatomy"
-      ],
-      "pathophysiology": "N/A — normal cell physiology. Organelles work together: nucleus stores DNA, mitochondria produce ATP, ribosomes synthesise protein.",
-      "clinical_manifestations": [
-        "Normal structure and function of healthy cells"
-      ],
       "investigations": [
         "Microscopy",
         "Histology",
         "Electron microscopy"
       ],
-      "management_principles": "Understand cellular function as foundation for pathophysiology.",
       "nursing_management": [
         "Maintain hydration and nutrition for cellular health"
       ],
-      "complications": [
-        "Cellular injury leads to tissue damage and disease"
-      ],
-      "prevention": [
-        "Healthy diet",
-        "Avoid toxins",
-        "Adequate hydration"
-      ],
-      "patient_education": "Cells need oxygen, water, nutrients to function properly.",
       "exam_points": "Know functions of nucleus, mitochondria, ribosomes, cell membrane."
     }
   },
@@ -361,30 +343,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Epithelium is a continuous sheet of cells covering body surfaces, lining cavities, and forming glands.",
-      "causes": "Not a disease. This topic describes normal epithelial tissue.",
-      "risk_factors": [
-        "No risk factors — normal anatomy"
-      ],
-      "pathophysiology": "N/A — normal tissue histology. Classified by cell shape (squamous, cuboidal, columnar) and layers (simple, stratified).",
-      "clinical_manifestations": [
-        "Normal lining of skin, gut, airways, vessels"
-      ],
       "investigations": [
         "Biopsy",
         "Histology"
       ],
-      "management_principles": "Understanding epithelium aids in recognising epithelial tumours (carcinomas).",
       "nursing_management": [
         "Protect skin and mucous membranes from injury and infection"
       ],
-      "complications": [
-        "Carcinoma arises from epithelial cells"
-      ],
-      "prevention": [
-        "Skin care",
-        "Avoid smoking (respiratory epithelium)"
-      ],
-      "patient_education": "Healthy skin and mucous membranes are barriers against infection.",
       "exam_points": "Types: simple squamous, stratified squamous, columnar, cuboidal. Know locations and functions."
     }
   },
@@ -397,30 +362,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Connective tissue supports, binds, and protects organs. It consists of cells, fibres, and ground substance.",
-      "causes": "Not a disease. This topic describes normal connective tissue.",
-      "risk_factors": [
-        "No risk factors — normal anatomy"
-      ],
-      "pathophysiology": "N/A — normal histology. Types include loose, dense, cartilage, bone, blood, adipose.",
-      "clinical_manifestations": [
-        "Normal support of organs and tissues"
-      ],
       "investigations": [
         "Biopsy",
         "Blood tests for autoimmune markers"
       ],
-      "management_principles": "Recognise connective tissue in wound healing and inflammation.",
       "nursing_management": [
         "Support healing by maintaining nutrition and wound care"
       ],
-      "complications": [
-        "Poor healing in malnutrition or diabetes"
-      ],
-      "prevention": [
-        "Protein-rich diet",
-        "Vitamin C for collagen synthesis"
-      ],
-      "patient_education": "Nutrition supports tissue repair.",
       "exam_points": "Know types and examples: bone, cartilage, blood, adipose, dense connective tissue."
     }
   },
@@ -433,14 +381,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Bone is a rigid connective tissue forming the skeleton, providing support, protection, movement, mineral storage, and blood cell production.",
-      "causes": "Not a disease. This topic describes normal bone structure.",
-      "risk_factors": [
-        "Fracture risk if bone health compromised"
-      ],
-      "pathophysiology": "N/A — normal bone physiology. Compact bone forms outer layer; spongy bone contains marrow. Osteoblasts build, osteoclasts resorb bone.",
-      "clinical_manifestations": [
-        "Normal skeleton support, protection, movement, mineral storage"
-      ],
       "investigations": [
         "X-ray",
         "Bone density scan",
@@ -450,17 +390,6 @@
       "nursing_management": [
         "Assess fracture, immobilise, monitor circulation, provide pain relief"
       ],
-      "complications": [
-        "Delayed union",
-        "Infection",
-        "Compartment syndrome"
-      ],
-      "prevention": [
-        "Calcium and vitamin D",
-        "Weight-bearing exercise",
-        "Fracture prevention"
-      ],
-      "patient_education": "Bone health needs calcium, vitamin D, exercise.",
       "exam_points": "Long bone anatomy: diaphysis, epiphysis, periosteum, marrow. Bone healing stages."
     }
   },
@@ -473,14 +402,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The skull is the bony framework of the head, protecting the brain and forming the face.",
-      "causes": "Not a disease. This topic describes normal skull anatomy.",
-      "risk_factors": [
-        "Head trauma risk"
-      ],
-      "pathophysiology": "N/A — normal anatomy. Cranium (8 bones) + facial bones (14 bones), joined by sutures.",
-      "clinical_manifestations": [
-        "Normal skull protects brain and forms face"
-      ],
       "investigations": [
         "CT scan for trauma",
         "X-ray"
@@ -491,16 +412,6 @@
         "Keep airway clear",
         "Observe for raised ICP signs"
       ],
-      "complications": [
-        "Intracranial haemorrhage",
-        "Brain injury",
-        "Infection"
-      ],
-      "prevention": [
-        "Helmets",
-        "Road safety"
-      ],
-      "patient_education": "Seek care after head injury with vomiting, drowsiness, confusion.",
       "exam_points": "Cranial bones: frontal, parietal, temporal, occipital, sphenoid, ethmoid. Facial bones include maxilla, mandible, zygomatic."
     }
   },
@@ -513,16 +424,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The vertebral column (spine) consists of 33 vertebrae supporting the head and trunk and protecting the spinal cord.",
-      "causes": "Not a disease. This topic describes normal vertebral column anatomy.",
-      "risk_factors": [
-        "Poor posture",
-        "Trauma",
-        "Age-related degeneration"
-      ],
-      "pathophysiology": "N/A — normal anatomy. 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral, 4 fused coccygeal vertebrae.",
-      "clinical_manifestations": [
-        "Normal support of head and trunk; protection of spinal cord"
-      ],
       "investigations": [
         "X-ray",
         "MRI",
@@ -534,17 +435,6 @@
         "Pain assessment",
         "Mobility support"
       ],
-      "complications": [
-        "Spinal cord injury",
-        "Disc prolapse",
-        "Deformity"
-      ],
-      "prevention": [
-        "Good posture",
-        "Safe lifting",
-        "Exercise"
-      ],
-      "patient_education": "Use correct lifting technique; report back pain with weakness or numbness.",
       "exam_points": "Know number of vertebrae in each region. Identify spinal cord level landmarks."
     }
   },
@@ -557,14 +447,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The heart is a muscular organ with four chambers (two atria, two ventricles) that pumps blood through the body.",
-      "causes": "Not a disease. This topic describes normal heart anatomy.",
-      "risk_factors": [
-        "Cardiovascular risk factors affect heart health"
-      ],
-      "pathophysiology": "N/A — normal anatomy. Four chambers (2 atria, 2 ventricles) with valves preventing backflow.",
-      "clinical_manifestations": [
-        "Normal heart sounds; chambers pump blood efficiently"
-      ],
       "investigations": [
         "ECG",
         "Echocardiography",
@@ -575,17 +457,6 @@
         "Monitor vital signs, pulse, BP",
         "Assess for chest pain, breathlessness"
       ],
-      "complications": [
-        "Heart failure",
-        "Myocardial infarction",
-        "Arrhythmia"
-      ],
-      "prevention": [
-        "Healthy diet",
-        "Exercise",
-        "Avoid smoking"
-      ],
-      "patient_education": "Lifestyle protects heart health.",
       "exam_points": "Know chambers, valves, great vessels, coronary circulation."
     }
   },
@@ -598,17 +469,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Blood vessels are tubular structures carrying blood: arteries, veins, and capillaries.",
-      "causes": "Not a disease. This topic describes normal blood vessel anatomy.",
-      "risk_factors": [
-        "Hypertension",
-        "Smoking",
-        "Diabetes",
-        "High cholesterol"
-      ],
-      "pathophysiology": "N/A — normal anatomy. Arteries carry blood away from heart (thick walls), veins return blood (valves), capillaries allow exchange.",
-      "clinical_manifestations": [
-        "Normal peripheral pulses; good tissue perfusion"
-      ],
       "investigations": [
         "Doppler ultrasound",
         "Angiography"
@@ -618,18 +478,6 @@
         "Check pulses, capillary refill",
         "Observe for DVT and ischaemia signs"
       ],
-      "complications": [
-        "Atherosclerosis",
-        "DVT",
-        "Aneurysm",
-        "Hypertension"
-      ],
-      "prevention": [
-        "Exercise",
-        "Healthy diet",
-        "No smoking"
-      ],
-      "patient_education": "Report cold, pale, painful limbs or sudden swelling.",
       "exam_points": "Distinguish artery, vein, capillary structure and function."
     }
   },
@@ -642,15 +490,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Circulation is the movement of blood through the heart, blood vessels, and lungs to deliver oxygen and nutrients and remove waste.",
-      "causes": "Not a disease. This topic describes normal circulatory physiology.",
-      "risk_factors": [
-        "Immobility",
-        "Cardiac disease affect circulation"
-      ],
-      "pathophysiology": "N/A — normal physiology. Pulmonary circulation: right heart to lungs. Systemic circulation: left heart to body.",
-      "clinical_manifestations": [
-        "Warm, pink extremities with good pulses and capillary refill"
-      ],
       "investigations": [
         "Vital signs",
         "Blood pressure",
@@ -661,17 +500,6 @@
         "Monitor pulses, BP, capillary refill, urine output",
         "Keep patient warm"
       ],
-      "complications": [
-        "Shock",
-        "Thrombosis",
-        "Heart failure"
-      ],
-      "prevention": [
-        "Mobility",
-        "Hydration",
-        "Treat cardiovascular risk factors"
-      ],
-      "patient_education": "Keep moving after surgery; report chest pain or breathlessness.",
       "exam_points": "Know pulmonary vs systemic circulation pathways."
     }
   },
@@ -684,14 +512,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Homeostasis is the maintenance of a relatively stable internal environment despite external changes.",
-      "causes": "Not a disease. This topic describes normal homeostatic mechanisms.",
-      "risk_factors": [
-        "Disease disrupts homeostasis"
-      ],
-      "pathophysiology": "N/A — normal physiology. Negative feedback mechanisms control temperature, pH, glucose, fluid balance.",
-      "clinical_manifestations": [
-        "Stable internal environment: normal temperature, pH, glucose, fluid balance"
-      ],
       "investigations": [
         "Temperature",
         "Vital signs",
@@ -704,14 +524,6 @@
         "Maintain fluid balance",
         "Provide comfort measures"
       ],
-      "complications": [
-        "Organ dysfunction when homeostasis fails"
-      ],
-      "prevention": [
-        "Healthy lifestyle",
-        "Prompt treatment of illness"
-      ],
-      "patient_education": "Hydration, nutrition, and rest support the body's balance.",
       "exam_points": "Define homeostasis and describe negative feedback with an example."
     }
   },
@@ -724,30 +536,14 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Movement of substances into and out of cells across the cell membrane.",
-      "causes": "Not a disease. This topic describes normal cellular transport mechanisms.",
-      "risk_factors": [
-        "N/A"
-      ],
-      "pathophysiology": "N/A — normal physiology. Passive transport (diffusion, osmosis, facilitated diffusion) needs no energy. Active transport uses ATP.",
-      "clinical_manifestations": [
-        "Normal movement of substances into and out of cells"
-      ],
       "investigations": [
         "Serum electrolytes",
         "Osmolality"
       ],
-      "management_principles": "Understanding osmosis and diffusion guides IV fluid therapy.",
       "nursing_management": [
         "Monitor fluid balance",
         "Give IV fluids per prescription"
       ],
-      "complications": [
-        "Oedema, dehydration, electrolyte imbalance"
-      ],
-      "prevention": [
-        "Correct fluid and electrolyte management"
-      ],
-      "patient_education": "Explain why fluid balance is monitored.",
       "exam_points": "Differentiate diffusion, osmosis, active transport."
     }
   },
@@ -760,14 +556,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The cardiac cycle is the sequence of events in one heartbeat: systole (contraction) and diastole (relaxation).",
-      "causes": "Not a disease. This topic describes normal cardiac cycle physiology.",
-      "risk_factors": [
-        "Heart disease affects the cycle"
-      ],
-      "pathophysiology": "N/A — normal physiology. Systole (contraction) ejects blood; diastole (relaxation) fills chambers.",
-      "clinical_manifestations": [
-        "Normal heart sounds S1 and S2"
-      ],
       "investigations": [
         "ECG",
         "Echocardiogram",
@@ -778,14 +566,6 @@
         "Auscultate heart sounds",
         "Monitor pulse and blood pressure"
       ],
-      "complications": [
-        "Arrhythmias",
-        "Heart failure"
-      ],
-      "prevention": [
-        "Cardiovascular health measures"
-      ],
-      "patient_education": "Report palpitations, chest pain, breathlessness.",
       "exam_points": "Know phases of cardiac cycle and heart sounds."
     }
   },
@@ -798,17 +578,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Blood pressure is regulated by cardiac output, peripheral resistance, blood volume, and neurohormonal mechanisms.",
-      "causes": "Not a disease. This topic describes normal BP regulation.",
-      "risk_factors": [
-        "Age",
-        "Obesity",
-        "Salt intake",
-        "Stress"
-      ],
-      "pathophysiology": "N/A — normal physiology. Baroreceptors, RAAS, kidneys, sympathetic nervous system control BP.",
-      "clinical_manifestations": [
-        "Normal BP maintained within range"
-      ],
       "investigations": [
         "BP measurement",
         "Renal function",
@@ -820,17 +589,6 @@
         "Monitor for complications",
         "Health education"
       ],
-      "complications": [
-        "Stroke",
-        "Heart failure",
-        "Kidney disease"
-      ],
-      "prevention": [
-        "Reduce salt",
-        "Exercise",
-        "Healthy weight"
-      ],
-      "patient_education": "Explain importance of BP control.",
       "exam_points": "Describe short-term and long-term BP regulation mechanisms."
     }
   },
@@ -1056,7 +814,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Pharmacokinetics is what the body does to a drug: Absorption, Distribution, Metabolism, Excretion (ADME).",
-      "causes": "N/A",
       "risk_factors": [
         "Renal or liver disease alters pharmacokinetics"
       ],
@@ -1094,7 +851,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Pharmacodynamics is what a drug does to the body — its mechanism of action and effects.",
-      "causes": "N/A",
       "risk_factors": [
         "Receptor changes in disease"
       ],
@@ -1129,16 +885,12 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Route is the path by which a drug enters the body.",
-      "causes": "N/A",
       "risk_factors": [
         "Wrong route may harm patient"
       ],
       "pathophysiology": "Routes include oral, sublingual, IV, IM, SC, topical, rectal, inhalation. Onset varies: IV fastest, oral slower.",
       "clinical_manifestations": [
         "Route affects onset, bioavailability, and side effects"
-      ],
-      "investigations": [
-        "N/A"
       ],
       "management_principles": "Follow the 5 Rights: patient, drug, dose, route, time.",
       "nursing_management": [
@@ -1645,7 +1397,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Antenatal care (ANC) is regular check-ups during pregnancy to monitor mother and fetus.",
-      "causes": "N/A",
       "risk_factors": [
         "Previous complications",
         "Age",
@@ -1773,7 +1524,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "PHC is essential health care based on practical, scientifically sound, socially acceptable methods.",
-      "causes": "N/A",
       "risk_factors": [
         "Inequity",
         "Limited access"
@@ -2001,7 +1751,6 @@
       "prevention": [
         "Prompt treatment of cause"
       ],
-      "patient_education": "N/A (emergency)",
       "exam_points": "Types and initial management of shock."
     }
   },
@@ -2014,7 +1763,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Body temperature is the balance between heat production and heat loss.",
-      "causes": "N/A",
       "risk_factors": [
         "Infection",
         "Environment"
@@ -2054,7 +1802,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Pulse is the wave of blood produced by ventricular contraction felt over an artery.",
-      "causes": "N/A",
       "risk_factors": [
         "Cardiac disease",
         "Bleeding",
@@ -2093,7 +1840,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Respiration is the process of breathing: inhalation and exhalation.",
-      "causes": "N/A",
       "risk_factors": [
         "Respiratory disease"
       ],
@@ -2129,7 +1875,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Blood pressure is the force of blood against arterial walls.",
-      "causes": "N/A",
       "risk_factors": [
         "Hypertension risk factors"
       ],
@@ -2166,7 +1911,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Hand hygiene is cleaning hands with soap and water or alcohol-based rub to remove microorganisms.",
-      "causes": "N/A",
       "risk_factors": [
         "Poor hand hygiene causes hospital-acquired infection"
       ],
@@ -2201,7 +1945,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Aseptic technique is a set of practices that prevent contamination of sterile areas or equipment.",
-      "causes": "N/A",
       "risk_factors": [
         "Poor technique causes infection"
       ],
@@ -2238,7 +1981,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Assessment is the first step of the nursing process: systematic collection of patient data.",
-      "causes": "N/A",
       "risk_factors": [
         "Incomplete assessment leads to wrong care"
       ],
@@ -2276,16 +2018,12 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "A nursing diagnosis is a clinical judgment about the patient's response to a health problem.",
-      "causes": "N/A",
       "risk_factors": [
         "Wrong diagnosis leads to wrong interventions"
       ],
       "pathophysiology": "Based on assessment data; describes actual or potential problems.",
       "clinical_manifestations": [
         "Example: 'Acute pain related to surgical wound'"
-      ],
-      "investigations": [
-        "N/A"
       ],
       "management_principles": "Use standard terminology (NANDA); include related factors and defining characteristics.",
       "nursing_management": [
@@ -2311,16 +2049,12 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Planning is setting goals and selecting interventions to address nursing diagnoses.",
-      "causes": "N/A",
       "risk_factors": [
         "Unrealistic goals"
       ],
       "pathophysiology": "SMART goals (Specific, Measurable, Achievable, Relevant, Time-bound).",
       "clinical_manifestations": [
         "Clear care plan"
-      ],
-      "investigations": [
-        "N/A"
       ],
       "management_principles": "Develop individualised care plan.",
       "nursing_management": [
@@ -2346,7 +2080,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Implementation is carrying out the nursing plan of care.",
-      "causes": "N/A",
       "risk_factors": [
         "Poor execution"
       ],
@@ -2384,7 +2117,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Evaluation is assessing whether goals were met and care was effective.",
-      "causes": "N/A",
       "risk_factors": [
         "Failure to evaluate leads to unchanged care"
       ],
@@ -2541,7 +2273,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Growth monitoring tracks child growth using weight, height, and growth charts.",
-      "causes": "N/A",
       "risk_factors": [
         "Malnutrition",
         "Chronic illness"
@@ -2617,7 +2348,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Labour has three stages: first (dilatation), second (expulsion of baby), third (delivery of placenta).",
-      "causes": "N/A",
       "risk_factors": [
         "Prolonged labour",
         "Obstruction"
@@ -2659,7 +2389,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The partograph is a graphic record used to monitor progress of labour and maternal/fetal condition.",
-      "causes": "N/A",
       "risk_factors": [
         "Prolonged labour detected late"
       ],
@@ -2698,7 +2427,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Postnatal care is follow-up of mother and baby after delivery.",
-      "causes": "N/A",
       "risk_factors": [
         "PPH",
         "Infection",
@@ -2740,7 +2468,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Supporting mothers to initiate and continue exclusive breastfeeding for 6 months.",
-      "causes": "N/A",
       "risk_factors": [
         "Poor support",
         "Maternal illness",
@@ -3090,16 +2817,12 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Autonomy is the principle that patients have the right to make their own healthcare decisions.",
-      "causes": "N/A",
       "risk_factors": [
         "Paternalism violates autonomy"
       ],
       "pathophysiology": "Requires informed consent, capacity assessment, and respect for refusal.",
       "clinical_manifestations": [
         "Patient makes informed choices"
-      ],
-      "investigations": [
-        "N/A"
       ],
       "management_principles": "Provide information; respect refusal; involve patient in decisions.",
       "nursing_management": [
@@ -3126,16 +2849,12 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Beneficence is the obligation to act in the patient's best interest.",
-      "causes": "N/A",
       "risk_factors": [
         "Conflicts with autonomy or justice"
       ],
       "pathophysiology": "Balances benefits vs harms of treatment.",
       "clinical_manifestations": [
         "Care that benefits patient"
-      ],
-      "investigations": [
-        "N/A"
       ],
       "management_principles": "Choose interventions with best benefit-risk ratio.",
       "nursing_management": [
@@ -3161,16 +2880,12 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Confidentiality is the duty to protect patient information from unauthorised disclosure.",
-      "causes": "N/A",
       "risk_factors": [
         "Breach harms patient trust"
       ],
       "pathophysiology": "Disclosure only with consent or legal requirement.",
       "clinical_manifestations": [
         "Patient information protected"
-      ],
-      "investigations": [
-        "N/A"
       ],
       "management_principles": "Secure records; private discussions; disclose only when necessary.",
       "nursing_management": [
@@ -3199,7 +2914,6 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Study designs are the structure of research studies.",
-      "causes": "N/A",
       "risk_factors": [
         "Bias",
         "Confounding"
@@ -3207,9 +2921,6 @@
       "pathophysiology": "Types: observational (cross-sectional, cohort, case-control), experimental (RCT), qualitative.",
       "clinical_manifestations": [
         "Choice depends on question and resources"
-      ],
-      "investigations": [
-        "N/A"
       ],
       "management_principles": "Choose appropriate design; minimise bias.",
       "nursing_management": [
@@ -3222,7 +2933,6 @@
         "Good design",
         "Peer review"
       ],
-      "patient_education": "N/A",
       "exam_points": "Strengths and weaknesses of each design."
     }
   },
@@ -3235,16 +2945,12 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Sampling is selecting a subset of a population for study.",
-      "causes": "N/A",
       "risk_factors": [
         "Sampling bias"
       ],
       "pathophysiology": "Probability sampling (random, stratified, cluster) and non-probability sampling (convenience, purposive).",
       "clinical_manifestations": [
         "Sample represents population"
-      ],
-      "investigations": [
-        "N/A"
       ],
       "management_principles": "Choose appropriate sampling method; calculate sample size.",
       "nursing_management": [
@@ -3256,7 +2962,6 @@
       "prevention": [
         "Random sampling"
       ],
-      "patient_education": "N/A",
       "exam_points": "Types of sampling and bias."
     }
   },
@@ -3295,7 +3000,6 @@
       "prevention": [
         "Safety"
       ],
-      "patient_education": "N/A",
       "exam_points": "First aid steps for severe bleeding."
     }
   },

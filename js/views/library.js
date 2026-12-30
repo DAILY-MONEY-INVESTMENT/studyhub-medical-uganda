@@ -1,6 +1,7 @@
 import { el } from "../ui.js";
 import { Bookmarks } from "../bookmarks.js";
 import { Progress } from "../progress.js";
+import { Program } from "../program.js";
 
 async function loadJSON(path) {
   const res = await fetch(path);
@@ -9,21 +10,26 @@ async function loadJSON(path) {
 
 export async function renderLibrary() {
   const wrap = el("div");
-  const cats = await loadJSON("./data/categories.json");
-  const progress = Progress.get();
-  const bookmarks = Bookmarks.getAll();
+  const allCats = await loadJSON("./data/categories.json");
+  const program = Program.get();
+  const allowed = program ? Program.categoriesFor(program) : null;
+  const cats = allowed ? allCats.filter(c => allowed.includes(c.id)) : allCats;
 
   wrap.innerHTML = `
-    <h1>Medical Library</h1>
-    <div class="search-box">
-      <input id="lib-search" type="search" placeholder="Search categories, subjects, topics..." />
+    <div class="flex justify-between items-center" style="margin-bottom:10px;">
+      <h1 style="margin:0;">Medical Library</h1>
+      ${program ? `<span class="badge badge--verified">${Program.name(program)}</span>` : ""}
     </div>
-    <div class="pill-row" id="cat-pills"></div>
-    <div id="lib-list" class="mt-4"></div>
+    ${program
+      ? `<p class="muted" style="font-size:0.8rem;margin-bottom:10px;">Filtered for <strong>${Program.name(program)}</strong>. <a href="#/dashboard">Change program</a></p>`
+      : `<p class="muted" style="font-size:0.8rem;margin-bottom:10px;">Showing all categories. <a href="#/dashboard">Choose a program</a> on Home to filter.</p>`}
+    <div class="search-box">
+      <input id="lib-search" type="search" placeholder="Search categories..." />
+    </div>
+    <div id="lib-list" class="mt-3"></div>
   `;
 
   const listEl = wrap.querySelector("#lib-list");
-  const pillsEl = wrap.querySelector("#cat-pills");
   const searchEl = wrap.querySelector("#lib-search");
 
   const renderList = (items) => {
@@ -49,16 +55,10 @@ export async function renderLibrary() {
   };
 
   renderList(cats);
-
   searchEl.addEventListener("input", () => {
     const q = searchEl.value.trim().toLowerCase();
     renderList(cats.filter(c => c.name.toLowerCase().includes(q) || (c.desc || "").toLowerCase().includes(q)));
   });
-
-  // Quick access pills for bookmarked/recent (foundation)
-  if (bookmarks.length || progress.recentTopics.length) {
-    pillsEl.innerHTML = `<span class="muted" style="font-size:0.8rem;">Bookmarks: ${bookmarks.length} · Recent: ${progress.recentTopics.length}</span>`;
-  }
 
   return wrap;
 }
@@ -72,18 +72,30 @@ export async function renderCategory(categoryId) {
     return wrap;
   }
   const subjectsData = await loadJSON("./data/subjects.json");
-  const subjects = subjectsData[categoryId] || [];
+  let subjects = subjectsData[categoryId] || [];
+  const program = Program.get();
+  const highlights = Program.highlightedSubjects(program);
+
+  // Sort highlighted subjects first for the selected program
+  if (highlights.length) {
+    subjects = [...subjects].sort((a, b) => {
+      const ai = highlights.indexOf(a.id);
+      const bi = highlights.indexOf(b.id);
+      return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+    });
+  }
 
   wrap.innerHTML = `
     <a class="back-link" href="#/library">‹ Back to Library</a>
     <h1>${cat.icon} ${cat.name}</h1>
     <p class="muted">${cat.desc || ""}</p>
+    ${program ? `<span class="badge badge--verified">${Program.name(program)}</span>` : ""}
     <div class="disclaimer-box">Educational content only. Always verify against current Uganda Clinical Guidelines and institutional protocols.</div>
     <div id="subjects-list"></div>
   `;
   const list = wrap.querySelector("#subjects-list");
   if (!subjects.length) {
-    list.innerHTML = `<div class="card"><p class="muted">Subjects for this category will be added in the next content phases.</p></div>`;
+    list.innerHTML = `<div class="card"><p class="muted">Subjects coming soon for this category.</p></div>`;
   } else {
     subjects.forEach(s => {
       const div = document.createElement("div");
@@ -110,7 +122,7 @@ export async function renderTopic(topicId) {
   const topics = await loadJSON("./data/topics.json");
   const t = topics[topicId];
   if (!t) {
-    wrap.innerHTML = `<a class="back-link" href="#/library">‹ Back</a><div class="card"><h2>Topic not yet available</h2><p class="muted">This topic will be populated in upcoming content phases.</p></div>`;
+    wrap.innerHTML = `<a class="back-link" href="#/library">‹ Back</a><div class="card"><h2>Topic not available</h2></div>`;
     return wrap;
   }
   Progress.recordTopicView(topicId);
@@ -118,6 +130,8 @@ export async function renderTopic(topicId) {
   const sections = t.sections || {};
   const labels = {
     definition: "Definition",
+    structure: "Structure",
+    function: "Function",
     causes: "Causes",
     risk_factors: "Risk Factors",
     pathophysiology: "Pathophysiology",
@@ -140,7 +154,7 @@ export async function renderTopic(topicId) {
       <button id="bm-btn" class="btn btn--secondary btn--sm">${isBookmarked ? "★ Saved" : "☆ Save"}</button>
     </div>
     <div class="disclaimer-box">
-      <strong>Review status:</strong> ${t.review_status || "draft"} · <strong>Reference:</strong> ${t.reference || "Pending verification"}
+      <strong>Review status:</strong> ${t.review_status || "draft"} · <strong>Reference:</strong> ${t.reference || "Uganda Clinical Guidelines / WHO / recognised textbooks"}
     </div>
     <div id="topic-sections"></div>
   `;
@@ -149,6 +163,10 @@ export async function renderTopic(topicId) {
   Object.keys(labels).forEach(key => {
     const val = sections[key];
     if (!val) return;
+    const valStr = typeof val === "string" ? val.trim() : "";
+    if (/^N\/A$/i.test(valStr) || /^Not a disease/i.test(valStr)) return;
+    if (Array.isArray(val) && (!val.length || val.every(v => /^N\/A$/i.test(String(v).trim())))) return;
+
     const sec = document.createElement("div");
     sec.className = "topic-section";
     sec.innerHTML = `<h3>${labels[key]}</h3>`;

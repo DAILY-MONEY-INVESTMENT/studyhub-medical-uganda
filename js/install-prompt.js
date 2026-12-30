@@ -1,16 +1,18 @@
 const APK_URL = "./assets/downloads/studyhub-medical-uganda.apk";
-let deferredPrompt = null;
 
 export function initInstallPrompt() {
-  window.addEventListener("beforeinstallprompt", (e) => {
-    e.preventDefault();
-    deferredPrompt = e;
-  });
+  // If running inside installed app (TWA / PWA standalone), do nothing
+  const isStandalone =
+    window.matchMedia("(display-mode: standalone)").matches ||
+    window.matchMedia("(display-mode: minimal-ui)").matches ||
+    window.navigator.standalone === true;
 
-  const standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone;
-  if (!standalone) {
-    setTimeout(showFloatingButton, 800);
-  }
+  if (isStandalone) return; // installed app: no download button
+
+  if (window.localStorage.getItem("sh-apk-btn-hidden") === "1") return;
+
+  // Show button only on the web version
+  setTimeout(showFloatingButton, 800);
 }
 
 function showFloatingButton() {
@@ -91,7 +93,7 @@ function showFallbackSheet() {
         </div>
       </div>
       <div style="font-size:0.88rem;line-height:1.6;color:#486581;background:#F5F8FB;border-radius:10px;padding:12px 14px;">
-        <div style="margin-bottom:6px;"><strong style="color:#0A2540;">To enable APK download:</strong> Build the APK with PWABuilder and place it at <code>assets/downloads/studyhub-medical-uganda.apk</code> in the repo.</div>
+        <div style="margin-bottom:6px;"><strong style="color:#0A2540;">To enable APK download:</strong> place the APK at <code>assets/downloads/studyhub-medical-uganda.apk</code> in the repo and push.</div>
         <div><strong style="color:#0A2540;">Or install PWA:</strong> Chrome ⋮ → Install app / Add to Home screen</div>
       </div>
       <button id="apk-sheet-close" style="

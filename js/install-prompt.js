@@ -1,63 +1,56 @@
-// Custom PWA install prompt
 let deferredPrompt = null;
-const DISMISS_KEY = "sh-install-dismissed";
 
 export function initInstallPrompt() {
   window.addEventListener("beforeinstallprompt", (e) => {
     e.preventDefault();
     deferredPrompt = e;
-    if (localStorage.getItem(DISMISS_KEY)) return;
-    setTimeout(showBanner, 1200);
+    showFloatingButton();
   });
 
-  // iOS fallback note
-  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
-  if (isIOS && !navigator.standalone && !localStorage.getItem(DISMISS_KEY)) {
-    setTimeout(() => showBanner(true), 1500);
+  // If already installed / standalone, don't show
+  const standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone;
+  if (!standalone && !localStorage.getItem("sh-install-dismissed")) {
+    setTimeout(showFloatingButton, 800);
   }
 }
 
-function showBanner(iosOnly = false) {
-  if (document.getElementById("install-banner")) return;
+function showFloatingButton() {
+  if (document.getElementById("floating-install-btn")) return;
+  if (window.matchMedia("(display-mode: standalone)").matches) return;
 
-  const banner = document.createElement("div");
-  banner.id = "install-banner";
-  banner.style.cssText = `
-    position: fixed; bottom: 76px; left: 50%; transform: translateX(-50%);
-    width: calc(100% - 24px); max-width: 696px;
-    background: var(--navy, #0A2540); color: #fff;
-    border-radius: 12px; padding: 12px 14px;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
-    z-index: 200; display: flex; align-items: center; gap: 10px;
+  const btn = document.createElement("button");
+  btn.id = "floating-install-btn";
+  btn.innerHTML = `📲 Install App`;
+  btn.style.cssText = `
+    position: fixed;
+    right: 14px;
+    bottom: 78px;
+    z-index: 150;
+    background: linear-gradient(135deg, #00897B, #00695C);
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 16px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(0,105,92,0.35);
     font-family: inherit;
+    display: flex;
+    align-items: center;
+    gap: 6px;
   `;
-  banner.innerHTML = `
-    <div style="font-size:1.4rem;">📲</div>
-    <div style="flex:1;min-width:0;">
-      <div style="font-weight:700;font-size:0.9rem;">Install StudyHub</div>
-      <div style="font-size:0.75rem;color:#B0C4DE;">${iosOnly ? "Tap Share → Add to Home Screen" : "Add to your home screen for offline access"}</div>
-    </div>
-    ${iosOnly ? "" : `<button id="install-btn" style="background:#00897B;color:#fff;border:none;border-radius:8px;padding:8px 12px;font-weight:700;font-size:0.82rem;">Install</button>`}
-    <button id="install-close" style="background:transparent;border:none;color:#9FB3C8;font-size:1.2rem;padding:4px;">✕</button>
-  `;
-  document.body.appendChild(banner);
 
-  banner.querySelector("#install-close").addEventListener("click", () => {
-    localStorage.setItem(DISMISS_KEY, "1");
-    banner.remove();
-  });
-
-  const installBtn = banner.querySelector("#install-btn");
-  if (installBtn) {
-    installBtn.addEventListener("click", async () => {
-      if (!deferredPrompt) return;
+  btn.addEventListener("click", async () => {
+    if (deferredPrompt) {
       deferredPrompt.prompt();
       const choice = await deferredPrompt.userChoice;
-      if (choice.outcome === "accepted") {
-        localStorage.setItem(DISMISS_KEY, "1");
-      }
+      if (choice.outcome === "accepted") btn.remove();
       deferredPrompt = null;
-      banner.remove();
-    });
-  }
+    } else {
+      // Fallback instructions
+      alert("To install StudyHub:\n\n• Chrome: tap ⋮ → Install app / Add to Home screen\n• Or use browser menu → Add to Home screen");
+    }
+  });
+
+  document.body.appendChild(btn);
 }

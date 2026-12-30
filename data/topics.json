@@ -323,13 +323,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The cell is the basic structural and functional unit of life. Human cells contain a nucleus, cytoplasm, and organelles surrounded by a cell membrane.",
-      "causes": "N/A (normal anatomy)",
+      "causes": "Not a disease. This topic describes normal cell structure and function.",
       "risk_factors": [
-        "N/A"
+        "No risk factors — normal anatomy"
       ],
-      "pathophysiology": "Organelles work together: nucleus stores DNA, mitochondria produce ATP, ribosomes synthesise protein, Golgi packages proteins, lysosomes digest waste.",
+      "pathophysiology": "N/A — normal cell physiology. Organelles work together: nucleus stores DNA, mitochondria produce ATP, ribosomes synthesise protein.",
       "clinical_manifestations": [
-        "Normal cellular function maintains health; cellular damage underlies disease"
+        "Normal structure and function of healthy cells"
       ],
       "investigations": [
         "Microscopy",
@@ -361,11 +361,11 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Epithelium is a continuous sheet of cells covering body surfaces, lining cavities, and forming glands.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal epithelial tissue.",
       "risk_factors": [
-        "N/A"
+        "No risk factors — normal anatomy"
       ],
-      "pathophysiology": "Classified by cell shape (squamous, cuboidal, columnar) and layers (simple, stratified). Function follows structure: protection, absorption, secretion.",
+      "pathophysiology": "N/A — normal tissue histology. Classified by cell shape (squamous, cuboidal, columnar) and layers (simple, stratified).",
       "clinical_manifestations": [
         "Normal lining of skin, gut, airways, vessels"
       ],
@@ -397,13 +397,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Connective tissue supports, binds, and protects organs. It consists of cells, fibres, and ground substance.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal connective tissue.",
       "risk_factors": [
-        "N/A"
+        "No risk factors — normal anatomy"
       ],
-      "pathophysiology": "Types include loose, dense, cartilage, bone, blood, adipose. Function depends on fibre type (collagen, elastin) and matrix.",
+      "pathophysiology": "N/A — normal histology. Types include loose, dense, cartilage, bone, blood, adipose.",
       "clinical_manifestations": [
-        "Normal support of organs; diseases include connective tissue disorders"
+        "Normal support of organs and tissues"
       ],
       "investigations": [
         "Biopsy",
@@ -433,15 +433,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Bone is a rigid connective tissue forming the skeleton, providing support, protection, movement, mineral storage, and blood cell production.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal bone structure.",
       "risk_factors": [
-        "Age",
-        "Malnutrition",
-        "Osteoporosis risk factors"
+        "Fracture risk if bone health compromised"
       ],
-      "pathophysiology": "Compact bone forms outer layer; spongy bone contains marrow. Osteoblasts build bone, osteoclasts resorb bone. Calcium and phosphate are stored in bone.",
+      "pathophysiology": "N/A — normal bone physiology. Compact bone forms outer layer; spongy bone contains marrow. Osteoblasts build, osteoclasts resorb bone.",
       "clinical_manifestations": [
-        "Fractures when structure is compromised"
+        "Normal skeleton support, protection, movement, mineral storage"
       ],
       "investigations": [
         "X-ray",
@@ -475,13 +473,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The skull is the bony framework of the head, protecting the brain and forming the face.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal skull anatomy.",
       "risk_factors": [
-        "Trauma"
+        "Head trauma risk"
       ],
-      "pathophysiology": "Composed of cranium (8 bones) and facial bones (14 bones). Sutures join bones in adults. Foramina allow nerves and vessels to pass.",
+      "pathophysiology": "N/A — normal anatomy. Cranium (8 bones) + facial bones (14 bones), joined by sutures.",
       "clinical_manifestations": [
-        "Skull fracture presents with pain, swelling, altered consciousness if brain injury"
+        "Normal skull protects brain and forms face"
       ],
       "investigations": [
         "CT scan for trauma",
@@ -515,15 +513,15 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The vertebral column (spine) consists of 33 vertebrae supporting the head and trunk and protecting the spinal cord.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal vertebral column anatomy.",
       "risk_factors": [
         "Poor posture",
         "Trauma",
         "Age-related degeneration"
       ],
-      "pathophysiology": "Regions: 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral, 4 fused coccygeal. Intervertebral discs cushion vertebrae. Spinal cord runs through the canal.",
+      "pathophysiology": "N/A — normal anatomy. 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral, 4 fused coccygeal vertebrae.",
       "clinical_manifestations": [
-        "Back pain, deformity, neurological deficits in injury"
+        "Normal support of head and trunk; protection of spinal cord"
       ],
       "investigations": [
         "X-ray",
@@ -559,13 +557,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The heart is a muscular organ with four chambers (two atria, two ventricles) that pumps blood through the body.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal heart anatomy.",
       "risk_factors": [
-        "Cardiovascular risk factors"
+        "Cardiovascular risk factors affect heart health"
       ],
-      "pathophysiology": "Right heart pumps deoxygenated blood to lungs; left heart pumps oxygenated blood to body. Valves prevent backflow. Coronary arteries supply heart muscle.",
+      "pathophysiology": "N/A — normal anatomy. Four chambers (2 atria, 2 ventricles) with valves preventing backflow.",
       "clinical_manifestations": [
-        "Normal heart sounds; pathology causes murmurs, chest pain, breathlessness"
+        "Normal heart sounds; chambers pump blood efficiently"
       ],
       "investigations": [
         "ECG",
@@ -600,16 +598,16 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Blood vessels are tubular structures carrying blood: arteries, veins, and capillaries.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal blood vessel anatomy.",
       "risk_factors": [
         "Hypertension",
         "Smoking",
         "Diabetes",
         "High cholesterol"
       ],
-      "pathophysiology": "Arteries carry blood away from heart (thick walls), veins return blood (valves), capillaries allow exchange of gases and nutrients.",
+      "pathophysiology": "N/A — normal anatomy. Arteries carry blood away from heart (thick walls), veins return blood (valves), capillaries allow exchange.",
       "clinical_manifestations": [
-        "Peripheral pulses; vascular disease causes pain, ulcers, swelling"
+        "Normal peripheral pulses; good tissue perfusion"
       ],
       "investigations": [
         "Doppler ultrasound",
@@ -644,14 +642,14 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Circulation is the movement of blood through the heart, blood vessels, and lungs to deliver oxygen and nutrients and remove waste.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal circulatory physiology.",
       "risk_factors": [
         "Immobility",
-        "Cardiac disease"
+        "Cardiac disease affect circulation"
       ],
-      "pathophysiology": "Pulmonary circulation: right heart to lungs. Systemic circulation: left heart to body. Portal circulation: gut to liver.",
+      "pathophysiology": "N/A — normal physiology. Pulmonary circulation: right heart to lungs. Systemic circulation: left heart to body.",
       "clinical_manifestations": [
-        "Good perfusion = warm, pink, good pulses and capillary refill"
+        "Warm, pink extremities with good pulses and capillary refill"
       ],
       "investigations": [
         "Vital signs",
@@ -686,13 +684,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Homeostasis is the maintenance of a relatively stable internal environment despite external changes.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal homeostatic mechanisms.",
       "risk_factors": [
         "Disease disrupts homeostasis"
       ],
-      "pathophysiology": "Negative feedback mechanisms control temperature, pH, glucose, fluid balance. Sensors, control centres, and effectors maintain balance.",
+      "pathophysiology": "N/A — normal physiology. Negative feedback mechanisms control temperature, pH, glucose, fluid balance.",
       "clinical_manifestations": [
-        "Fever, dehydration, shock reflect failure of homeostasis"
+        "Stable internal environment: normal temperature, pH, glucose, fluid balance"
       ],
       "investigations": [
         "Temperature",
@@ -726,13 +724,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Movement of substances into and out of cells across the cell membrane.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal cellular transport mechanisms.",
       "risk_factors": [
         "N/A"
       ],
-      "pathophysiology": "Passive transport (diffusion, osmosis, facilitated diffusion) needs no energy. Active transport uses ATP. Endocytosis and exocytosis move large particles.",
+      "pathophysiology": "N/A — normal physiology. Passive transport (diffusion, osmosis, facilitated diffusion) needs no energy. Active transport uses ATP.",
       "clinical_manifestations": [
-        "Fluid and electrolyte shifts occur in disease"
+        "Normal movement of substances into and out of cells"
       ],
       "investigations": [
         "Serum electrolytes",
@@ -762,13 +760,13 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "The cardiac cycle is the sequence of events in one heartbeat: systole (contraction) and diastole (relaxation).",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal cardiac cycle physiology.",
       "risk_factors": [
         "Heart disease affects the cycle"
       ],
-      "pathophysiology": "During systole ventricles contract ejecting blood. During diastole chambers fill. Valves open/close creating heart sounds.",
+      "pathophysiology": "N/A — normal physiology. Systole (contraction) ejects blood; diastole (relaxation) fills chambers.",
       "clinical_manifestations": [
-        "Heart sounds S1 and S2; murmurs in valve disease"
+        "Normal heart sounds S1 and S2"
       ],
       "investigations": [
         "ECG",
@@ -800,16 +798,16 @@
     "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
     "sections": {
       "definition": "Blood pressure is regulated by cardiac output, peripheral resistance, blood volume, and neurohormonal mechanisms.",
-      "causes": "N/A",
+      "causes": "Not a disease. This topic describes normal BP regulation.",
       "risk_factors": [
         "Age",
         "Obesity",
         "Salt intake",
         "Stress"
       ],
-      "pathophysiology": "Baroreceptors, renin-angiotensin-aldosterone system, kidneys, and sympathetic nervous system control BP.",
+      "pathophysiology": "N/A — normal physiology. Baroreceptors, RAAS, kidneys, sympathetic nervous system control BP.",
       "clinical_manifestations": [
-        "Hypertension may be silent; hypotension causes dizziness, shock"
+        "Normal BP maintained within range"
       ],
       "investigations": [
         "BP measurement",

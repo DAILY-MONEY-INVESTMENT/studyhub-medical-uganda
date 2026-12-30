@@ -9,14 +9,50 @@
     "sections": {
       "definition": "Malaria is a life-threatening parasitic disease caused by Plasmodium species and transmitted by infected female Anopheles mosquitoes.",
       "causes": "Plasmodium falciparum (most severe in Uganda), P. vivax, P. ovale, P. malariae, P. knowlesi.",
-      "risk_factors": ["Living in endemic areas", "Children under 5", "Pregnancy", "Low immunity", "Travel to endemic zones"],
+      "risk_factors": [
+        "Living in endemic areas",
+        "Children under 5",
+        "Pregnancy",
+        "Low immunity",
+        "Travel to endemic zones"
+      ],
       "pathophysiology": "Parasites multiply in the liver then invade red blood cells, causing haemolysis, cytoadherence and microvascular obstruction.",
-      "clinical_manifestations": ["Fever", "Chills and rigors", "Headache", "Malaise", "Vomiting", "Anaemia", "Jaundice in severe cases"],
-      "investigations": ["Malaria rapid diagnostic test (mRDT)", "Blood smear for parasites", "Full blood count", "Renal and liver function in severe disease"],
+      "clinical_manifestations": [
+        "Fever",
+        "Chills and rigors",
+        "Headache",
+        "Malaise",
+        "Vomiting",
+        "Anaemia",
+        "Jaundice in severe cases"
+      ],
+      "investigations": [
+        "Malaria rapid diagnostic test (mRDT)",
+        "Blood smear for parasites",
+        "Full blood count",
+        "Renal and liver function in severe disease"
+      ],
       "management_principles": "Confirm diagnosis; treat uncomplicated malaria with recommended artemisinin-based combination therapy per current national guidelines; manage severe malaria as an emergency with parenteral therapy and supportive care.",
-      "nursing_management": ["Monitor temperature", "Encourage fluids", "Observe for danger signs", "Administer prescribed antimalarials", "Provide health education on prevention"],
-      "complications": ["Severe anaemia", "Cerebral malaria", "Acute kidney injury", "Hypoglycaemia", "Pulmonary oedema"],
-      "prevention": ["Sleep under insecticide-treated nets", "Indoor residual spraying", "Prompt diagnosis and treatment", "Intermittent preventive treatment in pregnancy"],
+      "nursing_management": [
+        "Monitor temperature",
+        "Encourage fluids",
+        "Observe for danger signs",
+        "Administer prescribed antimalarials",
+        "Provide health education on prevention"
+      ],
+      "complications": [
+        "Severe anaemia",
+        "Cerebral malaria",
+        "Acute kidney injury",
+        "Hypoglycaemia",
+        "Pulmonary oedema"
+      ],
+      "prevention": [
+        "Sleep under insecticide-treated nets",
+        "Indoor residual spraying",
+        "Prompt diagnosis and treatment",
+        "Intermittent preventive treatment in pregnancy"
+      ],
       "patient_education": "Explain the importance of completing treatment, using ITNs, and returning early if danger signs appear.",
       "exam_points": "Know danger signs of severe malaria, first-line treatment per Uganda Clinical Guidelines, and preventive measures."
     }
@@ -31,14 +67,44 @@
     "sections": {
       "definition": "Hypertension is persistently elevated arterial blood pressure, generally defined as systolic ≥140 mmHg and/or diastolic ≥90 mmHg on repeated measurements.",
       "causes": "Mostly primary (essential) hypertension; secondary causes include renal disease, endocrine disorders and pregnancy-related conditions.",
-      "risk_factors": ["Age", "Family history", "Obesity", "High salt intake", "Physical inactivity", "Alcohol", "Diabetes"],
+      "risk_factors": [
+        "Age",
+        "Family history",
+        "Obesity",
+        "High salt intake",
+        "Physical inactivity",
+        "Alcohol",
+        "Diabetes"
+      ],
       "pathophysiology": "Complex interaction of genetic, environmental and neurohormonal factors affecting cardiac output and peripheral resistance.",
       "clinical_manifestations": "Often asymptomatic; may present with headache, dizziness, visual disturbance, or complications.",
-      "investigations": ["Repeated BP measurement", "Urinalysis", "Blood glucose", "Renal function", "ECG where indicated"],
+      "investigations": [
+        "Repeated BP measurement",
+        "Urinalysis",
+        "Blood glucose",
+        "Renal function",
+        "ECG where indicated"
+      ],
       "management_principles": "Lifestyle modification plus pharmacotherapy per national guidelines; manage complications and refer when needed.",
-      "nursing_management": ["Accurate BP measurement", "Medication adherence support", "Lifestyle counselling", "Monitor for complications"],
-      "complications": ["Stroke", "Heart failure", "Chronic kidney disease", "Retinopathy", "Myocardial infarction"],
-      "prevention": ["Reduce salt", "Healthy diet", "Regular exercise", "Avoid smoking and excess alcohol"],
+      "nursing_management": [
+        "Accurate BP measurement",
+        "Medication adherence support",
+        "Lifestyle counselling",
+        "Monitor for complications"
+      ],
+      "complications": [
+        "Stroke",
+        "Heart failure",
+        "Chronic kidney disease",
+        "Retinopathy",
+        "Myocardial infarction"
+      ],
+      "prevention": [
+        "Reduce salt",
+        "Healthy diet",
+        "Regular exercise",
+        "Avoid smoking and excess alcohol"
+      ],
       "patient_education": "Explain lifelong control, medication adherence, and warning signs of complications.",
       "exam_points": "Know diagnostic thresholds, risk factors, target organ damage and first-line management."
     }
@@ -53,14 +119,49 @@
     "sections": {
       "definition": "Pneumonia is infection of the lung parenchyma causing inflammation and fluid accumulation in alveoli.",
       "causes": "Bacteria (e.g., Streptococcus pneumoniae), viruses, fungi; aspiration.",
-      "risk_factors": ["Young children", "Elderly", "Smoking", "Chronic lung disease", "Malnutrition", "HIV"],
+      "risk_factors": [
+        "Young children",
+        "Elderly",
+        "Smoking",
+        "Chronic lung disease",
+        "Malnutrition",
+        "HIV"
+      ],
       "pathophysiology": "Pathogens reach alveoli, trigger inflammation and exudate, impairing gas exchange.",
-      "clinical_manifestations": ["Cough", "Fever", "Chest pain", "Tachypnoea", "Difficulty breathing", "Crepitations on auscultation"],
-      "investigations": ["Clinical assessment", "Chest X-ray where available", "Sputum/blood tests as indicated", "Oxygen saturation"],
+      "clinical_manifestations": [
+        "Cough",
+        "Fever",
+        "Chest pain",
+        "Tachypnoea",
+        "Difficulty breathing",
+        "Crepitations on auscultation"
+      ],
+      "investigations": [
+        "Clinical assessment",
+        "Chest X-ray where available",
+        "Sputum/blood tests as indicated",
+        "Oxygen saturation"
+      ],
       "management_principles": "Assess severity; antibiotics per guidelines; oxygen and supportive care; refer severe cases.",
-      "nursing_management": ["Monitor vital signs", "Position for comfort", "Encourage fluids", "Administer prescribed antibiotics", "Chest physiotherapy if indicated"],
-      "complications": ["Pleural effusion", "Empyema", "Respiratory failure", "Sepsis"],
-      "prevention": ["Pneumococcal vaccination", "Hand hygiene", "Avoid smoking", "Good nutrition"],
+      "nursing_management": [
+        "Monitor vital signs",
+        "Position for comfort",
+        "Encourage fluids",
+        "Administer prescribed antibiotics",
+        "Chest physiotherapy if indicated"
+      ],
+      "complications": [
+        "Pleural effusion",
+        "Empyema",
+        "Respiratory failure",
+        "Sepsis"
+      ],
+      "prevention": [
+        "Pneumococcal vaccination",
+        "Hand hygiene",
+        "Avoid smoking",
+        "Good nutrition"
+      ],
       "patient_education": "Complete antibiotics, return if breathing worsens, avoid smoking.",
       "exam_points": "Know signs of severe pneumonia and criteria for referral."
     }
@@ -75,14 +176,47 @@
     "sections": {
       "definition": "PPH is excessive bleeding after childbirth, commonly defined as blood loss ≥500 mL after vaginal birth or ≥1000 mL after caesarean section, or any bleeding causing haemodynamic instability.",
       "causes": "The 4 Ts: Tone (uterine atony), Trauma, Tissue (retained placenta), Thrombin (coagulopathy).",
-      "risk_factors": ["Prolonged labour", "Multiple pregnancy", "Grand multiparity", "Previous PPH", "Anaemia", "Placenta praevia"],
+      "risk_factors": [
+        "Prolonged labour",
+        "Multiple pregnancy",
+        "Grand multiparity",
+        "Previous PPH",
+        "Anaemia",
+        "Placenta praevia"
+      ],
       "pathophysiology": "Failure of uterine contraction or genital tract trauma leads to uncontrolled bleeding and shock.",
-      "clinical_manifestations": ["Heavy vaginal bleeding", "Tachycardia", "Hypotension", "Pallor", "Altered consciousness"],
-      "investigations": ["Clinical assessment", "Haemoglobin", "Blood grouping and cross-match", "Coagulation profile"],
+      "clinical_manifestations": [
+        "Heavy vaginal bleeding",
+        "Tachycardia",
+        "Hypotension",
+        "Pallor",
+        "Altered consciousness"
+      ],
+      "investigations": [
+        "Clinical assessment",
+        "Haemoglobin",
+        "Blood grouping and cross-match",
+        "Coagulation profile"
+      ],
       "management_principles": "Call for help; ABC; uterine massage; uterotonics per protocol; IV fluids/blood; identify and treat cause; escalate to surgery if needed.",
-      "nursing_management": ["Monitor vital signs and lochia", "Fundal massage", "Maintain IV access", "Keep patient warm", "Prepare for referral"],
-      "complications": ["Shock", "Acute kidney injury", "Disseminated intravascular coagulation", "Death"],
-      "prevention": ["Active management of third stage of labour", "Antenatal anaemia correction", "Skilled birth attendance"],
+      "nursing_management": [
+        "Monitor vital signs and lochia",
+        "Fundal massage",
+        "Maintain IV access",
+        "Keep patient warm",
+        "Prepare for referral"
+      ],
+      "complications": [
+        "Shock",
+        "Acute kidney injury",
+        "Disseminated intravascular coagulation",
+        "Death"
+      ],
+      "prevention": [
+        "Active management of third stage of labour",
+        "Antenatal anaemia correction",
+        "Skilled birth attendance"
+      ],
       "patient_education": "Explain danger signs and importance of postnatal review.",
       "exam_points": "Know the 4 Ts, initial resuscitation steps, and uterotonics used per guidelines."
     }
@@ -97,14 +231,49 @@
     "sections": {
       "definition": "Diabetes mellitus is a group of metabolic disorders characterised by chronic hyperglycaemia due to defects in insulin secretion, insulin action, or both.",
       "causes": "Type 1 (autoimmune), Type 2 (insulin resistance), gestational, and secondary causes.",
-      "risk_factors": ["Family history", "Obesity", "Physical inactivity", "Age", "Gestational diabetes history"],
+      "risk_factors": [
+        "Family history",
+        "Obesity",
+        "Physical inactivity",
+        "Age",
+        "Gestational diabetes history"
+      ],
       "pathophysiology": "Impaired insulin signalling leads to hyperglycaemia; chronic complications arise from microvascular and macrovascular damage.",
-      "clinical_manifestations": ["Polyuria", "Polydipsia", "Polyphagia", "Weight loss", "Fatigue", "Recurrent infections"],
-      "investigations": ["Fasting blood glucose", "HbA1c", "Urinalysis", "Renal function", "Lipid profile"],
+      "clinical_manifestations": [
+        "Polyuria",
+        "Polydipsia",
+        "Polyphagia",
+        "Weight loss",
+        "Fatigue",
+        "Recurrent infections"
+      ],
+      "investigations": [
+        "Fasting blood glucose",
+        "HbA1c",
+        "Urinalysis",
+        "Renal function",
+        "Lipid profile"
+      ],
       "management_principles": "Lifestyle modification, oral hypoglycaemics and/or insulin per guidelines, monitoring and complication screening.",
-      "nursing_management": ["Blood glucose monitoring", "Foot care education", "Insulin administration technique", "Diet counselling"],
-      "complications": ["Diabetic ketoacidosis", "Hypoglycaemia", "Retinopathy", "Nephropathy", "Neuropathy", "Foot ulcers"],
-      "prevention": ["Healthy lifestyle", "Weight control", "Screening in at-risk groups"],
+      "nursing_management": [
+        "Blood glucose monitoring",
+        "Foot care education",
+        "Insulin administration technique",
+        "Diet counselling"
+      ],
+      "complications": [
+        "Diabetic ketoacidosis",
+        "Hypoglycaemia",
+        "Retinopathy",
+        "Nephropathy",
+        "Neuropathy",
+        "Foot ulcers"
+      ],
+      "prevention": [
+        "Healthy lifestyle",
+        "Weight control",
+        "Screening in at-risk groups"
+      ],
       "patient_education": "Teach self-monitoring, medication adherence, foot care and recognition of hypoglycaemia.",
       "exam_points": "Differentiate Type 1 and Type 2; know diagnostic criteria and management principles."
     }
@@ -119,16 +288,2774 @@
     "sections": {
       "definition": "Wound dressing is a clinical procedure to clean, protect and promote healing of a wound.",
       "causes": "N/A (procedure)",
-      "risk_factors": ["Infection", "Poor technique", "Immunosuppression", "Malnutrition"],
+      "risk_factors": [
+        "Infection",
+        "Poor technique",
+        "Immunosuppression",
+        "Malnutrition"
+      ],
       "pathophysiology": "Dressing supports healing by maintaining a clean environment and preventing infection.",
       "clinical_manifestations": "Assess wound size, depth, exudate, edges and signs of infection.",
-      "investigations": ["Wound swab if infection suspected"],
+      "investigations": [
+        "Wound swab if infection suspected"
+      ],
       "management_principles": "Aseptic technique, appropriate dressing selection, regular review, analgesia before procedure.",
-      "nursing_management": ["Prepare trolley", "Explain procedure", "Perform hand hygiene", "Use aseptic non-touch technique", "Document wound findings"],
-      "complications": ["Wound infection", "Delayed healing", "Pain", "Bleeding"],
-      "prevention": ["Hand hygiene", "Aseptic technique", "Adequate nutrition"],
+      "nursing_management": [
+        "Prepare trolley",
+        "Explain procedure",
+        "Perform hand hygiene",
+        "Use aseptic non-touch technique",
+        "Document wound findings"
+      ],
+      "complications": [
+        "Wound infection",
+        "Delayed healing",
+        "Pain",
+        "Bleeding"
+      ],
+      "prevention": [
+        "Hand hygiene",
+        "Aseptic technique",
+        "Adequate nutrition"
+      ],
       "patient_education": "Keep dressing dry, report signs of infection.",
       "exam_points": "Know sterile vs clean technique and steps of dressing."
+    }
+  },
+  "cell-structure": {
+    "id": "cell-structure",
+    "category": "anatomy",
+    "subject": "cell-tissues",
+    "title": "Cell Structure",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Cell Structure (Cells & Tissues). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "epithelial-tissue": {
+    "id": "epithelial-tissue",
+    "category": "anatomy",
+    "subject": "cell-tissues",
+    "title": "Epithelial Tissue",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Epithelial Tissue (Cells & Tissues). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "connective-tissue": {
+    "id": "connective-tissue",
+    "category": "anatomy",
+    "subject": "cell-tissues",
+    "title": "Connective Tissue",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Connective Tissue (Cells & Tissues). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "bone-structure": {
+    "id": "bone-structure",
+    "category": "anatomy",
+    "subject": "skeletal-system",
+    "title": "Bone Structure",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Bone Structure (Skeletal System). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "skull": {
+    "id": "skull",
+    "category": "anatomy",
+    "subject": "skeletal-system",
+    "title": "Skull",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Skull (Skeletal System). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "vertebral-column": {
+    "id": "vertebral-column",
+    "category": "anatomy",
+    "subject": "skeletal-system",
+    "title": "Vertebral Column",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Vertebral Column (Skeletal System). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "heart-structure": {
+    "id": "heart-structure",
+    "category": "anatomy",
+    "subject": "cardiovascular-anatomy",
+    "title": "Heart Structure",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Heart Structure (Cardiovascular Anatomy). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "blood-vessels": {
+    "id": "blood-vessels",
+    "category": "anatomy",
+    "subject": "cardiovascular-anatomy",
+    "title": "Blood Vessels",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Blood Vessels (Cardiovascular Anatomy). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "circulation": {
+    "id": "circulation",
+    "category": "anatomy",
+    "subject": "cardiovascular-anatomy",
+    "title": "Circulation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Circulation (Cardiovascular Anatomy). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "homeostasis": {
+    "id": "homeostasis",
+    "category": "physiology",
+    "subject": "cell-physiology",
+    "title": "Homeostasis",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Homeostasis (Cell Physiology). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "transport-across-membranes": {
+    "id": "transport-across-membranes",
+    "category": "physiology",
+    "subject": "cell-physiology",
+    "title": "Transport Across Membranes",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Transport Across Membranes (Cell Physiology). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "cardiac-cycle": {
+    "id": "cardiac-cycle",
+    "category": "physiology",
+    "subject": "cardiovascular-physiology",
+    "title": "Cardiac Cycle",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Cardiac Cycle (Cardiovascular Physiology). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "blood-pressure-regulation": {
+    "id": "blood-pressure-regulation",
+    "category": "physiology",
+    "subject": "cardiovascular-physiology",
+    "title": "Blood Pressure Regulation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Blood Pressure Regulation (Cardiovascular Physiology). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "cell-injury": {
+    "id": "cell-injury",
+    "category": "pathology",
+    "subject": "cell-injury",
+    "title": "Cell Injury",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Cell Injury (Cell Injury & Death). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "necrosis-apoptosis": {
+    "id": "necrosis-apoptosis",
+    "category": "pathology",
+    "subject": "cell-injury",
+    "title": "Necrosis Apoptosis",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Necrosis Apoptosis (Cell Injury & Death). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "acute-inflammation": {
+    "id": "acute-inflammation",
+    "category": "pathology",
+    "subject": "inflammation",
+    "title": "Acute Inflammation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Acute Inflammation (Inflammation & Repair). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "chronic-inflammation": {
+    "id": "chronic-inflammation",
+    "category": "pathology",
+    "subject": "inflammation",
+    "title": "Chronic Inflammation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Chronic Inflammation (Inflammation & Repair). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "wound-healing": {
+    "id": "wound-healing",
+    "category": "pathology",
+    "subject": "inflammation",
+    "title": "Wound Healing",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Wound Healing (Inflammation & Repair). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "pharmacokinetics": {
+    "id": "pharmacokinetics",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "title": "Pharmacokinetics",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Pharmacokinetics (General Pharmacology). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "pharmacodynamics": {
+    "id": "pharmacodynamics",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "title": "Pharmacodynamics",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Pharmacodynamics (General Pharmacology). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "drug-administration-routes": {
+    "id": "drug-administration-routes",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "title": "Drug Administration Routes",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Drug Administration Routes (General Pharmacology). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "gram-positive-bacteria": {
+    "id": "gram-positive-bacteria",
+    "category": "microbiology",
+    "subject": "bacteriology",
+    "title": "Gram Positive Bacteria",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Gram Positive Bacteria (Bacteriology). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "gram-negative-bacteria": {
+    "id": "gram-negative-bacteria",
+    "category": "microbiology",
+    "subject": "bacteriology",
+    "title": "Gram Negative Bacteria",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Gram Negative Bacteria (Bacteriology). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "malaria-parasite": {
+    "id": "malaria-parasite",
+    "category": "parasitology",
+    "subject": "protozoa",
+    "title": "Malaria Parasite",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Malaria Parasite (Protozoa). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "amoebiasis": {
+    "id": "amoebiasis",
+    "category": "parasitology",
+    "subject": "protozoa",
+    "title": "Amoebiasis",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Amoebiasis (Protozoa). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "heart-failure": {
+    "id": "heart-failure",
+    "category": "internal-medicine",
+    "subject": "cardiovascular-medicine",
+    "title": "Heart Failure",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Heart Failure (Cardiovascular Medicine). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "asthma": {
+    "id": "asthma",
+    "category": "internal-medicine",
+    "subject": "respiratory-medicine",
+    "title": "Asthma",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Asthma (Respiratory Medicine). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "wound-management": {
+    "id": "wound-management",
+    "category": "surgery",
+    "subject": "general-surgery",
+    "title": "Wound Management",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Wound Management (General Surgery). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "surgical-site-infection": {
+    "id": "surgical-site-infection",
+    "category": "surgery",
+    "subject": "general-surgery",
+    "title": "Surgical Site Infection",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Surgical Site Infection (General Surgery). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "paediatric-pneumonia": {
+    "id": "paediatric-pneumonia",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "title": "Paediatric Pneumonia",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Paediatric Pneumonia (Common Childhood Illnesses). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "diarrhoea-dehydration": {
+    "id": "diarrhoea-dehydration",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "title": "Diarrhoea Dehydration",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Diarrhoea Dehydration (Common Childhood Illnesses). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "malaria-in-children": {
+    "id": "malaria-in-children",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "title": "Malaria In Children",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Malaria In Children (Common Childhood Illnesses). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "antenatal-visits": {
+    "id": "antenatal-visits",
+    "category": "obgyn",
+    "subject": "antenatal-care",
+    "title": "Antenatal Visits",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Antenatal Visits (Antenatal Care). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "danger-signs-pregnancy": {
+    "id": "danger-signs-pregnancy",
+    "category": "obgyn",
+    "subject": "antenatal-care",
+    "title": "Danger Signs Pregnancy",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Danger Signs Pregnancy (Antenatal Care). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "preeclampsia-eclampsia": {
+    "id": "preeclampsia-eclampsia",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "title": "Preeclampsia Eclampsia",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Preeclampsia Eclampsia (Obstetric Emergencies). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "phc-principles": {
+    "id": "phc-principles",
+    "category": "community-health",
+    "subject": "primary-health-care",
+    "title": "Phc Principles",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Phc Principles (Primary Health Care). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "immunisation": {
+    "id": "immunisation",
+    "category": "community-health",
+    "subject": "primary-health-care",
+    "title": "Immunisation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Immunisation (Primary Health Care). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "depression": {
+    "id": "depression",
+    "category": "mental-health",
+    "subject": "common-mental-disorders",
+    "title": "Depression",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Depression (Common Mental Disorders). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "anxiety-disorders": {
+    "id": "anxiety-disorders",
+    "category": "mental-health",
+    "subject": "common-mental-disorders",
+    "title": "Anxiety Disorders",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Anxiety Disorders (Common Mental Disorders). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "basic-life-support": {
+    "id": "basic-life-support",
+    "category": "emergency",
+    "subject": "resuscitation",
+    "title": "Basic Life Support",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Basic Life Support (Resuscitation). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "shock-management": {
+    "id": "shock-management",
+    "category": "emergency",
+    "subject": "resuscitation",
+    "title": "Shock Management",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Shock Management (Resuscitation). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "temperature": {
+    "id": "temperature",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "title": "Temperature",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Temperature (Vital Signs). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "pulse": {
+    "id": "pulse",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "title": "Pulse",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Pulse (Vital Signs). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "respiration": {
+    "id": "respiration",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "title": "Respiration",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Respiration (Vital Signs). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "blood-pressure": {
+    "id": "blood-pressure",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "title": "Blood Pressure",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Blood Pressure (Vital Signs). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "hand-hygiene": {
+    "id": "hand-hygiene",
+    "category": "nursing-fundamentals",
+    "subject": "infection-prevention",
+    "title": "Hand Hygiene",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Hand Hygiene (Infection Prevention). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "aseptic-technique": {
+    "id": "aseptic-technique",
+    "category": "nursing-fundamentals",
+    "subject": "infection-prevention",
+    "title": "Aseptic Technique",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Aseptic Technique (Infection Prevention). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "assessment": {
+    "id": "assessment",
+    "category": "nursing-fundamentals",
+    "subject": "nursing-process",
+    "title": "Assessment",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Assessment (Nursing Process). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "nursing-diagnosis": {
+    "id": "nursing-diagnosis",
+    "category": "nursing-fundamentals",
+    "subject": "nursing-process",
+    "title": "Nursing Diagnosis",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Nursing Diagnosis (Nursing Process). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "planning": {
+    "id": "planning",
+    "category": "nursing-fundamentals",
+    "subject": "nursing-process",
+    "title": "Planning",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Planning (Nursing Process). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "implementation": {
+    "id": "implementation",
+    "category": "nursing-fundamentals",
+    "subject": "nursing-process",
+    "title": "Implementation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Implementation (Nursing Process). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "evaluation": {
+    "id": "evaluation",
+    "category": "nursing-fundamentals",
+    "subject": "nursing-process",
+    "title": "Evaluation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Evaluation (Nursing Process). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "pneumonia-nursing-care": {
+    "id": "pneumonia-nursing-care",
+    "category": "medical-surgical-nursing",
+    "subject": "respiratory-nursing",
+    "title": "Pneumonia Nursing Care",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Pneumonia Nursing Care (Respiratory Nursing). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "oxygen-therapy": {
+    "id": "oxygen-therapy",
+    "category": "medical-surgical-nursing",
+    "subject": "respiratory-nursing",
+    "title": "Oxygen Therapy",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Oxygen Therapy (Respiratory Nursing). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "heart-failure-nursing-care": {
+    "id": "heart-failure-nursing-care",
+    "category": "medical-surgical-nursing",
+    "subject": "cardiovascular-nursing",
+    "title": "Heart Failure Nursing Care",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Heart Failure Nursing Care (Cardiovascular Nursing). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "growth-monitoring": {
+    "id": "growth-monitoring",
+    "category": "mch",
+    "subject": "child-health",
+    "title": "Growth Monitoring",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Growth Monitoring (Child Health). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "immunisation-schedule": {
+    "id": "immunisation-schedule",
+    "category": "mch",
+    "subject": "child-health",
+    "title": "Immunisation Schedule",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Immunisation Schedule (Child Health). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "stages-of-labour": {
+    "id": "stages-of-labour",
+    "category": "midwifery",
+    "subject": "normal-labour",
+    "title": "Stages Of Labour",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Stages Of Labour (Normal Labour). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "partograph": {
+    "id": "partograph",
+    "category": "midwifery",
+    "subject": "normal-labour",
+    "title": "Partograph",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Partograph (Normal Labour). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "postnatal-visits": {
+    "id": "postnatal-visits",
+    "category": "midwifery",
+    "subject": "postnatal-care",
+    "title": "Postnatal Visits",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Postnatal Visits (Postnatal Care). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "breastfeeding-support": {
+    "id": "breastfeeding-support",
+    "category": "midwifery",
+    "subject": "postnatal-care",
+    "title": "Breastfeeding Support",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Breastfeeding Support (Postnatal Care). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "urinary-catheterisation": {
+    "id": "urinary-catheterisation",
+    "category": "clinical-procedures",
+    "subject": "basic-procedures",
+    "title": "Urinary Catheterisation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Urinary Catheterisation (Basic Procedures). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "iv-cannulation": {
+    "id": "iv-cannulation",
+    "category": "clinical-procedures",
+    "subject": "basic-procedures",
+    "title": "Iv Cannulation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Iv Cannulation (Basic Procedures). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "dengue": {
+    "id": "dengue",
+    "category": "tropical-medicine",
+    "subject": "vector-borne",
+    "title": "Dengue",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Dengue (Vector-Borne Diseases). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "tuberculosis": {
+    "id": "tuberculosis",
+    "category": "infectious-diseases",
+    "subject": "common-infections",
+    "title": "Tuberculosis",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Tuberculosis (Common Infections). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "hiv-aids": {
+    "id": "hiv-aids",
+    "category": "infectious-diseases",
+    "subject": "common-infections",
+    "title": "Hiv Aids",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Hiv Aids (Common Infections). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "protein-energy-malnutrition": {
+    "id": "protein-energy-malnutrition",
+    "category": "nutrition",
+    "subject": "malnutrition",
+    "title": "Protein Energy Malnutrition",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Protein Energy Malnutrition (Malnutrition). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "micronutrient-deficiencies": {
+    "id": "micronutrient-deficiencies",
+    "category": "nutrition",
+    "subject": "malnutrition",
+    "title": "Micronutrient Deficiencies",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Micronutrient Deficiencies (Malnutrition). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "autonomy": {
+    "id": "autonomy",
+    "category": "ethics",
+    "subject": "principles",
+    "title": "Autonomy",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Autonomy (Ethical Principles). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "beneficence": {
+    "id": "beneficence",
+    "category": "ethics",
+    "subject": "principles",
+    "title": "Beneficence",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Beneficence (Ethical Principles). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "confidentiality": {
+    "id": "confidentiality",
+    "category": "ethics",
+    "subject": "principles",
+    "title": "Confidentiality",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Confidentiality (Ethical Principles). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "study-designs": {
+    "id": "study-designs",
+    "category": "research",
+    "subject": "research-methods",
+    "title": "Study Designs",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Study Designs (Research Methods). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "sampling": {
+    "id": "sampling",
+    "category": "research",
+    "subject": "research-methods",
+    "title": "Sampling",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Sampling (Research Methods). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "bleeding-control": {
+    "id": "bleeding-control",
+    "category": "first-aid",
+    "subject": "basic-first-aid",
+    "title": "Bleeding Control",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Bleeding Control (Basic First Aid). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "fracture-immobilisation": {
+    "id": "fracture-immobilisation",
+    "category": "first-aid",
+    "subject": "basic-first-aid",
+    "title": "Fracture Immobilisation",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Fracture Immobilisation (Basic First Aid). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
+    }
+  },
+  "cpr": {
+    "id": "cpr",
+    "category": "first-aid",
+    "subject": "basic-first-aid",
+    "title": "Cpr",
+    "review_status": "draft",
+    "reference": "Uganda Clinical Guidelines / WHO / standard textbooks — verify before use",
+    "sections": {
+      "definition": "Learning topic: Cpr (Basic First Aid). This starter entry needs full medical review before clinical use.",
+      "causes": "Refer to authoritative sources (Uganda Clinical Guidelines, WHO, recognised textbooks) for causes.",
+      "risk_factors": [
+        "Verify risk factors from current guidelines"
+      ],
+      "pathophysiology": "Add pathophysiology from a verified textbook.",
+      "clinical_manifestations": [
+        "Add signs and symptoms from a verified reference"
+      ],
+      "investigations": [
+        "Add relevant investigations from guidelines"
+      ],
+      "management_principles": "Follow current Uganda Clinical Guidelines and institutional protocols.",
+      "nursing_management": [
+        "Assess and monitor patient",
+        "Follow doctor's orders and nursing protocols",
+        "Document and escalate when needed"
+      ],
+      "complications": [
+        "Add complications from verified reference"
+      ],
+      "prevention": [
+        "Add prevention measures from guidelines"
+      ],
+      "patient_education": "Educate patient on condition, treatment adherence and danger signs.",
+      "exam_points": "Key points to revise from verified textbook and guidelines."
     }
   }
 }

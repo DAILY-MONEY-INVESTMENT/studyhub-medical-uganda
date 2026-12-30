@@ -37,4 +37,6 @@ const router = new Router({
 
 import { secureExternalLinks } from "./security.js";
 window.addEventListener("hashchange", secureExternalLinks);
+import { initInstallPrompt } from "./install-prompt.js";
+initInstallPrompt();
 router.start("#/dashboard");

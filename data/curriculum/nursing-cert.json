@@ -405,6 +405,17 @@
                     "mh-2-2-emergencies",
                     "mh-2-2-community-rehab"
                   ]
+                },
+                {
+                  "name": "Occupational Health — Official Notes",
+                  "subtopics": [
+                    "occ-2-2-hazards",
+                    "occ-2-2-effects-prevention",
+                    "occ-2-2-nurse-role-safety",
+                    "occ-2-2-compensation-ppe",
+                    "occ-2-2-healthcare-waste",
+                    "occ-2-2-injection-safety"
+                  ]
                 }
               ]
             },

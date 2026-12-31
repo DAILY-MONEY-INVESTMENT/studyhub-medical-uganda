@@ -5078,5 +5078,1965 @@
       ],
       "exam_points": "Define community health and its key activities."
     }
+  },
+  "first-aid-principles": {
+    "id": "first-aid-principles",
+    "category": "first-aid",
+    "subject": "certificate-nursing",
+    "title": "First Aid Principles",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "First aid is immediate care given to an injured or ill person before professional help arrives. Aims: preserve life, prevent worsening, promote recovery.",
+      "key_points": [
+        "Scene safety first",
+        "Assess ABC: Airway, Breathing, Circulation",
+        "Call for help",
+        "Provide care within training",
+        "Do no harm"
+      ],
+      "management_principles": "Scene safety first · Assess ABC: Airway, Breathing, Circulation · Call for help · Provide care within training · Do no harm",
+      "nursing_management": [
+        "Follow emergency protocol",
+        "Document actions and time",
+        "Reassure patient",
+        "Handover to professionals"
+      ],
+      "exam_points": "State aims, principles, and priorities of first aid."
+    }
+  },
+  "shock-first-aid": {
+    "id": "shock-first-aid",
+    "category": "first-aid",
+    "subject": "certificate-nursing",
+    "title": "First Aid for Shock",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Shock is inadequate tissue perfusion; it is life-threatening and requires urgent first aid.",
+      "key_points": [
+        "Signs: pale/cold clammy skin, rapid weak pulse, rapid breathing, confusion",
+        "Lay flat, elevate legs if appropriate",
+        "Keep warm",
+        "Do not give food/drink",
+        "Urgent referral"
+      ],
+      "management_principles": "Signs: pale/cold clammy skin, rapid weak pulse, rapid breathing, confusion · Lay flat, elevate legs if appropriate · Keep warm · Do not give food/drink · Urgent referral",
+      "nursing_management": [
+        "Monitor vital signs",
+        "Reassure patient",
+        "Prepare for evacuation",
+        "Document"
+      ],
+      "exam_points": "Recognise shock and outline first aid measures."
+    }
+  },
+  "burns-first-aid": {
+    "id": "burns-first-aid",
+    "category": "first-aid",
+    "subject": "certificate-nursing",
+    "title": "First Aid for Burns",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Burns cause tissue damage from heat, chemicals, electricity, or radiation.",
+      "key_points": [
+        "Cool with clean running water for 20 minutes",
+        "Remove jewellery/constricting items",
+        "Cover with clean non-fluffy dressing",
+        "Do not apply butter/oil",
+        "Assess airway in facial burns"
+      ],
+      "management_principles": "Cool with clean running water for 20 minutes · Remove jewellery/constricting items · Cover with clean non-fluffy dressing · Do not apply butter/oil · Assess airway in facial burns",
+      "nursing_management": [
+        "Maintain airway",
+        "Prevent infection",
+        "Provide pain relief",
+        "Refer severe burns"
+      ],
+      "exam_points": "Describe first aid for burns and signs requiring urgent referral."
+    }
+  },
+  "microbiology-introduction": {
+    "id": "microbiology-introduction",
+    "category": "microbiology",
+    "subject": "certificate-nursing",
+    "title": "Introduction to Microbiology",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Microbiology is the study of microorganisms: bacteria, viruses, fungi, and parasites.",
+      "key_points": [
+        "Microorganisms cause disease",
+        "Sterile vs non-sterile sites",
+        "Normal flora",
+        "Pathogens vs commensals",
+        "Laboratory diagnosis"
+      ],
+      "management_principles": "Microorganisms cause disease · Sterile vs non-sterile sites · Normal flora · Pathogens vs commensals · Laboratory diagnosis",
+      "nursing_management": [
+        "Understand infection prevention",
+        "Hand hygiene",
+        "Aseptic technique"
+      ],
+      "exam_points": "Define microbiology and classify microorganisms."
+    }
+  },
+  "bacteria": {
+    "id": "bacteria",
+    "category": "microbiology",
+    "subject": "certificate-nursing",
+    "title": "Bacteria",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Single-celled organisms; classified by shape (cocci, bacilli, spirilla) and Gram stain.",
+      "key_points": [
+        "Gram-positive: purple (e.g., Staphylococcus, Streptococcus)",
+        "Gram-negative: pink (e.g., E. coli, Klebsiella)",
+        "Shapes: cocci, bacilli, spirilla",
+        "Reproduce by binary fission"
+      ],
+      "management_principles": "Gram-positive: purple (e.g., Staphylococcus, Streptococcus) · Gram-negative: pink (e.g., E. coli, Klebsiella) · Shapes: cocci, bacilli, spirilla · Reproduce by binary fission",
+      "nursing_management": [
+        "Understand antibiotic selection",
+        "Hand hygiene",
+        "Aseptic technique"
+      ],
+      "exam_points": "Classify bacteria by shape and Gram stain; give examples."
+    }
+  },
+  "viruses": {
+    "id": "viruses",
+    "category": "microbiology",
+    "subject": "certificate-nursing",
+    "title": "Viruses",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Acellular infectious agents that replicate inside host cells.",
+      "key_points": [
+        "Cannot reproduce outside host",
+        "Cause: HIV, hepatitis, measles, polio, COVID-19",
+        "Prevented by vaccines",
+        "Treated with antivirals"
+      ],
+      "management_principles": "Cannot reproduce outside host · Cause: HIV, hepatitis, measles, polio, COVID-19 · Prevented by vaccines · Treated with antivirals",
+      "nursing_management": [
+        "Isolation precautions",
+        "Immunisation",
+        "Hand hygiene"
+      ],
+      "exam_points": "Define viruses and give examples of viral diseases."
+    }
+  },
+  "fungi": {
+    "id": "fungi",
+    "category": "microbiology",
+    "subject": "certificate-nursing",
+    "title": "Fungi",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Eukaryotic organisms including yeasts and moulds; cause superficial and systemic infections.",
+      "key_points": [
+        "Yeasts (e.g., Candida)",
+        "Moulds",
+        "Superficial vs systemic infections",
+        "Treated with antifungals"
+      ],
+      "management_principles": "Yeasts (e.g., Candida) · Moulds · Superficial vs systemic infections · Treated with antifungals",
+      "nursing_management": [
+        "Maintain skin hygiene",
+        "Dry skin folds",
+        "Aseptic technique"
+      ],
+      "exam_points": "Define fungi and give examples of fungal infections."
+    }
+  },
+  "personal-hygiene": {
+    "id": "personal-hygiene",
+    "category": "community-health",
+    "subject": "certificate-nursing",
+    "title": "Personal Hygiene",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Practices that maintain cleanliness and health of the body.",
+      "key_points": [
+        "Bathing",
+        "Oral hygiene",
+        "Hand hygiene",
+        "Nail and hair care",
+        "Clean clothing",
+        "Menstrual hygiene"
+      ],
+      "management_principles": "Bathing · Oral hygiene · Hand hygiene · Nail and hair care · Clean clothing · Menstrual hygiene",
+      "nursing_management": [
+        "Educate patients",
+        "Maintain own hygiene",
+        "Model good practices"
+      ],
+      "exam_points": "Describe principles of personal hygiene."
+    }
+  },
+  "communicable-diseases": {
+    "id": "communicable-diseases",
+    "category": "community-health",
+    "subject": "certificate-nursing",
+    "title": "Concepts in Communicable Diseases",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Diseases transmitted from person to person or animal to person.",
+      "key_points": [
+        "Chain of infection",
+        "Modes of transmission: contact, droplet, airborne, vector-borne",
+        "Prevention: immunisation, hygiene, isolation",
+        "Reporting notifiable diseases"
+      ],
+      "management_principles": "Chain of infection · Modes of transmission: contact, droplet, airborne, vector-borne · Prevention: immunisation, hygiene, isolation · Reporting notifiable diseases",
+      "nursing_management": [
+        "Break the chain",
+        "Health education",
+        "Report notifiable diseases"
+      ],
+      "exam_points": "Explain the chain of infection and modes of transmission."
+    }
+  },
+  "patient-history": {
+    "id": "patient-history",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Taking Patient History",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Systematic collection of subjective and objective information about the patient's health.",
+      "key_points": [
+        "Demographics",
+        "Presenting complaint",
+        "History of presenting illness",
+        "Past medical/surgical history",
+        "Drug/allergy history",
+        "Family/social history",
+        "Review of systems"
+      ],
+      "management_principles": "Demographics · Presenting complaint · History of presenting illness · Past medical/surgical history · Drug/allergy history · Family/social history · Review of systems",
+      "nursing_management": [
+        "Establish rapport",
+        "Maintain confidentiality",
+        "Document accurately",
+        "Use open-ended questions"
+      ],
+      "exam_points": "List components of a patient history and communication skills."
+    }
+  },
+  "physical-examination": {
+    "id": "physical-examination",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Physical Examination",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Systematic assessment of the body using inspection, palpation, percussion, and auscultation.",
+      "key_points": [
+        "Inspection",
+        "Palpation",
+        "Percussion",
+        "Auscultation",
+        "Measure vital signs",
+        "Examine systems"
+      ],
+      "management_principles": "Inspection · Palpation · Percussion · Auscultation · Measure vital signs · Examine systems",
+      "nursing_management": [
+        "Explain to patient",
+        "Ensure privacy",
+        "Use correct technique",
+        "Document findings"
+      ],
+      "exam_points": "Describe the four techniques of physical examination."
+    }
+  },
+  "nursing-care-plan": {
+    "id": "nursing-care-plan",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Making a Nursing Care Plan",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A written plan of nursing care based on assessed needs and nursing diagnosis.",
+      "key_points": [
+        "Assessment data",
+        "Nursing diagnosis",
+        "Goals/outcomes",
+        "Interventions",
+        "Rationale",
+        "Evaluation"
+      ],
+      "management_principles": "Assessment data · Nursing diagnosis · Goals/outcomes · Interventions · Rationale · Evaluation",
+      "nursing_management": [
+        "Use SMART goals",
+        "Involve patient/family",
+        "Review and update plan"
+      ],
+      "exam_points": "Outline the components of a nursing care plan."
+    }
+  },
+  "circulatory-disorders": {
+    "id": "circulatory-disorders",
+    "category": "internal-medicine",
+    "subject": "certificate-nursing",
+    "title": "Circulatory System Disorders",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Disorders affecting the heart and blood vessels, including hypertension, heart failure, and ischaemic heart disease.",
+      "key_points": [
+        "Hypertension",
+        "Heart failure",
+        "Ischaemic heart disease",
+        "Arrhythmias",
+        "Rheumatic heart disease"
+      ],
+      "management_principles": "Hypertension · Heart failure · Ischaemic heart disease · Arrhythmias · Rheumatic heart disease",
+      "nursing_management": [
+        "Monitor vital signs",
+        "Educate on lifestyle",
+        "Administer prescribed drugs"
+      ],
+      "exam_points": "List common circulatory disorders and their nursing care."
+    }
+  },
+  "anaemia": {
+    "id": "anaemia",
+    "category": "internal-medicine",
+    "subject": "certificate-nursing",
+    "title": "Anaemia",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Anaemia is a reduction in haemoglobin or red blood cell count below normal for age and sex.",
+      "key_points": [
+        "Types: iron deficiency, haemolytic, aplastic, megaloblastic",
+        "Causes: blood loss, poor diet, infection, chronic disease",
+        "Symptoms: pallor, fatigue, breathlessness, dizziness"
+      ],
+      "management_principles": "Types: iron deficiency, haemolytic, aplastic, megaloblastic · Causes: blood loss, poor diet, infection, chronic disease · Symptoms: pallor, fatigue, breathlessness, dizziness",
+      "nursing_management": [
+        "Monitor Hb",
+        "Provide iron-rich diet",
+        "Administer prescribed supplements",
+        "Educate on compliance"
+      ],
+      "exam_points": "Define anaemia, list types, causes, and nursing care."
+    }
+  },
+  "leukaemia": {
+    "id": "leukaemia",
+    "category": "internal-medicine",
+    "subject": "certificate-nursing",
+    "title": "Leukaemia",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Leukaemia is a cancer of blood-forming tissues, causing abnormal white blood cells.",
+      "key_points": [
+        "Acute vs chronic",
+        "Types: ALL, AML, CLL, CML",
+        "Symptoms: fever, pallor, bleeding, infections, bone pain"
+      ],
+      "management_principles": "Acute vs chronic · Types: ALL, AML, CLL, CML · Symptoms: fever, pallor, bleeding, infections, bone pain",
+      "nursing_management": [
+        "Infection prevention",
+        "Psychological support",
+        "Monitor CBC",
+        "Administer chemotherapy per protocol"
+      ],
+      "exam_points": "Define leukaemia, state types and clinical features."
+    }
+  },
+  "coagulation-disorders": {
+    "id": "coagulation-disorders",
+    "category": "internal-medicine",
+    "subject": "certificate-nursing",
+    "title": "Coagulation Disorders",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Disorders of blood clotting including haemophilia and thrombocytopenia.",
+      "key_points": [
+        "Prolonged bleeding",
+        "Easy bruising",
+        "Petechiae",
+        "Causes: inherited or acquired"
+      ],
+      "management_principles": "Prolonged bleeding · Easy bruising · Petechiae · Causes: inherited or acquired",
+      "nursing_management": [
+        "Monitor bleeding",
+        "Prevent injury",
+        "Administer prescribed therapy",
+        "Educate on precautions"
+      ],
+      "exam_points": "Define coagulation disorders and outline management."
+    }
+  },
+  "respiratory-conditions": {
+    "id": "respiratory-conditions",
+    "category": "internal-medicine",
+    "subject": "certificate-nursing",
+    "title": "Conditions of the Respiratory System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Common respiratory conditions include pneumonia, asthma, bronchitis, and tuberculosis.",
+      "key_points": [
+        "Cough, sputum, breathlessness, chest pain",
+        "Assess respiratory rate and oxygen saturation",
+        "Diagnostic tests: chest X-ray, sputum"
+      ],
+      "management_principles": "Cough, sputum, breathlessness, chest pain · Assess respiratory rate and oxygen saturation · Diagnostic tests: chest X-ray, sputum",
+      "nursing_management": [
+        "Position upright",
+        "Monitor SpO2",
+        "Administer oxygen",
+        "Provide prescribed drugs"
+      ],
+      "exam_points": "Outline assessment and nursing management of common respiratory conditions."
+    }
+  },
+  "drug-routes": {
+    "id": "drug-routes",
+    "category": "pharmacology",
+    "subject": "certificate-nursing",
+    "title": "Drug Administration Routes",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Route is the path by which a drug enters the body.",
+      "key_points": [
+        "Oral, sublingual, IV, IM, SC, topical, rectal, inhalation",
+        "Onset varies: IV fastest",
+        "Bioavailability differs by route"
+      ],
+      "management_principles": "Oral, sublingual, IV, IM, SC, topical, rectal, inhalation · Onset varies: IV fastest · Bioavailability differs by route",
+      "nursing_management": [
+        "Follow 5 Rights",
+        "Check allergies",
+        "Use aseptic technique for injectables"
+      ],
+      "exam_points": "Compare routes and their advantages/disadvantages."
+    }
+  },
+  "surgical-infections": {
+    "id": "surgical-infections",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Specific Surgical Infections",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Infections occurring in surgical patients including wound infections, abscesses, and tetanus.",
+      "key_points": [
+        "Aseptic technique prevents infection",
+        "Signs: redness, swelling, pain, pus, fever",
+        "Treatment: antibiotics, drainage, debridement"
+      ],
+      "management_principles": "Aseptic technique prevents infection · Signs: redness, swelling, pain, pus, fever · Treatment: antibiotics, drainage, debridement",
+      "nursing_management": [
+        "Monitor wound",
+        "Aseptic dressing",
+        "Administer antibiotics",
+        "Educate patient"
+      ],
+      "exam_points": "Identify common surgical infections and their management."
+    }
+  },
+  "surgical-shock": {
+    "id": "surgical-shock",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Surgical Shock",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A state of inadequate tissue perfusion due to haemorrhage, fluid loss, or sepsis.",
+      "key_points": [
+        "Signs: tachycardia, hypotension, cold clammy skin, altered consciousness",
+        "Causes: blood loss, fluid loss, sepsis, trauma",
+        "Management: ABC, fluids, blood, treat cause"
+      ],
+      "management_principles": "Signs: tachycardia, hypotension, cold clammy skin, altered consciousness · Causes: blood loss, fluid loss, sepsis, trauma · Management: ABC, fluids, blood, treat cause",
+      "nursing_management": [
+        "Monitor vital signs",
+        "Ensure IV access",
+        "Keep warm",
+        "Urgent referral"
+      ],
+      "exam_points": "Define surgical shock and describe signs and management."
+    }
+  },
+  "burns": {
+    "id": "burns",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Burns",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Burns are tissue damage caused by heat, chemicals, electricity, or radiation.",
+      "key_points": [
+        "Causes: flame, scalds, chemicals, electricity",
+        "Assessment: depth and extent (rule of 9s)",
+        "Fluid loss and infection risk",
+        "Management: cooling, fluids, dressings, analgesia"
+      ],
+      "management_principles": "Causes: flame, scalds, chemicals, electricity · Assessment: depth and extent (rule of 9s) · Fluid loss and infection risk · Management: cooling, fluids, dressings, analgesia",
+      "nursing_management": [
+        "Airway assessment",
+        "Fluid balance",
+        "Pain relief",
+        "Infection prevention",
+        "Referral for severe burns"
+      ],
+      "exam_points": "Classify burns by depth and extent; describe first aid and nursing care."
+    }
+  },
+  "haemorrhage": {
+    "id": "haemorrhage",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Haemorrhage",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Haemorrhage is bleeding due to disruption of blood vessels.",
+      "key_points": [
+        "Types: arterial, venous, capillary",
+        "External vs internal",
+        "Signs: bleeding, pallor, tachycardia, hypotension",
+        "Management: pressure, fluids, blood, surgery"
+      ],
+      "management_principles": "Types: arterial, venous, capillary · External vs internal · Signs: bleeding, pallor, tachycardia, hypotension · Management: pressure, fluids, blood, surgery",
+      "nursing_management": [
+        "Identify bleeding",
+        "Apply pressure",
+        "Monitor vital signs",
+        "Prepare for intervention"
+      ],
+      "exam_points": "Classify haemorrhage and describe first aid and nursing care."
+    }
+  },
+  "blood-transfusion": {
+    "id": "blood-transfusion",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Blood Transfusion",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Transfusion is the administration of blood or blood products intravenously.",
+      "key_points": [
+        "Indications: severe anaemia, blood loss, shock",
+        "Check compatibility and patient identity",
+        "Use correct giving set",
+        "Monitor for reactions"
+      ],
+      "management_principles": "Indications: severe anaemia, blood loss, shock · Check compatibility and patient identity · Use correct giving set · Monitor for reactions",
+      "nursing_management": [
+        "Explain procedure",
+        "Check blood with second person",
+        "Monitor vital signs closely",
+        "Report reactions immediately"
+      ],
+      "exam_points": "Describe principles of safe blood transfusion and recognition of reactions."
+    }
+  },
+  "fluid-electrolyte": {
+    "id": "fluid-electrolyte",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Fluids and Electrolyte Imbalance",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Imbalance occurs when fluid intake and output or electrolyte levels are disrupted.",
+      "key_points": [
+        "Dehydration, overhydration",
+        "Electrolytes: sodium, potassium, calcium, chloride",
+        "Signs depend on type and severity",
+        "Management: replace losses, monitor balance"
+      ],
+      "management_principles": "Dehydration, overhydration · Electrolytes: sodium, potassium, calcium, chloride · Signs depend on type and severity · Management: replace losses, monitor balance",
+      "nursing_management": [
+        "Fluid balance chart",
+        "Monitor output",
+        "Administer IV fluids per prescription",
+        "Watch for complications"
+      ],
+      "exam_points": "Describe fluid and electrolyte balance and nursing management."
+    }
+  },
+  "tumours": {
+    "id": "tumours",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Tumours",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A tumour is an abnormal growth of tissue; benign or malignant.",
+      "key_points": [
+        "Benign: slow-growing, localised",
+        "Malignant: invasive, may spread (metastasis)",
+        "Diagnosis: biopsy, imaging",
+        "Treatment: surgery, chemotherapy, radiotherapy"
+      ],
+      "management_principles": "Benign: slow-growing, localised · Malignant: invasive, may spread (metastasis) · Diagnosis: biopsy, imaging · Treatment: surgery, chemotherapy, radiotherapy",
+      "nursing_management": [
+        "Support patient",
+        "Manage symptoms",
+        "Educate on follow-up",
+        "Palliative care when appropriate"
+      ],
+      "exam_points": "Define tumour, differentiate benign vs malignant, and outline management principles."
+    }
+  },
+  "fractures": {
+    "id": "fractures",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Fractures",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A fracture is a break in the continuity of bone.",
+      "key_points": [
+        "Types: closed, open, comminuted, greenstick",
+        "Signs: pain, deformity, swelling, inability to move limb",
+        "Management: reduction, immobilisation, rehabilitation"
+      ],
+      "management_principles": "Types: closed, open, comminuted, greenstick · Signs: pain, deformity, swelling, inability to move limb · Management: reduction, immobilisation, rehabilitation",
+      "nursing_management": [
+        "Immobilise",
+        "Check circulation",
+        "Pain relief",
+        "Monitor for complications"
+      ],
+      "exam_points": "Classify fractures and outline first aid and nursing care."
+    }
+  },
+  "wounds": {
+    "id": "wounds",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Wounds",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A wound is a break in the skin or mucous membrane.",
+      "key_points": [
+        "Types: incised, lacerated, puncture, avulsion",
+        "Healing phases: haemostasis, inflammation, proliferation, remodelling",
+        "Management: cleaning, dressing, infection prevention"
+      ],
+      "management_principles": "Types: incised, lacerated, puncture, avulsion · Healing phases: haemostasis, inflammation, proliferation, remodelling · Management: cleaning, dressing, infection prevention",
+      "nursing_management": [
+        "Aseptic technique",
+        "Monitor healing",
+        "Provide pain relief",
+        "Educate patient"
+      ],
+      "exam_points": "Describe types of wounds and principles of wound care."
+    }
+  },
+  "gynaecological-conditions": {
+    "id": "gynaecological-conditions",
+    "category": "obgyn",
+    "subject": "certificate-nursing",
+    "title": "Gynaecological Conditions",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Common gynaecological conditions include infections, fibroids, ovarian cysts, and cancer.",
+      "key_points": [
+        "Vaginal discharge",
+        "Pelvic pain",
+        "Abnormal bleeding",
+        "Infertility"
+      ],
+      "management_principles": "Vaginal discharge · Pelvic pain · Abnormal bleeding · Infertility",
+      "nursing_management": [
+        "Maintain privacy",
+        "Provide health education",
+        "Assist investigations",
+        "Support emotionally"
+      ],
+      "exam_points": "Identify common gynaecological conditions and nursing care."
+    }
+  },
+  "menstrual-disorders": {
+    "id": "menstrual-disorders",
+    "category": "obgyn",
+    "subject": "certificate-nursing",
+    "title": "Menstrual Disorders",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Conditions affecting normal menstrual cycle: amenorrhoea, menorrhagia, dysmenorrhoea.",
+      "key_points": [
+        "Amenorrhoea — absent periods",
+        "Menorrhagia — heavy periods",
+        "Dysmenorrhoea — painful periods",
+        "Causes vary"
+      ],
+      "management_principles": "Amenorrhoea — absent periods · Menorrhagia — heavy periods · Dysmenorrhoea — painful periods · Causes vary",
+      "nursing_management": [
+        "Assess menstrual history",
+        "Provide analgesia",
+        "Refer for investigation",
+        "Provide support"
+      ],
+      "exam_points": "Define common menstrual disorders and nursing role."
+    }
+  },
+  "growth-development": {
+    "id": "growth-development",
+    "category": "paediatrics",
+    "subject": "certificate-nursing",
+    "title": "Growth and Development",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Growth is increase in size; development is increase in function/complexity.",
+      "key_points": [
+        "Milestones in infancy and childhood",
+        "Growth charts",
+        "Developmental screening",
+        "Factors affecting growth"
+      ],
+      "management_principles": "Milestones in infancy and childhood · Growth charts · Developmental screening · Factors affecting growth",
+      "nursing_management": [
+        "Monitor weight and height",
+        "Plot growth chart",
+        "Educate parents",
+        "Refer if delayed"
+      ],
+      "exam_points": "Describe principles of growth and development and common milestones."
+    }
+  },
+  "childhood-illnesses": {
+    "id": "childhood-illnesses",
+    "category": "paediatrics",
+    "subject": "certificate-nursing",
+    "title": "Common Childhood Illnesses",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Includes pneumonia, diarrhoea, malaria, malnutrition, measles, and HIV/AIDS.",
+      "key_points": [
+        "Assess according to IMCI",
+        "Identify danger signs",
+        "Provide treatment per protocol",
+        "Refer severe cases"
+      ],
+      "management_principles": "Assess according to IMCI · Identify danger signs · Provide treatment per protocol · Refer severe cases",
+      "nursing_management": [
+        "Danger sign assessment",
+        "Give prescribed treatment",
+        "Teach caregivers",
+        "Follow up"
+      ],
+      "exam_points": "Identify common childhood illnesses and their management."
+    }
+  },
+  "cns-conditions": {
+    "id": "cns-conditions",
+    "category": "internal-medicine",
+    "subject": "certificate-nursing",
+    "title": "Medical Conditions of the Central Nervous System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Conditions include meningitis, epilepsy, stroke, and encephalitis.",
+      "key_points": [
+        "Headache, convulsions, altered consciousness, fever",
+        "Diagnosis: LP, imaging",
+        "Management: treat cause, supportive care"
+      ],
+      "management_principles": "Headache, convulsions, altered consciousness, fever · Diagnosis: LP, imaging · Management: treat cause, supportive care",
+      "nursing_management": [
+        "Monitor conscious level",
+        "Safety precautions",
+        "Administer prescribed drugs",
+        "Assist procedures"
+      ],
+      "exam_points": "Describe common CNS conditions and nursing care."
+    }
+  },
+  "endocrine-conditions": {
+    "id": "endocrine-conditions",
+    "category": "internal-medicine",
+    "subject": "certificate-nursing",
+    "title": "Medical Conditions of the Endocrine System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Conditions include diabetes mellitus, thyroid disorders, and adrenal disorders.",
+      "key_points": [
+        "Diabetes: hyperglycaemia, polyuria, polydipsia",
+        "Thyroid: hyper/hypothyroidism",
+        "Management: hormones, monitoring, education"
+      ],
+      "management_principles": "Diabetes: hyperglycaemia, polyuria, polydipsia · Thyroid: hyper/hypothyroidism · Management: hormones, monitoring, education",
+      "nursing_management": [
+        "Monitor blood glucose",
+        "Administer prescribed drugs",
+        "Education on self-care",
+        "Support"
+      ],
+      "exam_points": "Describe common endocrine conditions and nursing management."
+    }
+  },
+  "antimicrobials": {
+    "id": "antimicrobials",
+    "category": "pharmacology",
+    "subject": "certificate-nursing",
+    "title": "Specific Antimicrobial Agents",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Antimicrobials are drugs that treat infections caused by microorganisms.",
+      "key_points": [
+        "Classes: antibiotics, antivirals, antifungals, antimalarials",
+        "Selection based on organism and sensitivity",
+        "Adherence prevents resistance"
+      ],
+      "management_principles": "Classes: antibiotics, antivirals, antifungals, antimalarials · Selection based on organism and sensitivity · Adherence prevents resistance",
+      "nursing_management": [
+        "Administer correct dose",
+        "Monitor response",
+        "Educate on completion",
+        "Watch for reactions"
+      ],
+      "exam_points": "Classify antimicrobials and state principles of use."
+    }
+  },
+  "drugs-body-systems": {
+    "id": "drugs-body-systems",
+    "category": "pharmacology",
+    "subject": "certificate-nursing",
+    "title": "Medicines Acting on Specific Body Systems",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Drugs that act on cardiovascular, respiratory, GI, and other body systems.",
+      "key_points": [
+        "Cardiovascular drugs (antihypertensives, diuretics)",
+        "Respiratory drugs (bronchodilators)",
+        "GI drugs (antacids, antiemetics)"
+      ],
+      "management_principles": "Cardiovascular drugs (antihypertensives, diuretics) · Respiratory drugs (bronchodilators) · GI drugs (antacids, antiemetics)",
+      "nursing_management": [
+        "Verify prescription",
+        "Monitor response",
+        "Report side effects",
+        "Educate"
+      ],
+      "exam_points": "Explain action and nursing considerations for common drugs by system."
+    }
+  },
+  "therapeutic-agents": {
+    "id": "therapeutic-agents",
+    "category": "pharmacology",
+    "subject": "certificate-nursing",
+    "title": "Therapeutic Agents",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Drugs used to treat specific conditions or symptoms (analgesics, antipyretics, antiemetics).",
+      "key_points": [
+        "Classify by therapeutic use",
+        "Know common indications",
+        "Watch for adverse effects"
+      ],
+      "management_principles": "Classify by therapeutic use · Know common indications · Watch for adverse effects",
+      "nursing_management": [
+        "Administer correctly",
+        "Monitor patient",
+        "Educate",
+        "Document"
+      ],
+      "exam_points": "Identify common therapeutic agents and their uses."
+    }
+  },
+  "head-injury": {
+    "id": "head-injury",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Head Injury",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Trauma to the head causing injury to the scalp, skull, brain, or vessels.",
+      "key_points": [
+        "Causes: road traffic accidents, falls, assault",
+        "Signs: loss of consciousness, confusion, headache, vomiting, unequal pupils",
+        "Assess GCS",
+        "Monitor for raised ICP"
+      ],
+      "management_principles": "Causes: road traffic accidents, falls, assault · Signs: loss of consciousness, confusion, headache, vomiting, unequal pupils · Assess GCS · Monitor for raised ICP",
+      "nursing_management": [
+        "ABC",
+        "Monitor GCS and pupils",
+        "Position to reduce ICP",
+        "Urgent referral"
+      ],
+      "exam_points": "Define head injury, outline assessment (GCS) and nursing care."
+    }
+  },
+  "neck-conditions": {
+    "id": "neck-conditions",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Surgical Conditions of the Neck",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Includes thyroid surgery, lymph node disease, and tracheal injury.",
+      "key_points": [
+        "Assessment: swelling, breathing, swallowing",
+        "Investigations: imaging, biopsy",
+        "Surgery may be required"
+      ],
+      "management_principles": "Assessment: swelling, breathing, swallowing · Investigations: imaging, biopsy · Surgery may be required",
+      "nursing_management": [
+        "Airway monitoring",
+        "Post-op care",
+        "Wound care",
+        "Thyroid hormone education"
+      ],
+      "exam_points": "Outline surgical neck conditions and nursing care."
+    }
+  },
+  "chest-conditions": {
+    "id": "chest-conditions",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Surgical Conditions of the Chest",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Includes chest trauma, pneumothorax, haemothorax, and thoracic surgery.",
+      "key_points": [
+        "Signs: chest pain, breathlessness, absent breath sounds",
+        "Diagnosis: chest X-ray",
+        "Management: drainage, oxygen, surgery"
+      ],
+      "management_principles": "Signs: chest pain, breathlessness, absent breath sounds · Diagnosis: chest X-ray · Management: drainage, oxygen, surgery",
+      "nursing_management": [
+        "Monitor respiratory status",
+        "Chest drain care",
+        "Pain relief",
+        "Refer severe cases"
+      ],
+      "exam_points": "Describe common surgical chest conditions and nursing care."
+    }
+  },
+  "abdominal-conditions": {
+    "id": "abdominal-conditions",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Surgical Conditions of the Abdomen",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Includes appendicitis, hernia, intestinal obstruction, and peritonitis.",
+      "key_points": [
+        "Abdominal pain, vomiting, distension, constipation",
+        "Diagnosis: history, examination, imaging",
+        "Management: surgery per indication"
+      ],
+      "management_principles": "Abdominal pain, vomiting, distension, constipation · Diagnosis: history, examination, imaging · Management: surgery per indication",
+      "nursing_management": [
+        "Pre-op and post-op care",
+        "Monitor bowel sounds",
+        "Fluid balance",
+        "Pain management"
+      ],
+      "exam_points": "Describe common abdominal surgical conditions and nursing care."
+    }
+  },
+  "genitourinary-conditions": {
+    "id": "genitourinary-conditions",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Surgical Conditions of the Genitourinary System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Includes kidney stones, prostate disease, and bladder surgery.",
+      "key_points": [
+        "Symptoms: pain, haematuria, difficulty passing urine",
+        "Diagnosis: urinalysis, imaging",
+        "Management: surgery or conservative"
+      ],
+      "management_principles": "Symptoms: pain, haematuria, difficulty passing urine · Diagnosis: urinalysis, imaging · Management: surgery or conservative",
+      "nursing_management": [
+        "Catheter care",
+        "Fluid balance",
+        "Monitor urine output",
+        "Patient education"
+      ],
+      "exam_points": "Describe genitourinary surgical conditions and nursing care."
+    }
+  },
+  "childhood-diseases": {
+    "id": "childhood-diseases",
+    "category": "paediatrics",
+    "subject": "certificate-nursing",
+    "title": "Paediatric Conditions Overview",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Respiratory, GI, cardiovascular, CNS, genitourinary, musculoskeletal diseases in children.",
+      "key_points": [
+        "Assess according to IMCI",
+        "Common infections: respiratory, diarrhoea, malaria",
+        "Nutrition and growth"
+      ],
+      "management_principles": "Assess according to IMCI · Common infections: respiratory, diarrhoea, malaria · Nutrition and growth",
+      "nursing_management": [
+        "Assess danger signs",
+        "Give treatment",
+        "Educate caregivers",
+        "Refer severe cases"
+      ],
+      "exam_points": "Describe assessment and management principles for paediatric conditions."
+    }
+  },
+  "malnutrition": {
+    "id": "malnutrition",
+    "category": "nutrition",
+    "subject": "certificate-nursing",
+    "title": "Malnutrition",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Malnutrition is a deficiency or excess of nutrients; in Uganda, protein-energy malnutrition is common in children.",
+      "key_points": [
+        "Marasmus — severe wasting",
+        "Kwashiorkor — oedema, distended abdomen",
+        "Assessment: MUAC, weight-for-height, oedema",
+        "Management: stabilisation, rehabilitation, follow-up"
+      ],
+      "management_principles": "Marasmus — severe wasting · Kwashiorkor — oedema, distended abdomen · Assessment: MUAC, weight-for-height, oedema · Management: stabilisation, rehabilitation, follow-up",
+      "nursing_management": [
+        "Careful feeding (F-75, F-100)",
+        "Monitor weight",
+        "Treat infections",
+        "Educate caregivers"
+      ],
+      "exam_points": "Differentiate kwashiorkor and marasmus; describe management."
+    }
+  },
+  "intestinal-worms": {
+    "id": "intestinal-worms",
+    "category": "paediatrics",
+    "subject": "certificate-nursing",
+    "title": "Intestinal Worms",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Helminthic infections common in children due to poor sanitation.",
+      "key_points": [
+        "Types: roundworm, hookworm, whipworm, tapeworm",
+        "Symptoms: abdominal pain, poor growth, anaemia",
+        "Transmission: faecal-oral"
+      ],
+      "management_principles": "Types: roundworm, hookworm, whipworm, tapeworm · Symptoms: abdominal pain, poor growth, anaemia · Transmission: faecal-oral",
+      "nursing_management": [
+        "Deworming per schedule",
+        "Health education",
+        "Sanitation promotion"
+      ],
+      "exam_points": "Describe common intestinal worms and prevention."
+    }
+  },
+  "cholera": {
+    "id": "cholera",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Cholera",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Cholera is an acute diarrhoeal infection caused by Vibrio cholerae, leading to severe dehydration.",
+      "key_points": [
+        "Profuse watery diarrhoea ('rice water' stool)",
+        "Rapid dehydration and shock",
+        "Transmission: contaminated water/food",
+        "Management: ORS, IV fluids, antibiotics per protocol"
+      ],
+      "management_principles": "Profuse watery diarrhoea ('rice water' stool) · Rapid dehydration and shock · Transmission: contaminated water/food · Management: ORS, IV fluids, antibiotics per protocol",
+      "nursing_management": [
+        "Isolation precautions",
+        "Strict fluid replacement",
+        "Monitor hydration",
+        "Health education on hygiene"
+      ],
+      "exam_points": "Describe cholera transmission, clinical features, and management."
+    }
+  },
+  "measles": {
+    "id": "measles",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Measles",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Measles is a highly contagious viral infection causing fever, rash, and respiratory symptoms.",
+      "key_points": [
+        "Fever, cough, coryza, conjunctivitis, rash",
+        "Complications: pneumonia, encephalitis",
+        "Prevention: measles vaccine",
+        "Management: supportive care, vitamin A"
+      ],
+      "management_principles": "Fever, cough, coryza, conjunctivitis, rash · Complications: pneumonia, encephalitis · Prevention: measles vaccine · Management: supportive care, vitamin A",
+      "nursing_management": [
+        "Isolation",
+        "Supportive care",
+        "Vitamin A per protocol",
+        "Educate on vaccination"
+      ],
+      "exam_points": "Describe measles clinical features, complications, and prevention."
+    }
+  },
+  "ebola": {
+    "id": "ebola",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Ebola",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Ebola is a severe viral haemorrhagic fever with high mortality.",
+      "key_points": [
+        "Transmission: contact with infected body fluids",
+        "Symptoms: fever, bleeding, vomiting, diarrhoea",
+        "Management: supportive care, isolation",
+        "Prevention: infection control, PPE"
+      ],
+      "management_principles": "Transmission: contact with infected body fluids · Symptoms: fever, bleeding, vomiting, diarrhoea · Management: supportive care, isolation · Prevention: infection control, PPE",
+      "nursing_management": [
+        "Strict isolation",
+        "PPE use",
+        "Safe burial practices",
+        "Contact tracing"
+      ],
+      "exam_points": "Describe Ebola transmission, prevention, and infection control."
+    }
+  },
+  "imci": {
+    "id": "imci",
+    "category": "paediatrics",
+    "subject": "certificate-nursing",
+    "title": "Integrated Management of Childhood Illnesses (IMCI)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "IMCI is a strategy for assessing and managing common childhood illnesses.",
+      "key_points": [
+        "Assess danger signs",
+        "Classify: pneumonia, diarrhoea, malaria, malnutrition, etc.",
+        "Treat per classification",
+        "Refer severe cases"
+      ],
+      "management_principles": "Assess danger signs · Classify: pneumonia, diarrhoea, malaria, malnutrition, etc. · Treat per classification · Refer severe cases",
+      "nursing_management": [
+        "Use IMCI chart",
+        "Assess danger signs",
+        "Give treatment",
+        "Educate caregivers",
+        "Follow up"
+      ],
+      "exam_points": "Apply IMCI strategy in assessment and management of childhood illnesses."
+    }
+  },
+  "mental-health-intro": {
+    "id": "mental-health-intro",
+    "category": "mental-health",
+    "subject": "certificate-nursing",
+    "title": "Introduction to Mental Health",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Mental health is a state of well-being in which a person can cope with normal stresses and work productively.",
+      "key_points": [
+        "Mental health vs mental illness",
+        "Causes: biological, psychological, social",
+        "Stigma and discrimination",
+        "Promotion and prevention"
+      ],
+      "management_principles": "Mental health vs mental illness · Causes: biological, psychological, social · Stigma and discrimination · Promotion and prevention",
+      "nursing_management": [
+        "Assess mental state",
+        "Provide supportive care",
+        "Reduce stigma",
+        "Refer as needed"
+      ],
+      "exam_points": "Define mental health and describe factors affecting it."
+    }
+  },
+  "disease-transmission": {
+    "id": "disease-transmission",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Disease Transmission Cycle",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The transmission cycle describes how a pathogen moves from source to susceptible host.",
+      "key_points": [
+        "Source/reservoir",
+        "Portal of exit",
+        "Mode of transmission",
+        "Portal of entry",
+        "Susceptible host"
+      ],
+      "management_principles": "Source/reservoir · Portal of exit · Mode of transmission · Portal of entry · Susceptible host",
+      "nursing_management": [
+        "Break the cycle at any point",
+        "Hand hygiene",
+        "Isolation",
+        "Vector control"
+      ],
+      "exam_points": "Describe the disease transmission cycle and how to break it."
+    }
+  },
+  "epidemiology": {
+    "id": "epidemiology",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Epidemiology of Diseases",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Epidemiology studies the distribution and determinants of health-related states in populations.",
+      "key_points": [
+        "Incidence and prevalence",
+        "Outbreak investigation",
+        "Endemic, epidemic, pandemic",
+        "Surveillance"
+      ],
+      "management_principles": "Incidence and prevalence · Outbreak investigation · Endemic, epidemic, pandemic · Surveillance",
+      "nursing_management": [
+        "Participate in surveillance",
+        "Report outbreaks",
+        "Health education"
+      ],
+      "exam_points": "Define epidemiology and key terms: incidence, prevalence, endemic, epidemic."
+    }
+  },
+  "gastroenteritis": {
+    "id": "gastroenteritis",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Gastroenteritis",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Inflammation of the stomach and intestines, usually due to infection, causing diarrhoea and vomiting.",
+      "key_points": [
+        "Causes: viruses, bacteria, parasites",
+        "Symptoms: diarrhoea, vomiting, abdominal pain",
+        "Complications: dehydration",
+        "Management: fluids, ORS, zinc"
+      ],
+      "management_principles": "Causes: viruses, bacteria, parasites · Symptoms: diarrhoea, vomiting, abdominal pain · Complications: dehydration · Management: fluids, ORS, zinc",
+      "nursing_management": [
+        "Assess hydration",
+        "Give ORS",
+        "Monitor fluid balance",
+        "Educate on hygiene"
+      ],
+      "exam_points": "Describe causes, clinical features, and management of gastroenteritis."
+    }
+  },
+  "leprosy": {
+    "id": "leprosy",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Leprosy",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Leprosy (Hansen's disease) is a chronic bacterial infection affecting skin and nerves.",
+      "key_points": [
+        "Caused by Mycobacterium leprae",
+        "Skin patches, nerve damage, deformities",
+        "Diagnosis: clinical, slit-skin smear",
+        "Treatment: multidrug therapy (MDT)"
+      ],
+      "management_principles": "Caused by Mycobacterium leprae · Skin patches, nerve damage, deformities · Diagnosis: clinical, slit-skin smear · Treatment: multidrug therapy (MDT)",
+      "nursing_management": [
+        "Early detection",
+        "MDT adherence",
+        "Prevent disabilities",
+        "Reduce stigma"
+      ],
+      "exam_points": "Describe leprosy transmission, clinical features, and treatment."
+    }
+  },
+  "trypanosomiasis": {
+    "id": "trypanosomiasis",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Trypanosomiasis (Sleeping Sickness)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A parasitic disease transmitted by tsetse flies, causing fever and neurological symptoms.",
+      "key_points": [
+        "Caused by Trypanosoma species",
+        "Transmitted by tsetse fly",
+        "Symptoms: fever, headache, sleep disturbances",
+        "Diagnosis: blood smear, CSF"
+      ],
+      "management_principles": "Caused by Trypanosoma species · Transmitted by tsetse fly · Symptoms: fever, headache, sleep disturbances · Diagnosis: blood smear, CSF",
+      "nursing_management": [
+        "Vector control",
+        "Early diagnosis",
+        "Supportive care",
+        "Refer"
+      ],
+      "exam_points": "Describe trypanosomiasis transmission, symptoms, and prevention."
+    }
+  },
+  "helminthic-diseases": {
+    "id": "helminthic-diseases",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Helminthic Diseases (Intestinal Worms)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Infections caused by parasitic worms, common in areas with poor sanitation.",
+      "key_points": [
+        "Types: roundworm, hookworm, whipworm, tapeworm",
+        "Transmission: faecal-oral, skin penetration",
+        "Symptoms: abdominal pain, anaemia, poor growth",
+        "Treatment: deworming"
+      ],
+      "management_principles": "Types: roundworm, hookworm, whipworm, tapeworm · Transmission: faecal-oral, skin penetration · Symptoms: abdominal pain, anaemia, poor growth · Treatment: deworming",
+      "nursing_management": [
+        "Deworming",
+        "Health education",
+        "Sanitation",
+        "Prevention"
+      ],
+      "exam_points": "Describe common helminthic infections and their control."
+    }
+  },
+  "onchocerciasis": {
+    "id": "onchocerciasis",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Onchocerciasis (River Blindness)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A parasitic infection caused by Onchocerca volvulus, transmitted by blackflies, causing skin and eye disease.",
+      "key_points": [
+        "Transmitted by blackfly bites near rivers",
+        "Symptoms: itching, skin nodules, visual impairment",
+        "Diagnosis: skin snip",
+        "Treatment: ivermectin"
+      ],
+      "management_principles": "Transmitted by blackfly bites near rivers · Symptoms: itching, skin nodules, visual impairment · Diagnosis: skin snip · Treatment: ivermectin",
+      "nursing_management": [
+        "Community education",
+        "Vector control",
+        "Ivermectin distribution",
+        "Refer eye complications"
+      ],
+      "exam_points": "Describe onchocerciasis transmission, clinical features, and prevention."
+    }
+  },
+  "schistosomiasis": {
+    "id": "schistosomiasis",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Schistosomiasis (Bilharzia)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A parasitic infection caused by Schistosoma species, transmitted through contaminated freshwater.",
+      "key_points": [
+        "Transmission: contact with infested water",
+        "Symptoms: abdominal pain, haematuria, anaemia",
+        "Diagnosis: urine/stool microscopy",
+        "Treatment: praziquantel"
+      ],
+      "management_principles": "Transmission: contact with infested water · Symptoms: abdominal pain, haematuria, anaemia · Diagnosis: urine/stool microscopy · Treatment: praziquantel",
+      "nursing_management": [
+        "Health education",
+        "Safe water",
+        "Sanitation",
+        "Mass drug administration"
+      ],
+      "exam_points": "Describe schistosomiasis transmission, symptoms, and control."
+    }
+  },
+  "elephantiasis": {
+    "id": "elephantiasis",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Elephantiasis (Lymphatic Filariasis)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A parasitic infection causing swelling of limbs and genitalia due to lymphatic damage.",
+      "key_points": [
+        "Transmitted by mosquito bites",
+        "Symptoms: lymphoedema, elephantiasis",
+        "Diagnosis: night blood smear",
+        "Treatment: antifilarial drugs"
+      ],
+      "management_principles": "Transmitted by mosquito bites · Symptoms: lymphoedema, elephantiasis · Diagnosis: night blood smear · Treatment: antifilarial drugs",
+      "nursing_management": [
+        "Hygiene of affected limbs",
+        "Prevent mosquito bites",
+        "Mass drug administration",
+        "Supportive care"
+      ],
+      "exam_points": "Describe lymphatic filariasis transmission and prevention."
+    }
+  },
+  "dracunculosis": {
+    "id": "dracunculosis",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Dracunculosis (Guinea Worm)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A parasitic infection caused by Dracunculus medinensis, transmitted by drinking contaminated water.",
+      "key_points": [
+        "Transmission: contaminated water with copepods",
+        "Symptoms: painful blister, worm emerging",
+        "Prevention: safe water, filtration"
+      ],
+      "management_principles": "Transmission: contaminated water with copepods · Symptoms: painful blister, worm emerging · Prevention: safe water, filtration",
+      "nursing_management": [
+        "Safe water",
+        "Case containment",
+        "Health education",
+        "Wound care"
+      ],
+      "exam_points": "Describe guinea worm transmission and prevention."
+    }
+  },
+  "typhoid": {
+    "id": "typhoid",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Typhoid Fever",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A bacterial infection caused by Salmonella typhi, transmitted through contaminated food and water.",
+      "key_points": [
+        "Prolonged fever, abdominal pain, headache",
+        "Diagnosis: blood culture",
+        "Transmission: faecal-oral",
+        "Treatment: antibiotics per guidelines"
+      ],
+      "management_principles": "Prolonged fever, abdominal pain, headache · Diagnosis: blood culture · Transmission: faecal-oral · Treatment: antibiotics per guidelines",
+      "nursing_management": [
+        "Fluid balance",
+        "Hygiene education",
+        "Administer antibiotics",
+        "Monitor for complications"
+      ],
+      "exam_points": "Describe typhoid transmission, clinical features, and management."
+    }
+  },
+  "dysentery": {
+    "id": "dysentery",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Dysentery",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Inflammation of the intestine causing bloody diarrhoea, usually due to bacterial or amoebic infection.",
+      "key_points": [
+        "Bloody diarrhoea, abdominal cramps, fever",
+        "Causes: Shigella, Entamoeba histolytica",
+        "Diagnosis: stool microscopy/culture",
+        "Treatment: fluids, antibiotics/antiamoebics per guidelines"
+      ],
+      "management_principles": "Bloody diarrhoea, abdominal cramps, fever · Causes: Shigella, Entamoeba histolytica · Diagnosis: stool microscopy/culture · Treatment: fluids, antibiotics/antiamoebics per guidelines",
+      "nursing_management": [
+        "Monitor hydration",
+        "Give ORS",
+        "Administer prescribed drugs",
+        "Hygiene education"
+      ],
+      "exam_points": "Describe causes and management of dysentery."
+    }
+  },
+  "brucellosis": {
+    "id": "brucellosis",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Brucellosis",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A bacterial infection transmitted from animals to humans, often through unpasteurised milk.",
+      "key_points": [
+        "Fever, joint pain, sweating",
+        "Transmission: unpasteurised dairy, contact with animals",
+        "Diagnosis: blood culture, serology",
+        "Treatment: antibiotics"
+      ],
+      "management_principles": "Fever, joint pain, sweating · Transmission: unpasteurised dairy, contact with animals · Diagnosis: blood culture, serology · Treatment: antibiotics",
+      "nursing_management": [
+        "Avoid unpasteurised milk",
+        "Animal vaccination",
+        "Health education"
+      ],
+      "exam_points": "Describe brucellosis transmission, symptoms, and prevention."
+    }
+  },
+  "yellow-fever": {
+    "id": "yellow-fever",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Yellow Fever",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A viral haemorrhagic fever transmitted by mosquitoes, preventable by vaccine.",
+      "key_points": [
+        "Fever, jaundice, bleeding",
+        "Transmission: Aedes mosquito",
+        "Prevention: vaccination",
+        "Management: supportive care"
+      ],
+      "management_principles": "Fever, jaundice, bleeding · Transmission: Aedes mosquito · Prevention: vaccination · Management: supportive care",
+      "nursing_management": [
+        "Isolation",
+        "Supportive care",
+        "Vaccination",
+        "Vector control"
+      ],
+      "exam_points": "Describe yellow fever transmission, prevention, and clinical features."
+    }
+  },
+  "mumps": {
+    "id": "mumps",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Mumps (Parotitis)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A viral infection causing swelling of the parotid glands.",
+      "key_points": [
+        "Fever, parotid swelling",
+        "Transmission: droplets",
+        "Prevention: MMR vaccine",
+        "Management: supportive care"
+      ],
+      "management_principles": "Fever, parotid swelling · Transmission: droplets · Prevention: MMR vaccine · Management: supportive care",
+      "nursing_management": [
+        "Isolation",
+        "Supportive care",
+        "Analgesia",
+        "Vaccination education"
+      ],
+      "exam_points": "Describe mumps transmission, clinical features, and prevention."
+    }
+  },
+  "chicken-pox": {
+    "id": "chicken-pox",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Chicken Pox",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A highly contagious viral infection causing a vesicular rash.",
+      "key_points": [
+        "Fever, itchy rash in crops",
+        "Transmission: droplets and contact",
+        "Prevention: varicella vaccine",
+        "Management: supportive care, calamine"
+      ],
+      "management_principles": "Fever, itchy rash in crops · Transmission: droplets and contact · Prevention: varicella vaccine · Management: supportive care, calamine",
+      "nursing_management": [
+        "Isolation",
+        "Skin care",
+        "Analgesia",
+        "Educate on vaccination"
+      ],
+      "exam_points": "Describe chicken pox transmission, features, and management."
+    }
+  },
+  "rabies": {
+    "id": "rabies",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Rabies",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A fatal viral disease transmitted by bites from infected animals.",
+      "key_points": [
+        "Transmission: saliva of infected animal",
+        "Symptoms: hydrophobia, convulsions, paralysis",
+        "Prevention: wound washing, rabies vaccine, immunoglobulin",
+        "Management: supportive, almost always fatal once symptoms appear"
+      ],
+      "management_principles": "Transmission: saliva of infected animal · Symptoms: hydrophobia, convulsions, paralysis · Prevention: wound washing, rabies vaccine, immunoglobulin · Management: supportive, almost always fatal once symptoms appear",
+      "nursing_management": [
+        "Immediate wound washing",
+        "Refer for PEP",
+        "Education on animal bites"
+      ],
+      "exam_points": "Describe rabies transmission, prevention, and post-exposure prophylaxis."
+    }
+  },
+  "haemorrhagic-fevers": {
+    "id": "haemorrhagic-fevers",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Viral Haemorrhagic Fevers",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A group of severe viral illnesses causing bleeding and organ failure (e.g., Ebola, Marburg).",
+      "key_points": [
+        "Transmission: contact with infected fluids",
+        "Symptoms: fever, bleeding, multi-organ failure",
+        "Management: strict isolation, supportive care",
+        "Prevention: infection control"
+      ],
+      "management_principles": "Transmission: contact with infected fluids · Symptoms: fever, bleeding, multi-organ failure · Management: strict isolation, supportive care · Prevention: infection control",
+      "nursing_management": [
+        "Strict isolation",
+        "PPE",
+        "Safe burial",
+        "Contact tracing"
+      ],
+      "exam_points": "Describe viral haemorrhagic fevers and infection control measures."
+    }
+  },
+  "sars": {
+    "id": "sars",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Severe Acute Respiratory Syndrome (SARS)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A viral respiratory illness caused by a coronavirus, transmitted by droplets.",
+      "key_points": [
+        "Fever, cough, breathlessness",
+        "Transmission: droplets",
+        "Prevention: hand hygiene, isolation",
+        "Management: supportive care"
+      ],
+      "management_principles": "Fever, cough, breathlessness · Transmission: droplets · Prevention: hand hygiene, isolation · Management: supportive care",
+      "nursing_management": [
+        "Isolation precautions",
+        "Respiratory support",
+        "Hand hygiene",
+        "Surveillance"
+      ],
+      "exam_points": "Describe SARS transmission and prevention."
+    }
+  },
+  "anthrax": {
+    "id": "anthrax",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Anthrax",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A bacterial infection caused by Bacillus anthracis, affecting skin, lungs, or gut.",
+      "key_points": [
+        "Transmission: contact with infected animals or spores",
+        "Skin, inhalation, gastrointestinal forms",
+        "Treatment: antibiotics",
+        "Prevention: animal vaccination, PPE"
+      ],
+      "management_principles": "Transmission: contact with infected animals or spores · Skin, inhalation, gastrointestinal forms · Treatment: antibiotics · Prevention: animal vaccination, PPE",
+      "nursing_management": [
+        "Infection control",
+        "Antibiotics per protocol",
+        "Health education"
+      ],
+      "exam_points": "Describe anthrax transmission, clinical forms, and prevention."
+    }
+  },
+  "hepatitis": {
+    "id": "hepatitis",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Hepatitis",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Inflammation of the liver, commonly caused by viral infections (A, B, C, E).",
+      "key_points": [
+        "Jaundice, dark urine, fatigue, abdominal pain",
+        "Transmission varies by type (faecal-oral for A/E; blood/sexual for B/C)",
+        "Diagnosis: liver function tests, serology",
+        "Prevention: vaccines (A, B), safe water, safe sex"
+      ],
+      "management_principles": "Jaundice, dark urine, fatigue, abdominal pain · Transmission varies by type (faecal-oral for A/E; blood/sexual for B/C) · Diagnosis: liver function tests, serology · Prevention: vaccines (A, B), safe water, safe sex",
+      "nursing_management": [
+        "Rest",
+        "Diet",
+        "Hygiene",
+        "Vaccination",
+        "Monitor liver function"
+      ],
+      "exam_points": "Describe types of viral hepatitis, transmission, and prevention."
+    }
+  },
+  "scabies": {
+    "id": "scabies",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Scabies",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A skin infestation caused by the scabies mite, transmitted by close contact.",
+      "key_points": [
+        "Intense itching, especially at night",
+        "Rash in web spaces, wrists, genitals",
+        "Treatment: scabicides, treat contacts",
+        "Prevention: hygiene, avoid sharing clothes"
+      ],
+      "management_principles": "Intense itching, especially at night · Rash in web spaces, wrists, genitals · Treatment: scabicides, treat contacts · Prevention: hygiene, avoid sharing clothes",
+      "nursing_management": [
+        "Skin care",
+        "Treat all contacts",
+        "Wash clothes/bedding",
+        "Health education"
+      ],
+      "exam_points": "Describe scabies transmission, features, and management."
+    }
+  },
+  "tetanus": {
+    "id": "tetanus",
+    "category": "tropical-medicine",
+    "subject": "certificate-nursing",
+    "title": "Tetanus",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A bacterial infection caused by Clostridium tetani, causing muscle spasms.",
+      "key_points": [
+        "Transmission: wound contamination with spores",
+        "Symptoms: trismus, muscle rigidity, spasms",
+        "Prevention: tetanus toxoid vaccine",
+        "Management: wound care, antitoxin, supportive care"
+      ],
+      "management_principles": "Transmission: wound contamination with spores · Symptoms: trismus, muscle rigidity, spasms · Prevention: tetanus toxoid vaccine · Management: wound care, antitoxin, supportive care",
+      "nursing_management": [
+        "Wound care",
+        "Refer for antitoxin",
+        "Vaccination",
+        "Supportive care"
+      ],
+      "exam_points": "Describe tetanus transmission, clinical features, and prevention."
+    }
+  },
+  "ent-conditions": {
+    "id": "ent-conditions",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Ear, Nose and Throat (ENT) Conditions",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Common ENT conditions include otitis media, tonsillitis, epistaxis, and foreign bodies.",
+      "key_points": [
+        "Ear: otitis media, hearing loss",
+        "Nose: epistaxis, sinusitis",
+        "Throat: tonsillitis, pharyngitis"
+      ],
+      "management_principles": "Ear: otitis media, hearing loss · Nose: epistaxis, sinusitis · Throat: tonsillitis, pharyngitis",
+      "nursing_management": [
+        "Assess airway",
+        "Provide care per condition",
+        "Refer if severe",
+        "Health education"
+      ],
+      "exam_points": "Identify common ENT conditions and nursing care."
+    }
+  },
+  "eye-conditions": {
+    "id": "eye-conditions",
+    "category": "surgery",
+    "subject": "certificate-nursing",
+    "title": "Eye Conditions",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Common eye conditions include conjunctivitis, cataract, glaucoma, and trachoma.",
+      "key_points": [
+        "Redness, discharge, visual impairment, pain",
+        "Diagnosis: eye examination",
+        "Management: eye drops, surgery, referral"
+      ],
+      "management_principles": "Redness, discharge, visual impairment, pain · Diagnosis: eye examination · Management: eye drops, surgery, referral",
+      "nursing_management": [
+        "Eye care",
+        "Administer prescribed drops",
+        "Refer for surgery",
+        "Health education"
+      ],
+      "exam_points": "Identify common eye conditions and nursing care."
+    }
+  },
+  "reproductive-health": {
+    "id": "reproductive-health",
+    "category": "obgyn",
+    "subject": "certificate-nursing",
+    "title": "Reproductive Health",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Reproductive health is a state of complete physical, mental, and social well-being in all matters relating to the reproductive system.",
+      "key_points": [
+        "Family planning",
+        "Antenatal care",
+        "Safe motherhood",
+        "STI prevention",
+        "Adolescent reproductive health"
+      ],
+      "management_principles": "Family planning · Antenatal care · Safe motherhood · STI prevention · Adolescent reproductive health",
+      "nursing_management": [
+        "Provide reproductive health education",
+        "Support family planning",
+        "Promote safe motherhood"
+      ],
+      "exam_points": "Define reproductive health and its components."
+    }
+  },
+  "family-planning": {
+    "id": "family-planning",
+    "category": "obgyn",
+    "subject": "certificate-nursing",
+    "title": "Family Planning",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Voluntary use of contraceptive methods to prevent or space pregnancies.",
+      "key_points": [
+        "Methods: barrier, hormonal, IUD, natural",
+        "Counselling on options",
+        "Effectiveness and side effects",
+        "Dual protection"
+      ],
+      "management_principles": "Methods: barrier, hormonal, IUD, natural · Counselling on options · Effectiveness and side effects · Dual protection",
+      "nursing_management": [
+        "Provide accurate information",
+        "Support informed choice",
+        "Follow up",
+        "Privacy"
+      ],
+      "exam_points": "Describe family planning methods and counselling."
+    }
+  },
+  "guidance-counselling": {
+    "id": "guidance-counselling",
+    "category": "mental-health",
+    "subject": "certificate-nursing",
+    "title": "Guidance and Counselling",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A helping relationship that enables individuals to make informed decisions.",
+      "key_points": [
+        "Types: individual, group, family",
+        "Skills: active listening, empathy, questioning",
+        "Ethical principles",
+        "Referral"
+      ],
+      "management_principles": "Types: individual, group, family · Skills: active listening, empathy, questioning · Ethical principles · Referral",
+      "nursing_management": [
+        "Build rapport",
+        "Maintain confidentiality",
+        "Use therapeutic communication",
+        "Refer when needed"
+      ],
+      "exam_points": "Define counselling and describe basic counselling skills."
+    }
+  },
+  "health-service-management": {
+    "id": "health-service-management",
+    "category": "community-health",
+    "subject": "certificate-nursing",
+    "title": "Health Service Management",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The planning, organising, leading, and controlling of health resources to provide quality services.",
+      "key_points": [
+        "Planning",
+        "Organising",
+        "Staffing",
+        "Leading",
+        "Controlling",
+        "Budgeting"
+      ],
+      "management_principles": "Planning · Organising · Staffing · Leading · Controlling · Budgeting",
+      "nursing_management": [
+        "Manage resources efficiently",
+        "Supervise staff",
+        "Maintain records",
+        "Participate in planning"
+      ],
+      "exam_points": "Define health service management and its functions."
+    }
+  },
+  "entrepreneurship": {
+    "id": "entrepreneurship",
+    "category": "community-health",
+    "subject": "certificate-nursing",
+    "title": "Entrepreneurship",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The process of identifying opportunities and creating value, including in healthcare.",
+      "key_points": [
+        "Identifying needs",
+        "Business planning",
+        "Resource mobilisation",
+        "Risk management",
+        "Innovation"
+      ],
+      "management_principles": "Identifying needs · Business planning · Resource mobilisation · Risk management · Innovation",
+      "nursing_management": [
+        "Identify health needs",
+        "Plan sustainable services",
+        "Manage resources",
+        "Market services"
+      ],
+      "exam_points": "Define entrepreneurship and its application in nursing."
+    }
   }
 }

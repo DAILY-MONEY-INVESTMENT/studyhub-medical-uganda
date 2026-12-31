@@ -128,6 +128,24 @@
                     "sterilization-disinfection",
                     "chemotherapy-antibiotics"
                   ]
+                },
+                {
+                  "name": "Personal and Communal Health",
+                  "subtopics": [
+                    "pch-intro",
+                    "personal-hygiene",
+                    "bowels-exercise-habits",
+                    "clothing-hygiene",
+                    "housing",
+                    "lighting",
+                    "air-ventilation",
+                    "water",
+                    "water-purification",
+                    "sanitation",
+                    "insects-parasites",
+                    "epidemiology",
+                    "health-education"
+                  ]
                 }
               ]
             },

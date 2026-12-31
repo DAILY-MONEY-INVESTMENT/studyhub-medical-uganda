@@ -256,21 +256,12 @@
               "title": "Medical Nursing (I) and Pharmacology (I)",
               "sections": [
                 {
-                  "name": "Medical Nursing I",
+                  "name": "Medical Nursing (I) — Full Official Notes",
                   "subtopics": [
-                    "circulatory-disorders",
-                    "anaemia",
-                    "leukaemia",
-                    "coagulation-disorders",
-                    "respiratory-conditions"
-                  ]
-                },
-                {
-                  "name": "Pharmacology I",
-                  "subtopics": [
-                    "pharmacokinetics",
-                    "pharmacodynamics",
-                    "drug-routes"
+                    "medical-nursing-intro",
+                    "cardiovascular-disorders",
+                    "hematologic-disorders",
+                    "respiratory-system-conditions"
                   ]
                 }
               ]

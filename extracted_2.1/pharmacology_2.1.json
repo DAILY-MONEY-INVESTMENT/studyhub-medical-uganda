@@ -1,0 +1,991 @@
+{
+  "1": [
+    "PHARMACOLOGY",
+    "1"
+  ],
+  "2": [
+    "INTRODUCTION TO PHARMACOLOGY",
+    "Definitions of terms",
+    "Pharmacology is the science that deals with study of drugs and their interaction with the living system.",
+    "A drug is a substance used in the diagnosis, prevention and treatment of disease.",
+    "“WHO definition, a drug is any substance or product that is used or intended to be used to modify or explore physiological systems or pathological states for the benefit of recipient”.",
+    "2"
+  ],
+  "3": [
+    "Medications are drugs give for therapeutic purposes.",
+    "Therapeutics deals with the use of drugs in the prevention and treatment of disease.",
+    "Toxicology is the study of the adverse effects of the drugs on the living system.",
+    "Chemotherapy is the use of chemical agents or drugs to treat cancer or other diseases caused by bacteria, fungi, viruses or parasites",
+    "3"
+  ],
+  "4": [
+    "Pharmacokinetics is the study of what body does to the drug.",
+    "Pharmacodynamics is the study what the drug does to the body.",
+    "Pharmacy is the science of identification, compounding and dispensing of drugs. It also includes collection, isolation, purification, synthesis and standardization of medicinal substances.",
+    "4"
+  ],
+  "5": [
+    "Importance of studying pharmacology",
+    "Understand drugs and how they affect living things (human)",
+    "Know the right dosage of drugs",
+    "Identify and respond to interactions, reactions and side effects and treat accordingly",
+    "Know when to use drugs because some conditions do not need drug therapy.",
+    "Understand the process of drug intake, absorption, distribution, metabolism and elimination.",
+    "Identify the properties of ideal drugs",
+    "5"
+  ],
+  "6": [
+    "Know the application of pharmacology in regard to the 5 right drug administration:",
+    "Use right drug",
+    "Give  to right patient",
+    "give right dose",
+    "Give by right route",
+    "Give at right t4ime",
+    "Right duration",
+    "To be able to explain to clients about the medications, dosages and possible side effects.",
+    "6"
+  ],
+  "7": [
+    "Importance of pharmacology to patient education",
+    "Promote active participation of patient in drug therapy",
+    "Promote therapeutic effect",
+    "Minimize adverse effects",
+    "Minimize adverse interactions",
+    "7"
+  ],
+  "8": [
+    "Sources of drugs",
+    "8"
+  ],
+  "9": [
+    "The sources of drugs could be natural or synthetic",
+    "Natural sources",
+    "Plants, e.g. atropine, morphine, quinine, digoxine, pilocarpine, physiostigmine",
+    "Animals, e.g.  Insulin, adrenaline, heparin, gonadotrophins and antitoxic sera",
+    "Minerals, e.g. magnesium sulphate, aluminium  hydroxide, iron, sulphur and radioactive isotopes.",
+    "Microorganisms, antibacterial agents are obtained from some bacteria and fungi. E.g. penicillin, cephalosporin, tetracycline and   other antibiotics.",
+    "9"
+  ],
+  "10": [
+    "Cont. sources of drugs",
+    "Human: e.g. immunoglobulin from blood, growth hormone from anterior pituitary and chorionic gonadotrophins from the urine of a pregnant woman.",
+    "Synthetic sources",
+    "Most drugs are now synthesized e.g. quinolones, omeprazole, sulfonamides, pancuronium, neostigmine.",
+    "10"
+  ],
+  "11": [
+    "Naming of drugs",
+    "11"
+  ],
+  "12": [
+    "Naming of drugs",
+    "The drug can have three names;",
+    "Chemical name",
+    "The name gives the chemical description or make up of the drug. The name is length, complex and unsuitable for prescribing, e.g. propionic acid",
+    "Non- proprietary or generic name",
+    "The name is given by an official agency like WHO and is internationally accepted. Drugs have same generic names all over the world, e.g. Ibuprofen, propranol, atenolol, esmolol and metoprolol all ᵝ-blockers",
+    "Proprietary  or brand name",
+    "The name is given by the manufacturer. Each drug may have brand names, e.g. brufen®, crocin, metacin, pacemol, kamadol and colpol are brand names for pracetamol.",
+    "12"
+  ],
+  "13": [
+    "THE NATIONAL DRUG POLICY AND AUTHORITY ACT."
+  ],
+  "14": [
+    "An Act to establish a national drug policy and a national drug authority to ensure the availability, at all times, of essential, efficacious and cost-effective drugs to the entire population of Uganda, as a means of providing satisfactory health care and safeguarding the appropriate use of drugs. (established in 1993)"
+  ],
+  "15": [
+    "National drug policy",
+    "A National Drug Policy",
+    "Comprehensive strategies assuring supply & essential drugs use & supported by laws.",
+    "Strategies of the Uganda national drug policy, include:",
+    "(a) to ensure that essential, safe, efficacious and cost-effective drugs are made available to the entire population of Uganda to provide satisfactory health care.",
+    "(b) to make a continuous review of the needs, knowledge and resources of essential drugs."
+  ],
+  "16": [
+    "(c) to promote the rational use of drugs both in the public and private sector.",
+    "(d) to improve Government regulation and control on manufacture, production, importation, exportation, marketing and use of drugs.",
+    "e) to provide systematic public information and professional training and retraining of health workers.",
+    "(f) to improve the registration of drugs and licensing of pharmaceutical premises."
+  ],
+  "17": [
+    "(g) to intensify research in all types of drugs, including traditional medicines.",
+    "(h) to comply with the international regulations on drugs, including the conventions on narcotic drugs and psychotropic substances under international control.",
+    "(i) to fight against drug and substance abuse."
+  ],
+  "18": [
+    "The National Drug Authority.",
+    "Is a board of members of persons of high integrity that implement the national drug policy.",
+    "Functions of the national drug authority.",
+    "(a) deal with the development and regulation of the pharmacies and drugs in the country;",
+    "(b) approve the national list of essential drugs and supervise the revisions of the list in a manner provided by the Minister;"
+  ],
+  "19": [
+    "(C) estimate drug needs to ensure that the needs are met as economically as possible;",
+    "(D) control the importation, exportation and sale of pharmaceuticals;",
+    "(E) control the quality of drugs;",
+    "(F) promote and control local production of essential drugs;",
+    "(G) encourage research and development of herbal medicines;",
+    "(H) promote rational use of drugs through appropriate professional training;"
+  ],
+  "20": [
+    "(i) establish and revise professional guidelines and disseminate information to health professionals and the public;",
+    "(j) provide advice and guidance to the Minister and bodies concerned with drugs on the implementation of the national drug policy; and",
+    "(k) perform any other function that is connected with the above or that may be accorded to it by law."
+  ],
+  "21": [
+    "National list of essential drugs.",
+    "(1) There shall be a national list of essential drugs which shall be revised from time to time.",
+    "(2) There shall be a national formulary made of the national list of essential drugs and such other drugs as the authority may, from time to time, approve.",
+    "."
+  ],
+  "22": [
+    "ESSENTIAL DRUGs",
+    "22"
+  ],
+  "23": [
+    "Essential drugs (medicines) are those drugs that satisfy the health care needs of the majority of the population.",
+    "Characteristics of essential drugs",
+    "Available at all times",
+    "adequate amounts",
+    "assured quality",
+    "appropriate dosage forms",
+    "Affordable - a price that individuals and the community can afford.\"",
+    "23"
+  ],
+  "24": [
+    "Selection criteria of essential drugs",
+    "Essential medicines are selected with due regard to;",
+    "disease prevalence",
+    "evidence on efficacy",
+    "Evidence of safety,",
+    "comparative cost-effectiveness",
+    "meet the needs of the majority of the population",
+    "sufficient proven scientific data regarding effectiveness must be available",
+    "24"
+  ],
+  "25": [
+    "a substantial safety and risk/benefit ratio",
+    "an acceptable quality, and must be tested on a continuous basis",
+    "containing single pharmacologically active ingredients",
+    "combination products, as an exception, will be included where patient compliance becomes an important factor, or when two pharmacologically active ingredients are synergistically active in a product",
+    "25"
+  ],
+  "26": [
+    "RATIONAL USE OF DRUGS (MEDICINES",
+    "Rational use of medicine means that patients receive medicines appropriate to their clinical needs, in appropriate doses and for adequate period of time at a cost affordable to them and the community.",
+    "26"
+  ],
+  "27": [
+    "Irrational use of medicines",
+    "Irrational use of medicine involves use of:",
+    "Too many drugs per patient",
+    "Wrong choice of drugs for particular condition",
+    "Inadequate dosages",
+    "Unnecessary use of injections where oral dosage form can be applicable",
+    "Indiscriminate use of antibiotics in the treatment of viral infections such as cough, diarrhea among others.",
+    "27"
+  ],
+  "28": [
+    "Factors that contribute to irrational use of drugs.",
+    "Heavy patient load",
+    "Poor communication skills among health care providers",
+    "Lack of ethics among health care providers",
+    "Inappropriate interpretation of laboratory results",
+    "Poor attitude towards work",
+    "Misleading beliefs by the patient (patients believe they can only be cured by injections)",
+    "28"
+  ],
+  "29": [
+    "Inconsistent drug supply",
+    "Lack of medicine formulary",
+    "Promotional misleading claims by drug companies",
+    "Inadequate drug regulation",
+    "29"
+  ],
+  "30": [
+    "Consequences of irrational use of drugs",
+    "Overuse of antibiotics lead to development of resistance",
+    "Leads to wastage of scarce resources",
+    "Leads to the increased costs of drugs to patients",
+    "Increases adverse drug reactions  (especially with poly-pharmacy)",
+    "May lead to loss of patient confidence in the health system",
+    "May lead to poor patient outcome",
+    "30"
+  ],
+  "31": [
+    "Classification of drugs",
+    "31"
+  ],
+  "32": [
+    "Drugs may be classified by:",
+    "Prescription",
+    "Pharmacological action",
+    "Legislation (legal)",
+    "Prescription",
+    "Drugs are classified basing on whether they are obtained using:",
+    "a prescription (prescription only medicine)",
+    "without a prescription (Over the counter drugs).",
+    "32"
+  ],
+  "33": [
+    "Prescription drugs:",
+    "These drugs can only be obtained when the patient presents a valid prescription to a pharmacy. Examples of prescription drugs include:- Amoxicillin, Ciprofloxacin, Nifedipine.",
+    "Non prescription drugs (over the counter drugs). These can obtained either from a pharmacy or a drug shop without a prescription, e.g. Panadol, Hedex, vitamins, etc.",
+    "33"
+  ],
+  "34": [
+    "Pharmacological  action",
+    "Drugs can be classified basing on:",
+    "Target body system, e.g. cardiovascular drugs",
+    "Activity on microorganisms, e.g. antibiotics, antivirals, antifungal, etc.",
+    "Legal",
+    "Class A drugs or narcotics:  They may only imported or exported or manufactured or used under authority. They may  be sold by retail only on prescription of a duly qualified medical practitioner, dentist, veterinary surgeon, but only for medical, dental or veterinary purposes. May be supplied only by a registered pharmacist or licensed pharmacy.      e.g. Codeine, fentanyl, Morphine, Pethidine, Cocaine, Heroin."
+  ],
+  "35": [
+    "Class B drugs or controlled drugs: May be supplied by retail only on prescription of a duly qualified medical practitioner, dentist or veterinary surgeon, but only for medical, dental or animal treatment respectively.   e.g. Phenobarbitone, Ciprofloxacin, amoxycillin, diazepam, griseofulvin, metformin",
+    "Class C drugs or licensed drugs. They be sold by retail only by a person operating a licensed pharmacy or by a licensed drug seller in accordance with the terms of his or her license e.g. over the counter drugs",
+    "35"
+  ],
+  "36": [
+    "PHARMACOKINETICS",
+    "36"
+  ],
+  "37": [
+    "It is the study of what the body does to the drug",
+    "or is the study of the movement of drugs into, within or out of the body",
+    "or the study of the absorption, distribution, metabolism and excretion (ADME) of drugs.",
+    "Drug absorption:",
+    "Is the movement of a drug from the site of administration into the blood stream (general circulation).",
+    "Qn: 1.drug absorption occurs by which route of drug administration.",
+    "2. Does not occur by which route of drug administration.",
+    "37"
+  ],
+  "38": [
+    "Mechanisms by which drugs move a cross the cell membrane",
+    "Passive/simple diffusion of water and lipid soluble drugs: movement of particles from an area of high concentration to an area of low concentration. (Good for small particles)",
+    "Facilitated  diffusion: passive diffusion that uses special carrier molecules (Good for big molecules)",
+    "Passive filtration: involves the aqueous channels or pores through hydrophilic drugs can pass.",
+    "Pinocytosis and phagocytosis: Molecules are physically taken into the cell by engulfing.",
+    "38"
+  ],
+  "39": [
+    "Active transport: movement of molecules against the concentration gradient from areas of low concentration of molecules to an area of high concentration of molecules. It involves both a carrier molecule and energy (good for accumulation of a drug within a part of the body)",
+    "Adsorption of drugs to cell content:",
+    "Passage via gap junction",
+    "39"
+  ],
+  "40": [
+    "Factor affecting absorption of a drug",
+    "Disintegration and dissolution time:  The drugs taken orally should break up as individual particles to be absorbed; it then has to dissolve in the gastrointestinal fluids. In case of a drug given subcutaneously or intramuscularly, the drug molecules have to dissolve in tissue fluid.",
+    "Formulation of drug: substances added to a drug as diluents like starch and lactose may sometimes interfere with absorption.",
+    "40"
+  ],
+  "41": [
+    "Particles size: some drugs are better absorbed when they are of small particles, e.g. corticosteroids, griseofulvin, digoxin, Aspirin and tolbutamide. For some drugs that must act on the gut and absorption is not desired, the particle size should be kept large.",
+    "Solubility of the drug: lipid soluble drugs are absorbed faster and better by dissolving in the phospholipids.",
+    "41"
+  ],
+  "42": [
+    "PH levels: ionized drugs are poorly absorbed while unionized drugs are lipid soluble and are well absorbed. Acidic drugs remain unionized in acidic medium of the stomach and are rapidly absorbed, e.g. aspirin and barbiturates. Basic drugs are unionized when they reach the alkaline medium of the intestine, e.g. pethidine and ephedrine. Strong acids and bases are highly ionized and therefore poorly absorbed, e.g. heparin and streptomycin",
+    "42"
+  ],
+  "43": [
+    "Total surface area available for absorption: the intestines is rich in microvilli, this offers a large surface for absorption of drugs.",
+    "Contact time at absorption site: if the drug moves through the gastrointestinal tract very quickly, as in severe diarrhea, it will not be well absorbed or anything that delays the transport of drugs from the stomach to intestines delays the rate of absorption of the drug.",
+    "43"
+  ],
+  "44": [
+    "Presence of food in GIT: delay gastric emptying, dilutes the drug, delay absorption, drugs may form complexes with food constituents and such complexes are poorly absorbed, e.g. tetracyclines chelate calcium present in food. Certain drugs like ampicillin and rifampicin will be absorbed only on the empty stomach.",
+    "44"
+  ],
+  "45": [
+    "Metabolism (first pass metabolism): some drugs may be degraded in the gut, e.g. nitroglycerine, insulin; such drugs should be given using alternative routes",
+    "Diseases: diseases of the gut like malabsorption and achlorhydria result in reduced absorption of drugs.",
+    "Blood flow to the absorption site: : blood flow to the intestines is much greater than blood flow to the stomach. Thus absorption from the small intestines is much favoured over that from the stomach",
+    "45"
+  ],
+  "46": [
+    "Bioavailability",
+    "Is the extend  and the rate at which a drug enters the systemic circulation. Is the fraction of the drug that reaches the systemic circulation following administration by any route. Drugs given intravenously their  bioavailability is 100%.",
+    "46"
+  ],
+  "47": [
+    "47",
+    "Factor that affect bioavailability",
+    "First pass metabolism (presystemic metabolism or first pass effect): This is metabolism of a drug during its passage from the site of absorption to the systemic circulation. Drugs given orally may be rapidly  metabolized in the gut wall or in the liver before reaching the systemic circulation. Is an important feature of oral route of  drug administration. First pass metabolism may result in partial to total inactivation of a drug."
+  ],
+  "48": [
+    "Examples of drugs that undergo first pass metabolism include; nitroglycerin, propranol, sulbutamol. Some drugs under complete first pass metabolism, e.g. isoprenaline, hydrocortisone, insulin undergo complete  1st pass metabolism",
+    "Solubility of the drug: Drugs that are very hydrophilic are poorly absorbed because of their inability to cross the lipid rich cell membranes.",
+    "48"
+  ],
+  "49": [
+    "Chemical instability:some drugs such as penicillin G are unastable to pH of gastric juice.",
+    "Nature of formulation of the drug: the size of the particles, salt form and excipients such as binders or disintergrants  can influence the ease of dissolution and affect the rate of absorption of the drug.",
+    "49"
+  ],
+  "50": [
+    "Drug distribution",
+    "Is the movement of a drug from the blood stream or general circulation into different organs  and fluid of the body. Once a drug is injected or absorbed into the blood stream, it is carried by blood and tissue fluids to its site of pharmacological action, metabolism and excretion.",
+    "50"
+  ],
+  "51": [
+    "Factors that determine the rate of drug distribution.",
+    "1.Blood flow to tissues. Drugs are distributed rapidly to organs receiving large blood supply, such as the heart, liver and kidneys. Distribution to other internal organs, skin, fat and muscle is usually slow.",
+    "51"
+  ],
+  "52": [
+    "2.Binding to plasma proteins and cellular proteins",
+    "Most drugs bind to plasma proteins.",
+    "Acidic drugs mainly bind to albumin and basic drugs bind to alpha acid glycoprotein.",
+    "Protein binding prolongs the duration of action of the drug",
+    "Only free or unbound portion of a drug act on the cell of the body",
+    "Protein binding allows part of the drug dose to be stored and released as needed.",
+    "52"
+  ],
+  "53": [
+    "3.Tissue binding/ localization of a drug",
+    "Some drugs bind to certain tissue constituents because of special affinity(liking) for them.",
+    "For example, lipid soluble drugs, like thiopentone sodium bind to adipose tissue and Iodine bind to thyroid tissues.",
+    "Tissue binding serves as a reservoir of the drug",
+    "4.Lipid solubility: lipid soluble drugs are easily distributed in the body",
+    "5.Ionization: unionized lipid soluble drugs are widely distributed  throughout the body.",
+    "53"
+  ],
+  "54": [
+    "6. Barriers to drug distribution",
+    "Blood brain barrier (BBB):",
+    "Only lipid soluble, unionized drugs cross the BBB.",
+    "During inflammation of the meninges, the barrier becomes more permeable to drugs, e.g. penicillin readily penetrates the BBB during meningitis.",
+    "54"
+  ],
+  "55": [
+    "Placenta barrier",
+    "Lipid soluble, unionized drugs readily cross the placenta",
+    "Lipid insoluble drugs cross to a much lesser extend.",
+    "These drugs may affect the fetus during pregnancy.",
+    "55"
+  ],
+  "56": [
+    "Metabolism of drugs",
+    "Drug metabolism or biotransformation is the process of biochemical alteration of the drug in the body.",
+    "Sites of drug metabolism",
+    "The most important organ of metabolism is the liver. Also some drugs are metabolized by the kidneys, gut mucosa, lungs, blood and skin",
+    "56"
+  ],
+  "57": [
+    "Results of drug metabolism",
+    "Promotion of renal excretion of the drug",
+    "Activation of inactive drugs (pro-drugs)",
+    "Enhancement of therapeutic action of the drug",
+    "Alteration of toxicity of the drug",
+    "Inactivation of the drug",
+    "57"
+  ],
+  "58": [
+    "Importance of metabolism",
+    "To convert fat soluble drugs into water soluble compounds that are easily eliminated",
+    "Detoxification of drugs",
+    "Activation of pro-drugs. A pro-drug is an inactive drug which gets converted into an active form in the body, e.g. levodopa (inactive) is converted to dopamine (active drug), prednisone (inactive) is converted to prednisolone (active)",
+    "58"
+  ],
+  "59": [
+    "Enzymes involved in biotransformation of drugs",
+    "Most drugs are metabolized by enzymes located in the liver cells (hepatocytes), called cytochrome 450 (CYP) or microsomal enzymes or mono-oxygenases. The three groups that metabolize drugs are labeled CYP1,CYP2 CYP3",
+    "59"
+  ],
+  "60": [
+    "The red blood cells, plasma, kidneys, lungs and GI mucosa also contain drug metabolizing enzymes.",
+    "60"
+  ],
+  "61": [
+    "Qn.What are the factors that infleunce individual drug metabolism",
+    "Genetics",
+    "Co-existing disorders e.g. chronic liver disorders",
+    "Drug interaction",
+    "61"
+  ],
+  "62": [
+    "Enzyme induction:",
+    "Some drugs stimulate the liver cell to produce (synthesis) larger amounts of the drug metabolizing enzymes, a process called enzyme induction.",
+    "This process speeds the metabolism of the inducing drug itself and other drugs metabolized by microsomal enzymes and endogenous steroid hormones such as cortisol, estrogens, testosterone and vitamin D",
+    "62"
+  ],
+  "63": [
+    "Examples of enzyme inducers, phenobarbitone, rifampicin,  griseofluvin, carbamazepine, phenytion, alcohol, cigarette smoke, DDT",
+    "Clinical importance of microsomal enzyme induction",
+    "Drug interactions: Enzyme induction may result in therapeutic failure of some drugs due to reduced duration of action, e.g. failure of oral contraceptives in patients taking rifampicin.",
+    "63"
+  ],
+  "64": [
+    "Toxicity: Is adverse drug reaction due to enhanced activity of the drug.",
+    "Tolerance: is a gradual decrease in response to a drug. Tolerance may occur through a decrease of a drug at receptor site, e.g. carbamazepine induces its own metabolism.",
+    "64"
+  ],
+  "65": [
+    "Enzyme inhibition: Is a process by which metabolism of a drug is delayed or decreased. It occurs in cases when drugs inhibit microsomal enzyme activity; drugs like cimetidine and ketaconazole bind to these enzymes and competitively inhibit the metabolism of substances like testosterone.",
+    "Enzyme inhibitors: chloramphenical, erythromycin, cimetidine, kateconazole, ciprofloxacin and verapamil",
+    "65"
+  ],
+  "66": [
+    "Drug excretion (drug elimination)",
+    "This is the removal of a drug from the body.",
+    "The major organs of excretion are the kidneys, intestines, biliary system and lungs. Renal elimination is the most important.",
+    "Drugs can also be excreted in small amounts in the saliva, sweat and milk.",
+    "66"
+  ],
+  "67": [
+    "The excretion of drugs in the milk is in small amounts and is of no significance to the mother. But for the suckling infant, it may sometimes be important, especially of the infant’s immature metabolic or excretory mechanisms.",
+    "Examples of drugs that could be toxic to suckling infants when taken by the mother",
+    "Theophylline, anticancer drugs, salicylates, chloramphenical, nalidixic acid, phenobarbitone, Beta blocker",
+    "67"
+  ],
+  "68": [
+    "Drugs may be excreted through any of the following ways",
+    "Urine",
+    "Bile",
+    "Faeces",
+    "Breast milk",
+    "Sweat",
+    "Saliva",
+    "Expired air",
+    "68"
+  ],
+  "69": [
+    "PHARMACODYNAMICS",
+    "69"
+  ],
+  "70": [
+    "Is the study of the actions of the drugs on the body and their mechanisms of action",
+    "or is the study what the drugs do to the body and how they do it.",
+    "70"
+  ],
+  "71": [
+    "Sites of drug action",
+    "Drugs may produce their effects by acting locally or systemically",
+    "Local",
+    "The drug may act at the site of application, for example;",
+    "Drugs meant to act on the skin; antibiotics, antifungal agents, glucocorticoids, etc",
+    "Preparations used on the eye, e.g. local anaesthetics, antibiotics, cromolyn sodium, etc",
+    "71"
+  ],
+  "72": [
+    "Preparations used on the nasal mucosa, e.g. nasal drops and nasal sprays",
+    "Inhalations that act on the respiratory mucosa, e.g. salbutamol inhalar",
+    "Drugs meant to act on the gastrointestinal mucosa, e.g. antacids neutralize the hydrochloric acid in the stomach; neomycin is an antibiotic used for destroying microorganisms in the gut",
+    "Enema meant for local action is retention enema, e.g. prednisolone enema in ulcerative colitis",
+    "72"
+  ],
+  "73": [
+    "Systemic",
+    "Drug may be absorbed into the blood stream and act systemically. Once in the blood circulation most drugs produce their effects by binding to specific target proteins like receptors, enzymes, and ion channels. Drugs may act on the cell membrane, inside or outside the cell to produce their effect.",
+    "73"
+  ],
+  "74": [
+    "RECEPTOR",
+    "A receptor is a site on the cell which an agonist binds to bring about a change. Receptors are mainly proteins located on the surfaces of the cell membranes or within the cell",
+    "Agonist: an agonist is a substance (drug) that binds to the receptor and produce a response.",
+    "Antagonist: an antagonist is a substance that binds to the receptor and prevents the action of agonists on the receptor. i.e. it is a drug opposing or inhibiting the action of another drug.",
+    "74"
+  ],
+  "75": [
+    "DOSE RESPONSE RELATIONSHIP",
+    "Potency: Indicates the amount of a drug required to produce a response.",
+    "Efficacy: Is the ability of the drug to produce maximum response",
+    "Therapeutic index: Is the measure of poisoning of a drug or is the safety margin of the drug. The higher it is the safe the drug. Drugs of low therapeutic index have low safety margins, e.g. digoxin and lithium.",
+    "75"
+  ],
+  "76": [
+    "Synergism: This is when the action of one drug is enhanced or facilitated by another drug",
+    "OTHER TERMS USED IN PHARMACODYNAMICS",
+    "Toxicity is the adverse drug reaction caused by excess drug in the body. This may be due to excessive dosing or accumulation of the drug.",
+    "Side effects: These are expected, well known, undesirable effects that  occur at doses normally used for therapy.",
+    "76"
+  ],
+  "77": [
+    "Adverse effects: these are noxious, undesirable and unintended effects that occur at normal drug doses.",
+    "Drug interaction: this is alteration of one drug by another. It occurs when two or more drugs are administered to a patient simultaneously.",
+    "77"
+  ],
+  "78": [
+    "FACTOR THAT MODIFY THE ACTION OF DRUGS/VARIABLES THAT AFFECT DRUG ACTION",
+    "78"
+  ],
+  "79": [
+    "1. Age",
+    "In the newborn and infants:",
+    "the liver and kidneys are not fully mature to handle drugs, e.g. chloramphenical can produce gray baby syndrome.",
+    "The blood brain barrier is not well formed and the drugs can easily reach the brain",
+    "The gastric acidity is low and intestinal motility is slow",
+    "The skin is delicate and permeable to drugs applied topically.",
+    "Hence calculation of the appropriate dose, should depend on body weight to avoid toxicity",
+    "79"
+  ],
+  "80": [
+    "Cont. Age",
+    "In the elderly",
+    "The capacity of the liver and kidney to handle the drug is reduced and are more susceptible to adverse effects. Therefore doses may need to be reduced, e.g. the elderly are at a high risk of ototoxicity and nephrotoxicity by streptomycin",
+    "80"
+  ],
+  "81": [
+    "2.Size of the patient (Weight)",
+    "The drug dose has to be calculated and given according to individuals body weight.",
+    "3.Genetic factors",
+    "Differences in response to drugs by individuals may be genetically controlled, e.g. people may be fast or slower acetylators.",
+    "Rapid acetylators:  may need larger-than-usual doses to achieve therapeutic effects.",
+    "Slow acetylators:  may need smaller-than-usual doses to avoid toxic effects",
+    "81"
+  ],
+  "82": [
+    "-Some people lack the plasma pseudocholinesterase enzyme that normally inactivates succinylcholine. These people may experience prolonged paralysis and apnea if given succinylcholine.",
+    "-Deficiency of Glucose-6-phosphate dehydrogenase (G6PD), an enzyme normally found in red blood cells. For example red blood cells that lack the enzyme Glucose-6-phosphate dehydrogenase are easily broken down in the presence of primaquine, quinolones, sulfonamides and chloramphnical. People with G6PD  deficiency may have hemolytic anemia when given the drugs listed above.",
+    "82"
+  ],
+  "83": [
+    "4. Intercurrent illness (diseases)",
+    "The presence of certain diseases can influence drug response. e.g.",
+    "All pharmacokinetic processes are decreased in cardiovascular disorders characterized by decreased blood flow to tissues, e.g. in heart failure,  there is oedema of the gut mucosa and decreased perfusion of liver and kidneys",
+    "The absorption of oral drugs is decreased with various GI disorders.",
+    "Distribution is altered in liver or kidney disease and other conditions that alter plasma proteins, e.g. protein binding is reduced due to low serum albumin.",
+    "83"
+  ],
+  "84": [
+    "Metabolism is decreased in malnutrition (e. g. inadequate protein to synthesize drug metabolizing enzymes) and in severe liver disease. It may be increased in conditions that generally increase body metabolism, such as hyperthyroidism and fever.",
+    "Excretion is decreased in kidney disease: Drugs mainly excreted through the kidneys may accumulate and cause toxicity, e.g. streptomycin and amphotericin B.",
+    "84"
+  ],
+  "85": [
+    "5.Gender",
+    "Special care is necessary while prescribing for the pregnant, lactating women during menstruation. Hormones influence drug response in women.",
+    "6.Diet (diet-drug interactions)",
+    "-Food may slow absorption by slowing gastric emptying time and alter GI secretions and motility.",
+    "-Food also may decrease absorption by combining with a drug to form an insoluble drug–food complex.",
+    "85"
+  ],
+  "86": [
+    "-certain drugs or dosage forms are better absorbed with certain types of meals.",
+    "-some foods contain substances that react with certain drugs. These may lead to adverse effects.",
+    "-An interaction may occur between warfarin and foods containing vitamin K. Vitamin K antagonizes the action of warfarin",
+    "86"
+  ],
+  "87": [
+    "-Tetracycline and dairy products such as milk and cheese. The drug combines with the calcium in milk products to form an insoluble, unabsorbable compound that is excreted in the feces.",
+    "7.Dose/Dosage",
+    "-Dose indicates the amount of a drug to be given at one time.",
+    "-Dosage refers to the frequency, size, and number of doses.",
+    "-Doses that are too small in amount or administered infrequently, result in no pharmacologic action.",
+    "87"
+  ],
+  "88": [
+    "-Doses that are administered in too large amount or administered too often, result in toxicity (poisoning).",
+    "-Repeated dosing of some drugs can result in; cumulation, tolerance, tachyphylaxis",
+    "88"
+  ],
+  "89": [
+    "8.Route of administration",
+    "-Routes of administration affect drug actions and responses, largely by influencing absorption and distribution.",
+    "-For rapid drug action and response, the intravenous  route is most effective because the drug is injected directly into the bloodstream",
+    "-The oral route usually produces slower drug action than parenteral routes.",
+    "89"
+  ],
+  "90": [
+    "9. Presence of other drugs (drug-drug interactions)",
+    "-The action of a drug may be increased or decreased by its interaction with another drug in the body.",
+    "-The basic cause of many drug–drug interactions is altered drug metabolism.",
+    "-some drugs induce or inhibit the metabolism of other drugs.",
+    "-Protein binding is also the basis for some important drug–drug interactions.",
+    "90"
+  ],
+  "91": [
+    "Drug-drug interactions that can increase the therapeutic or adverse effects of drugs are as follows",
+    "-Additive effects occur when two drugs with similar pharmacologic actions are taken, e.g. ethanol + sedative drug cause increased sedation",
+    "-Synergism or potentiation occurs when two drugs with different sites or mechanisms of action produce greater effects when taken together than either does when taken alone. E.g. acetaminophen + codeine cause increased analgesia",
+    "91"
+  ],
+  "92": [
+    "-Interference by one drug with the metabolism or elimination of a second drug. This  may result in intensified effects of the second drug. E.g. cimetidine inhibits drug metabolizing enzymes of benzodiazepine, calcium channel blockers, tricyclic antidepressants, some anti-",
+    "dysrhythmics, beta blockers and antiseizure drugs, theophylline, and warfarin. When these drugs are given concurrently with cimetidine, they are likely to cause adverse and toxic effects.",
+    "92"
+  ],
+  "93": [
+    "-Displacement of one drug from plasma protein-binding sites by a second drug increases the effects of the displaced drug, e.g. aspirin + warfarin result in increased anticoagulant effect.",
+    "93"
+  ],
+  "94": [
+    "Drug-drug interactions in which drug effects are decreased:   are grouped under the term antagonism. Examples of such interactions are as follows:",
+    "- In some situations, a drug that is a specific antidote is given to antagonize the toxic effects of another drug, e.g. naloxone (a narcotic antagonist) + morphine (a narcotic or opioid analgesic) result in relief of opioid induced respiratory depression.",
+    "94"
+  ],
+  "95": [
+    "-Decreased intestinal absorption of oral drugs occurs when drugs combine to produce nonabsorbable compounds. Aluminum or magnesium hydroxide + oral tetracycline result in binding of tetracycline to aluminum or magnesium, causing a decreased absorption and decreased antibiotic effect of tetracycline",
+    "95"
+  ],
+  "96": [
+    "-Activation of drug-metabolizing enzymes in the liver increases the metabolism rate of any drug metabolized primarily by that group of enzymes. Several drugs including phenytoin, rifampin, phenobarbitone, ethanol, and cigarette smoking are known enzyme inducers. e.g. phenobarbitone + warfarin result in decreased effects of warfarin",
+    "96"
+  ],
+  "97": [
+    "-Increased excretion occurs when urinary pH is changed and renal reabsorption is blocked, e.g. sodium bicarbonate + phenobarbital result in increased excretion of phenobarbital.",
+    "10. Psychological factor",
+    "The doctor or nurse patient relationship as well as the nursing care influence the patient’s response to a drug. The patient’s confidence in the doctor/nurse may itself be sufficient to relieve suffering.",
+    "97"
+  ],
+  "98": [
+    "Definition of terms:",
+    "Tolerance: is a gradual decrease in response to a drug as a result of repeated drug administration.",
+    "Tachyphylaxis: is rapid development of tolerance.",
+    "Toxic dose: amount of the drug that produce signs and symptoms of toxicity.",
+    "Lethal  dose: amount of the drug that causes death",
+    "Adverse effects refers to any undesired responses to a drug.",
+    "Therapeutic effects refers to desired responses to drugs.",
+    "98"
+  ],
+  "99": [
+    "Idiosyncrasy refers to an unexpected reaction to a drug that occurs the first time it is given.",
+    "Drug dependence is the compulsive use of a substance resulting in physical, pschological or social harm to the user with continued use despite the harm. Dependence may be physiologic or psychological. Physiologic dependence produces unpleasant physical symptoms when the dose is reduced or the drug is withdrawn.",
+    "Psychological dependence leads to excessive preoccupation with drugs and drug seeking behavior.",
+    "99"
+  ],
+  "100": [
+    "Carcinogenicity (carcinogenic effect) is the ability of a substance to cause cancer.",
+    "Teratogenicity (teratogenic effect) is the ability of a substance to cause abnormal fetal development when taken by pregnant women.",
+    "100"
+  ],
+  "101": [
+    "DRUG ADMINISTRATION IN SPECIAL CASES",
+    "101"
+  ],
+  "102": [
+    "Drugs should be administered with special attention in the following cases; pregnancy, lactating mothers, paediatrics and geriatrics",
+    "Pregnancy",
+    "Generally drug therapy during pregnancy is not needed unless absolutely necessary as many of them cross the placenta and harm the fetus. Drugs can affect the fetus in any of  the following ways:",
+    "102"
+  ],
+  "103": [
+    "By directly causing damage, abnormal development leading to birth defects or death.",
+    "Altering the physiological function of the placenta causing vasoconstriction thus reducing supply of nutrients and oxygen to the fetus. This result in under development or under weight babies",
+    "Can cause contraction of the uterine muscles injuring the fetus or causing preterm labor",
+    "103"
+  ],
+  "104": [
+    "Paediatrics",
+    "A number of drugs are not used during childhood because they are associated with serious adverse reactions",
+    "Aspirin- reye’s syndrome",
+    "Tetracycline- permanent discoloration of the teeth",
+    "Quinolones- arthropathy (cartilage breakdown)",
+    "104"
+  ],
+  "105": [
+    "Lactating mothers",
+    "If a drug enters the breast milk in pharmacologically significant quantities. Therapeutic doses in the mother may cause toxic effect in the infant. In addition, some drugs suppress lactation such as combined oral contraceptives while others may inhibit the infant’s suckling reflex.",
+    "105"
+  ],
+  "106": [
+    "Geriatrics",
+    "A geriatric patient is a person who is above 65 years of age and above.",
+    "The elderly patients are at a high risk of experiencing problems with drug therapy due to decline in organ function, especially the liver and renal function and the risk of polypharmacy.",
+    "106"
+  ],
+  "107": [
+    "DRUG ADMINISTRATION",
+    "107"
+  ],
+  "108": [
+    "Description of common dosage forms",
+    "Tablets",
+    "Tablets are solid dosages forms containing one or more dried compressed active drug as well as binders.",
+    "Types of tablets",
+    "Tablets are formulated as coated and uncoated",
+    "Coated tablets include enteric coated, sugar coated, film coated and slow-release coated tablets.",
+    "108"
+  ],
+  "109": [
+    "Enteric coated tablets: these tablets are covered with a special coating which resists breakdown in the stomach but dissolves in the alkaline environment in the small intestine where the drug is absorbed. The coating is intended to avoid irritation in the stomach.",
+    "Slow-release tablets: the tablets are manufactured to provide a continuous, sustainable release of certain drugs . These tablets names are accompanied by abbreviations such as S.R (slow release or L.A long acting, e.g. Nifelat R®,Olfen S. R® or Adalat LA®.",
+    "109"
+  ],
+  "110": [
+    "Sugar coated tablets: these are formulated with a sugar coating to disguise the bitter taste of the active ingredient.",
+    "Film coated tablets: these tablets are covered with a very thin layer of coating material.",
+    "Scored tablets: these tablets have an indented line running across the top of the tablet. Score tablets can easily be broken down into 2 pieces",
+    "Caplets: the are easy-to-swallow coated tablets in form of capsules, e.g. panadol®",
+    "110"
+  ],
+  "111": [
+    "Effervescent tablets: these are uncoated tablets containing acidic substances and their carbonates which react rapidly in the presence of water to release carbon dioxide. They are intended to be dissolved in water before administration, e.g. dispersible tablets",
+    "Capsules",
+    "Capsules are cylindrically shaped solid unit dosage form containing one or more substance enclosed within a hard or soft gelatin shell",
+    "111"
+  ],
+  "112": [
+    "Types of capsules",
+    "Slow release capsules: these capsules contain pellets that dissolve in the GIT releasing the drug slowly thereby producing sustained drug action, e.g. olfen S.R®",
+    "Soft gelatin capsules: these capsules contain the drug in liquid form inside the shell, e.g. vitamin A capsules",
+    "Hard shell capsules; these are manufactured in two pieces which fit together and hold the powder",
+    "112"
+  ],
+  "113": [
+    "A cream: this is a semisolid emulsion of an oil and water (with main ingredients being water)",
+    "Lotions: these are liquid or semisolid preparations containing on or more active ingredients in a substance vehicle. They are intended to be applied to be unbroken skin without friction, e.g. calamine lotion.",
+    "Emulsions: an emulsion is a suspension in which fat particles are mixed with water.",
+    "Suppository: it is a solid form containing a solid base of glycerin or cocoa butter intended for insertion into the body orifices where it melts, dissolves and exerts a systemic or localized effect",
+    "113"
+  ],
+  "114": [
+    "Pessaries: these are solid preparations containing one or more active ingredients intended to be inserted in the vagina",
+    "Suspension: this is a liquid preparation containing fine, undissolved particles of a drug suspended in it.",
+    "Aerosol: this is a pressurized preparation that when activated releases a fine dispersion of liquid or solid materials in a gaseous medium.",
+    "Enema: a liquid intended to be injected into the rectum",
+    "114"
+  ],
+  "115": [
+    "Inhalation: drug droplets, vapour or gas administered by the oral or nasal respiratory route via an aerosol or nebuliser",
+    "Injection: a sterile, pyrogen-free preparation intended to be administered using a needle and syringe parenterally.",
+    "Lozenges (troches)",
+    "Disk-shaped solid preparations intended to slowly dissolve in the oral cavity for localized action.",
+    "115"
+  ],
+  "116": [
+    "Mouthwashes: they are aqueous solutions containing one or more active ingredients. They are intended for use in contact with the mucus membrane of the oral cavity",
+    "Ointment: a semisolid preparation intended for external application to the skin or mucus membranes.",
+    "Implants: a sterile, small, rod or ovoid-shaped mass intended to be implanted under the skin for the purpose of providing the slow release of medication over an extended period  of time",
+    "116"
+  ],
+  "117": [
+    "Powder: a mixture of finely divided drug particles or chemical substances",
+    "Solution: a liquid preparation containing soluble chemical substances usually dissolved in water",
+    "Spray: a liquid minutely divided or nebulized as by a jet of air or a stream",
+    "Syrup: a concentrated sugar solution in water that may contain a flavoring agent or drug",
+    "Eye drops: these are sterile aqueous or oily solutions or suspensions of one or more active ingredients intended for installation in the eye",
+    "117"
+  ],
+  "118": [
+    "ROUTES OF DRUGADMINISTRATION",
+    "118"
+  ],
+  "119": [
+    "ROUTES OF DRUG ADMINISTRATION",
+    "Drugs are administered by different routes as determined by the intended site of action, rapidity and duration of effect desired, chemical and physical properties of the drug.",
+    "The routes of drug administration include:",
+    "1. Parenteral route",
+    "2. Topical route",
+    "3. Enteral route",
+    "4. Inhalational route",
+    "119"
+  ],
+  "120": [
+    "Parenteral route",
+    "Is the administration of a drug by injection. The drug is directly delivered into the tissue fluids or blood.",
+    "Injection: a sterile, pyrogen-free preparation intended to be administered using a needle and syringe parenterally.",
+    "Example of parenteral route include:",
+    "1. Intravenous:",
+    "2. Intramuscular",
+    "3. Subcutaneous",
+    "4. Intradermal",
+    "5. Intrathecal",
+    "6. Intra-articular",
+    "120"
+  ],
+  "121": [
+    "Intravenous (IV) injection: Drugs are injected/administered directly into the blood stream via a vein where it is distributed in the blood all over the body.",
+    "Advantages intravenous injection",
+    "The action is rapid",
+    "The whole dose of the drug is administered",
+    "A lower dose is given compared to the oral route",
+    "The dose is easily monitored",
+    "Administration is useful for drugs that are irritant when administered",
+    "121"
+  ],
+  "122": [
+    "Disadvantages",
+    "It is expensive",
+    "The drug has to be administered by a trained person",
+    "Incase of overdose or a wrong drug has been given, it is difficult to withdrawal.",
+    "It requires strict sterility",
+    "It is painful",
+    "122"
+  ],
+  "123": [
+    "Intramuscular injection: The drug is injected in one of the large skeletal muscles, e.g. deltoid or gluteus or vastus lateralis muscles of the quadriceps femoris).",
+    "Advantages",
+    "Drugs that give depot effect can be given by this route, e.g. benzathine",
+    "It is generally faster than subcutaneous route",
+    "Relatively irritant substances may be given",
+    "Its less painful compared to IV injection",
+    "123"
+  ],
+  "124": [
+    "Disadvantages",
+    "It is expensive",
+    "It requires a trained personnel to administer the drug",
+    "Absorption of the drug is sometimes variable depending on which muscle is used",
+    "Some drugs given IM can be painful, e.g. ceftriaxone injection",
+    "Self administration of the drug is not possible",
+    "124"
+  ],
+  "125": [
+    "Subcutaneous injection: The drug is injected into the subcutaneous tissue, the fatty layer of the tissue underneath the dermis. It is commonly used in administration of vaccines and insulin. Common sites for subcutaneous injections are the upper arms, abdomen, back, and thighs.",
+    "Advantages",
+    "Absorption is slower than IM injection",
+    "The patient can self administer the drug",
+    "125"
+  ],
+  "126": [
+    "Disadvantages",
+    "Can be painful",
+    "Irritating drugs may result in severe pain and local tissue necrosis",
+    "Care has to be taken not to inject IV",
+    "Topical route",
+    "Drugs are applied directly to the skin or the mucous membrane of the eye, ear or nose. Drugs given by this route are in form of creams, ointments, lotions, gels, etc",
+    "126"
+  ],
+  "127": [
+    "Advantages",
+    "Self administration of the drug is possible",
+    "Its less expensive compared to parenteral route",
+    "It is easy to monitor treatment",
+    "Disadvantages",
+    "Some drugs stain the skin and clothe, e.g. Dithranol ointment",
+    "Adverse skin reactions are possible",
+    "Some drugs may bleach and cause thinning of the skin, e.g. topical steroids",
+    "127"
+  ],
+  "128": [
+    "Waste of drugs is possible since there is no measurable dose",
+    "Example of topical dosages",
+    "Creams: are semisolid dispersions of water  in oil base. They contain high proportions of water than ointments",
+    "Ointments: are semisolids preparations usually for dry skin lesions",
+    "128"
+  ],
+  "129": [
+    "liniments: Are thin creams or oily preparations of drug intended for application to the skin by rubbing",
+    "Lotions: Are solutions or suspensions of drugs for application  on the skin wounds or mucus membranes",
+    "Inhalations: They contain drugs in solution in a metered dose in a pressurized container with an inert gas as a propellant, e.g. salbutamol inhaler",
+    "129"
+  ],
+  "130": [
+    "Enteral route",
+    "This includes;",
+    "Rectal,",
+    "Oral,",
+    "Sublingual",
+    "Buccal routes.",
+    "130"
+  ],
+  "131": [
+    "Rectal route",
+    "Drugs are administered via the rectum `in form of suppositories or enema",
+    "Advantages",
+    "Provides a safe route for a patient who is vomiting, unconscious or unable to swallow",
+    "Provides an effective route to treat vomiting",
+    "It is faster than the oral route",
+    "It avoids destruction of medication by digestive enzymes in the stomach and small intestine",
+    "Drugs may be given for local effects, e.g. haemorrhoids",
+    "131"
+  ],
+  "132": [
+    "Disadvantages",
+    "May be uncomfortable and a embarrassing for the patient",
+    "Drugs may result in irregular or incomplete drug absorption depending on whether faeces are present",
+    "May stimulate the patient’s vagal nerve by stimulating the anal sphincters",
+    "132"
+  ],
+  "133": [
+    "Oral route",
+    "The oral route is the most convenient and safest route of drug administration. Drugs are given by oral route in form of tablets, capsules, syrups, suspension or powders.",
+    "Advantages",
+    "Acceptable: can be used by most people",
+    "It is cheap for patients",
+    "It does not require a skilled person to administer the drug",
+    "Self administration of the drug is possible",
+    "133"
+  ],
+  "134": [
+    "Some drugs can only be given by oral route, e.g. nifedipine",
+    "In case of overdose or a wrong drug has been given, it is may be withdrawn.",
+    "Disadvantages",
+    "Has a delayed action and hence not suitable for emergencies",
+    "It requires patient commitment to improve on compliance",
+    "Oral route can not be used by a patient in coma",
+    "134"
+  ],
+  "135": [
+    "Psychiatric patients and children may refuse to take the drug by oral route.",
+    "Some drugs can be destroyed by the GIT enzymes",
+    "It is not suitable for a patient who is vomiting",
+    "A higher dose is required compared to parenteral route",
+    "135"
+  ],
+  "136": [
+    "Examples of oral dosage forms",
+    "Tablets: These are compressed powder of drug and ingredients. Tablets may be enteric coated like cellulose-acetate, phthalate, gluten, etc, which are not digested by gastric acid but get disintegrated in the alkaline juices of the intestines.",
+    "Capsules: They consist of the drug and ingredients enclosed in a gelatin shell",
+    "136"
+  ],
+  "137": [
+    "Mixtures: Are water solution of a drug or suspension of the drug in water with flavoring and or suspending agent.",
+    "Tinctures: Are alcoholic solutions of the drug",
+    "Elixirs and syrups: They are solutions or suspensions of the drugs which are flavored or sweetened for administration to children",
+    "137"
+  ],
+  "138": [
+    "Emulsions: They are mixture of oil and water, homogenized by emulsifying agents.",
+    "Linctus: They are sweet syrup preparations used in treatment of cough.",
+    "138"
+  ],
+  "139": [
+    "Sublingual route",
+    "The drug usually in form of tablet, is placed under the tongue and allowed to dissolve slowly, e.g. nitroglycerin",
+    "The drug is absorbed quickly through the oral mucous membrane into the blood stream. It provides a faster therapeutic response than the oral route.",
+    "139"
+  ],
+  "140": [
+    "COMMON ABBREVIATIONS USED IN DRUG ADMINISTRATION",
+    "od- once daily",
+    "bd- twice daily",
+    "tds- three times daily",
+    "qid- four times daily",
+    "qh- every hour",
+    "prn- when needed",
+    "stat- immediately",
+    "om- each morning",
+    "on- each night",
+    "ac- before meals",
+    "140"
+  ],
+  "141": [
+    "pc- after meals",
+    "po- by mouth",
+    "im- intramuscular",
+    "iv- intravenous",
+    "sc- subcutaneous",
+    "Mist-mixture",
+    "Inj- injection",
+    "Aq- water",
+    "caps- capsules",
+    "Tab- tablets",
+    "supp- suppositories",
+    "141"
+  ],
+  "142": [
+    "Syr- syrup",
+    "Ung- ointment",
+    "Inf- infusion",
+    "Enem- enema",
+    "Gut- drops",
+    "g- gram",
+    "mg- milligrams",
+    "ml- milliliter",
+    "µg- micrograms",
+    "142"
+  ],
+  "143": [
+    "CALCULATING DRUG DOSAGES",
+    "Systems of Measurement",
+    "The most commonly used system of measurement is the metric system, in which the meter is used for linear measure, the gram for weight, and the liter for volume.",
+    "A few drugs are ordered and measured in terms of units or milliequivalents (mEq). Units-The amount of drug required to produce a particular response.",
+    "Milliequivalents express the ionic activity of a drug.",
+    "143"
+  ]
+}

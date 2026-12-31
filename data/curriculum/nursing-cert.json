@@ -263,6 +263,16 @@
                     "hematologic-disorders",
                     "respiratory-system-conditions"
                   ]
+                },
+                {
+                  "name": "Pharmacology (I) — Official Slides",
+                  "subtopics": [
+                    "pharm-2-1-intro",
+                    "pharm-2-1-classification",
+                    "pharm-2-1-pk-pd",
+                    "pharm-2-1-antibiotics",
+                    "pharm-2-1-systemic-drugs"
+                  ]
                 }
               ]
             },

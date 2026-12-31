@@ -7,7 +7,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "What is the normal oral temperature range for a healthy adult?",
-    "options": ["35.0–36.0 °C", "36.5–37.5 °C", "38.0–39.0 °C", "39.5–40.0 °C"],
+    "options": [
+      "35.0–36.0 °C",
+      "36.5–37.5 °C",
+      "38.0–39.0 °C",
+      "39.5–40.0 °C"
+    ],
     "correct_answer": 1,
     "explanation": "Normal oral temperature is approximately 36.5–37.5 °C. Rectal and tympanic readings are slightly higher; axillary readings slightly lower.",
     "learning_objective": "State normal adult body temperature ranges.",
@@ -22,7 +27,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Which pulse site is most commonly used for routine adult pulse assessment?",
-    "options": ["Carotid artery", "Radial artery", "Femoral artery", "Dorsalis pedis artery"],
+    "options": [
+      "Carotid artery",
+      "Radial artery",
+      "Femoral artery",
+      "Dorsalis pedis artery"
+    ],
     "correct_answer": 1,
     "explanation": "The radial artery at the wrist is the most common site for routine adult pulse assessment because it is easily accessible and non-invasive.",
     "learning_objective": "Identify common pulse assessment sites.",
@@ -37,7 +47,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "What is the normal resting respiratory rate for a healthy adult?",
-    "options": ["6–10 breaths/min", "12–20 breaths/min", "24–30 breaths/min", "30–40 breaths/min"],
+    "options": [
+      "6–10 breaths/min",
+      "12–20 breaths/min",
+      "24–30 breaths/min",
+      "30–40 breaths/min"
+    ],
     "correct_answer": 1,
     "explanation": "Normal adult resting respiratory rate is 12–20 breaths per minute. Rates outside this range should prompt further assessment.",
     "learning_objective": "State normal adult respiratory rate.",
@@ -52,7 +67,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "A patient's blood pressure is recorded as 148/94 mmHg on two separate occasions. This is best described as:",
-    "options": ["Normal blood pressure", "Elevated blood pressure", "Hypertension", "Hypotension"],
+    "options": [
+      "Normal blood pressure",
+      "Elevated blood pressure",
+      "Hypertension",
+      "Hypotension"
+    ],
     "correct_answer": 2,
     "explanation": "Systolic ≥140 mmHg and/or diastolic ≥90 mmHg on repeated measurements is classified as hypertension according to common guidelines.",
     "learning_objective": "Interpret adult blood pressure readings.",
@@ -67,7 +87,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "How many chambers does the human heart have?",
-    "options": ["Two", "Three", "Four", "Five"],
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
     "correct_answer": 2,
     "explanation": "The human heart has four chambers: two atria and two ventricles.",
     "learning_objective": "Identify heart chambers.",
@@ -82,7 +107,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Which bone is the longest in the human body?",
-    "options": ["Tibia", "Femur", "Humerus", "Fibula"],
+    "options": [
+      "Tibia",
+      "Femur",
+      "Humerus",
+      "Fibula"
+    ],
     "correct_answer": 1,
     "explanation": "The femur is the longest and strongest bone in the human body.",
     "learning_objective": "Identify major bones of the skeletal system.",
@@ -97,7 +127,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "How many cervical vertebrae are present in the human vertebral column?",
-    "options": ["5", "7", "12", "5 fused"],
+    "options": [
+      "5",
+      "7",
+      "12",
+      "5 fused"
+    ],
     "correct_answer": 1,
     "explanation": "There are 7 cervical vertebrae (C1–C7). There are 12 thoracic, 5 lumbar, and 5 fused sacral vertebrae.",
     "learning_objective": "State the number of vertebrae in each region.",
@@ -112,7 +147,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Homeostasis refers to:",
-    "options": ["Constant change of internal environment", "Maintenance of a stable internal environment", "Rapid cell division", "Loss of body fluids"],
+    "options": [
+      "Constant change of internal environment",
+      "Maintenance of a stable internal environment",
+      "Rapid cell division",
+      "Loss of body fluids"
+    ],
     "correct_answer": 1,
     "explanation": "Homeostasis is the maintenance of a relatively stable internal environment despite external changes.",
     "learning_objective": "Define homeostasis.",
@@ -127,7 +167,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which phase of the cardiac cycle is characterised by ventricular contraction and ejection of blood?",
-    "options": ["Atrial diastole", "Ventricular systole", "Ventricular diastole", "Isovolumetric relaxation"],
+    "options": [
+      "Atrial diastole",
+      "Ventricular systole",
+      "Ventricular diastole",
+      "Isovolumetric relaxation"
+    ],
     "correct_answer": 1,
     "explanation": "Ventricular systole is the contraction phase during which blood is ejected into the pulmonary artery and aorta.",
     "learning_objective": "Describe phases of the cardiac cycle.",
@@ -142,7 +187,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Gram-positive bacteria stain:",
-    "options": ["Pink/red", "Purple/violet", "Yellow", "Green"],
+    "options": [
+      "Pink/red",
+      "Purple/violet",
+      "Yellow",
+      "Green"
+    ],
     "correct_answer": 1,
     "explanation": "Gram-positive bacteria retain crystal violet and appear purple/violet under the microscope. Gram-negative bacteria stain pink/red.",
     "learning_objective": "Differentiate Gram-positive and Gram-negative staining.",
@@ -157,7 +207,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Malaria in Uganda is most commonly caused by which Plasmodium species?",
-    "options": ["Plasmodium vivax", "Plasmodium falciparum", "Plasmodium ovale", "Plasmodium malariae"],
+    "options": [
+      "Plasmodium vivax",
+      "Plasmodium falciparum",
+      "Plasmodium ovale",
+      "Plasmodium malariae"
+    ],
     "correct_answer": 1,
     "explanation": "Plasmodium falciparum is the most common and most dangerous malaria species in Uganda, causing most severe cases and deaths.",
     "learning_objective": "Identify the main malaria parasite in Uganda.",
@@ -172,7 +227,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which vector transmits malaria?",
-    "options": ["Tsetse fly", "Female Anopheles mosquito", "Aedes mosquito", "Culex mosquito"],
+    "options": [
+      "Tsetse fly",
+      "Female Anopheles mosquito",
+      "Aedes mosquito",
+      "Culex mosquito"
+    ],
     "correct_answer": 1,
     "explanation": "Malaria is transmitted by the bite of an infected female Anopheles mosquito, which bites mainly between dusk and dawn.",
     "learning_objective": "Identify the malaria vector.",
@@ -187,7 +247,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which of the following is a danger sign of severe malaria requiring urgent referral?",
-    "options": ["Mild headache", "Occasional vomiting", "Convulsions or altered consciousness", "Low-grade fever"],
+    "options": [
+      "Mild headache",
+      "Occasional vomiting",
+      "Convulsions or altered consciousness",
+      "Low-grade fever"
+    ],
     "correct_answer": 2,
     "explanation": "Convulsions, altered consciousness, severe anaemia, respiratory distress, and dark urine are danger signs of severe malaria requiring emergency care.",
     "learning_objective": "Recognise danger signs of severe malaria.",
@@ -202,7 +267,10 @@
     "difficulty": "medium",
     "type": "tf",
     "question": "True or False: Sleeping under an insecticide-treated net (ITN) helps prevent malaria.",
-    "options": ["True", "False"],
+    "options": [
+      "True",
+      "False"
+    ],
     "correct_answer": 0,
     "explanation": "True. ITNs are a proven preventive measure against malaria and are recommended for all people in endemic areas, especially children under 5 and pregnant women.",
     "learning_objective": "State malaria prevention measures.",
@@ -217,7 +285,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Hypertension is generally defined as blood pressure persistently at or above:",
-    "options": ["120/70 mmHg", "130/80 mmHg", "140/90 mmHg", "160/100 mmHg"],
+    "options": [
+      "120/70 mmHg",
+      "130/80 mmHg",
+      "140/90 mmHg",
+      "160/100 mmHg"
+    ],
     "correct_answer": 2,
     "explanation": "Hypertension is generally defined as systolic ≥140 mmHg and/or diastolic ≥90 mmHg on repeated measurements.",
     "learning_objective": "State the diagnostic threshold for hypertension.",
@@ -232,7 +305,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which of the following is a lifestyle measure recommended in managing hypertension?",
-    "options": ["Increasing salt intake", "Regular physical exercise", "Smoking", "Excess alcohol"],
+    "options": [
+      "Increasing salt intake",
+      "Regular physical exercise",
+      "Smoking",
+      "Excess alcohol"
+    ],
     "correct_answer": 1,
     "explanation": "Regular exercise, reducing salt, healthy diet, weight control, and avoiding smoking and excess alcohol are recommended lifestyle measures.",
     "learning_objective": "List lifestyle modifications for hypertension.",
@@ -247,7 +325,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which clinical sign is most suggestive of pneumonia?",
-    "options": ["Bradycardia", "Crepitations on auscultation", "Hypothermia", "Hypertension"],
+    "options": [
+      "Bradycardia",
+      "Crepitations on auscultation",
+      "Hypothermia",
+      "Hypertension"
+    ],
     "correct_answer": 1,
     "explanation": "Crepitations (crackles) on auscultation, together with fever, cough, and tachypnoea, are suggestive of pneumonia.",
     "learning_objective": "Identify clinical signs of pneumonia.",
@@ -262,7 +345,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "In a child, fast breathing is a key sign of pneumonia. According to IMCI, which of the following is also a danger sign requiring urgent referral?",
-    "options": ["Mild cough", "Chest indrawing", "Runny nose", "Sneezing"],
+    "options": [
+      "Mild cough",
+      "Chest indrawing",
+      "Runny nose",
+      "Sneezing"
+    ],
     "correct_answer": 1,
     "explanation": "Chest indrawing, stridor, and general danger signs (inability to drink, vomiting everything, convulsions, lethargy) require urgent referral.",
     "learning_objective": "Recognise IMCI danger signs in children.",
@@ -277,7 +365,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "A child with diarrhoea has sunken eyes, slow skin pinch, and is drinking eagerly. This indicates:",
-    "options": ["No dehydration", "Some dehydration", "Severe dehydration", "Normal hydration"],
+    "options": [
+      "No dehydration",
+      "Some dehydration",
+      "Severe dehydration",
+      "Normal hydration"
+    ],
     "correct_answer": 1,
     "explanation": "Sunken eyes, slow skin pinch, and eager drinking indicate some dehydration, requiring ORS and zinc per IMCI guidelines.",
     "learning_objective": "Classify dehydration in children.",
@@ -292,7 +385,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which of the following is the most common cause of postpartum haemorrhage?",
-    "options": ["Uterine atony", "Retained placenta", "Genital tract trauma", "Coagulopathy"],
+    "options": [
+      "Uterine atony",
+      "Retained placenta",
+      "Genital tract trauma",
+      "Coagulopathy"
+    ],
     "correct_answer": 0,
     "explanation": "Uterine atony (failure of the uterus to contract) is the most common cause of postpartum haemorrhage. Remember the 4 Ts: Tone, Trauma, Tissue, Thrombin.",
     "learning_objective": "Identify the most common cause of PPH.",
@@ -307,7 +405,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "The 4 Ts of postpartum haemorrhage are Tone, Trauma, Tissue, and:",
-    "options": ["Temperature", "Thrombin", "Tension", "Toxicity"],
+    "options": [
+      "Temperature",
+      "Thrombin",
+      "Tension",
+      "Toxicity"
+    ],
     "correct_answer": 1,
     "explanation": "The 4 Ts are Tone (uterine atony), Trauma, Tissue (retained placenta), and Thrombin (coagulopathy).",
     "learning_objective": "Recall the 4 Ts of PPH causes.",
@@ -322,7 +425,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Which of the following is a danger sign during pregnancy requiring urgent medical attention?",
-    "options": ["Mild backache", "Vaginal bleeding", "Occasional tiredness", "Mild ankle swelling"],
+    "options": [
+      "Mild backache",
+      "Vaginal bleeding",
+      "Occasional tiredness",
+      "Mild ankle swelling"
+    ],
     "correct_answer": 1,
     "explanation": "Vaginal bleeding, severe headache, blurred vision, convulsions, severe abdominal pain, and reduced fetal movements are danger signs requiring urgent care.",
     "learning_objective": "Recognise danger signs in pregnancy.",
@@ -337,7 +445,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "How many stages of labour are there in normal childbirth?",
-    "options": ["Two", "Three", "Four", "Five"],
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
     "correct_answer": 1,
     "explanation": "Labour has three stages: first stage (dilatation), second stage (expulsion of baby), and third stage (delivery of placenta).",
     "learning_objective": "List the stages of labour.",
@@ -352,7 +465,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "The partograph is used to:",
-    "options": ["Monitor fetal growth", "Monitor progress of labour", "Diagnose malaria", "Calculate drug doses"],
+    "options": [
+      "Monitor fetal growth",
+      "Monitor progress of labour",
+      "Diagnose malaria",
+      "Calculate drug doses"
+    ],
     "correct_answer": 1,
     "explanation": "The partograph is a graphic record used to monitor the progress of labour, fetal condition, and maternal condition.",
     "learning_objective": "State the purpose of the partograph.",
@@ -367,7 +485,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Which technique should be used when performing wound dressing to prevent infection?",
-    "options": ["Clean technique only", "Aseptic non-touch technique", "No hand hygiene needed", "Reuse dressings"],
+    "options": [
+      "Clean technique only",
+      "Aseptic non-touch technique",
+      "No hand hygiene needed",
+      "Reuse dressings"
+    ],
     "correct_answer": 1,
     "explanation": "Aseptic non-touch technique (ANTT) is recommended for wound dressing to prevent introducing infection.",
     "learning_objective": "State the infection prevention technique for wound dressing.",
@@ -382,7 +505,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "What is the first step before inserting an IV cannula?",
-    "options": ["Insert needle immediately", "Perform hand hygiene and prepare equipment", "Apply tourniquet and skip hand hygiene", "Give medication first"],
+    "options": [
+      "Insert needle immediately",
+      "Perform hand hygiene and prepare equipment",
+      "Apply tourniquet and skip hand hygiene",
+      "Give medication first"
+    ],
     "correct_answer": 1,
     "explanation": "Perform hand hygiene, explain the procedure, gather equipment, and prepare the site before cannulation.",
     "learning_objective": "Outline steps of IV cannulation.",
@@ -397,7 +525,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Urinary catheterisation should be performed using:",
-    "options": ["Clean technique", "Aseptic technique", "No gloves", "Reused catheter"],
+    "options": [
+      "Clean technique",
+      "Aseptic technique",
+      "No gloves",
+      "Reused catheter"
+    ],
     "correct_answer": 1,
     "explanation": "Urinary catheterisation must be performed using aseptic technique to prevent urinary tract infection.",
     "learning_objective": "State the technique required for catheterisation.",
@@ -412,7 +545,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "In adult basic life support, what is the recommended chest compression rate?",
-    "options": ["60–80 per minute", "80–100 per minute", "100–120 per minute", "140–160 per minute"],
+    "options": [
+      "60–80 per minute",
+      "80–100 per minute",
+      "100–120 per minute",
+      "140–160 per minute"
+    ],
     "correct_answer": 2,
     "explanation": "Current BLS guidelines recommend chest compressions at a rate of 100–120 per minute with adequate depth and minimal interruptions.",
     "learning_objective": "State recommended chest compression rate in adults.",
@@ -427,7 +565,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which of the following is a sign of shock?",
-    "options": ["Warm dry skin with bounding pulse", "Tachycardia, hypotension, cold clammy skin", "Hypertension and bradycardia", "Normal mental state with flushed skin"],
+    "options": [
+      "Warm dry skin with bounding pulse",
+      "Tachycardia, hypotension, cold clammy skin",
+      "Hypertension and bradycardia",
+      "Normal mental state with flushed skin"
+    ],
     "correct_answer": 1,
     "explanation": "Shock presents with tachycardia, hypotension, cold clammy skin, altered mental state, and reduced urine output. Immediate assessment and management are required.",
     "learning_objective": "Recognise signs of shock.",
@@ -442,7 +585,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "How long should hands be rubbed with soap and water during routine hand hygiene?",
-    "options": ["At least 5 seconds", "At least 20 seconds", "At least 2 minutes", "No specific time"],
+    "options": [
+      "At least 5 seconds",
+      "At least 20 seconds",
+      "At least 2 minutes",
+      "No specific time"
+    ],
     "correct_answer": 1,
     "explanation": "Hands should be rubbed with soap and water for at least 20 seconds to effectively reduce microorganisms.",
     "learning_objective": "State hand hygiene duration.",
@@ -457,7 +605,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "What is the first step of the nursing process?",
-    "options": ["Planning", "Assessment", "Implementation", "Evaluation"],
+    "options": [
+      "Planning",
+      "Assessment",
+      "Implementation",
+      "Evaluation"
+    ],
     "correct_answer": 1,
     "explanation": "Assessment is the first step of the nursing process. It involves collecting comprehensive data about the patient's health status.",
     "learning_objective": "List the steps of the nursing process in order.",
@@ -472,7 +625,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "A nursing diagnosis is best described as:",
-    "options": ["A medical diagnosis of disease", "A clinical judgement about a patient's response to health problems", "A laboratory result", "A drug prescription"],
+    "options": [
+      "A medical diagnosis of disease",
+      "A clinical judgement about a patient's response to health problems",
+      "A laboratory result",
+      "A drug prescription"
+    ],
     "correct_answer": 1,
     "explanation": "A nursing diagnosis is a clinical judgement about an individual, family, or community response to actual or potential health problems.",
     "learning_objective": "Define nursing diagnosis.",
@@ -487,7 +645,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Pharmacokinetics refers to:",
-    "options": ["How drugs affect the body", "What the body does to the drug", "Drug storage", "Drug pricing"],
+    "options": [
+      "How drugs affect the body",
+      "What the body does to the drug",
+      "Drug storage",
+      "Drug pricing"
+    ],
     "correct_answer": 1,
     "explanation": "Pharmacokinetics is what the body does to the drug, including absorption, distribution, metabolism, and excretion (ADME).",
     "learning_objective": "Define pharmacokinetics.",
@@ -502,7 +665,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Which route provides the fastest onset of drug action?",
-    "options": ["Oral", "Intravenous", "Topical", "Rectal"],
+    "options": [
+      "Oral",
+      "Intravenous",
+      "Topical",
+      "Rectal"
+    ],
     "correct_answer": 1,
     "explanation": "Intravenous administration provides the fastest onset because the drug enters directly into the circulation, bypassing absorption.",
     "learning_objective": "Compare drug administration routes.",
@@ -517,7 +685,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which of the following is a common symptom of pulmonary tuberculosis?",
-    "options": ["Chronic cough lasting more than 2 weeks", "Sudden weight gain", "Dry mouth only", "Hair loss"],
+    "options": [
+      "Chronic cough lasting more than 2 weeks",
+      "Sudden weight gain",
+      "Dry mouth only",
+      "Hair loss"
+    ],
     "correct_answer": 0,
     "explanation": "A chronic cough lasting more than 2 weeks, night sweats, weight loss, and fever are classic symptoms of pulmonary tuberculosis.",
     "learning_objective": "Recognise symptoms of TB.",
@@ -532,7 +705,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "HIV is primarily transmitted through:",
-    "options": ["Mosquito bites", "Unprotected sexual contact, contaminated blood, mother to child", "Sharing food", "Casual contact"],
+    "options": [
+      "Mosquito bites",
+      "Unprotected sexual contact, contaminated blood, mother to child",
+      "Sharing food",
+      "Casual contact"
+    ],
     "correct_answer": 1,
     "explanation": "HIV is transmitted through unprotected sexual contact, exposure to contaminated blood, and from mother to child during pregnancy, birth, or breastfeeding.",
     "learning_objective": "State routes of HIV transmission.",
@@ -547,7 +725,12 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which of the following is a feature of kwashiorkor?",
-    "options": ["Oedema and distended abdomen", "Severe wasting without oedema", "Normal growth", "Obesity"],
+    "options": [
+      "Oedema and distended abdomen",
+      "Severe wasting without oedema",
+      "Normal growth",
+      "Obesity"
+    ],
     "correct_answer": 0,
     "explanation": "Kwashiorkor is characterised by oedema, distended abdomen, skin changes, and hair changes due to severe protein deficiency. Marasmus presents with severe wasting without oedema.",
     "learning_objective": "Differentiate kwashiorkor and marasmus.",
@@ -562,7 +745,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "Confidentiality in healthcare means:",
-    "options": ["Sharing patient information freely", "Keeping patient information private unless authorised or required by law", "Telling relatives everything without consent", "Posting patient details online"],
+    "options": [
+      "Sharing patient information freely",
+      "Keeping patient information private unless authorised or required by law",
+      "Telling relatives everything without consent",
+      "Posting patient details online"
+    ],
     "correct_answer": 1,
     "explanation": "Confidentiality means protecting patient information and only disclosing it with consent or as required by law/professional obligation.",
     "learning_objective": "Define confidentiality.",
@@ -577,7 +765,12 @@
     "difficulty": "easy",
     "type": "mcq",
     "question": "What is the first step in controlling severe external bleeding?",
-    "options": ["Wash wound with water", "Apply direct pressure to the wound", "Give oral fluids", "Leave wound open"],
+    "options": [
+      "Wash wound with water",
+      "Apply direct pressure to the wound",
+      "Give oral fluids",
+      "Leave wound open"
+    ],
     "correct_answer": 1,
     "explanation": "Direct pressure on the wound is the first and most effective step in controlling severe external bleeding. Elevate and dress if possible; apply tourniquet only if trained and necessary.",
     "learning_objective": "Outline first aid for external bleeding.",
@@ -592,11 +785,2616 @@
     "difficulty": "medium",
     "type": "mcq",
     "question": "Which of the following is a principle of Primary Health Care (PHC)?",
-    "options": ["Community participation", "Centralised hospital-only care", "Excluding community members", "Ignoring prevention"],
+    "options": [
+      "Community participation",
+      "Centralised hospital-only care",
+      "Excluding community members",
+      "Ignoring prevention"
+    ],
     "correct_answer": 0,
     "explanation": "PHC principles include accessibility, community participation, intersectoral collaboration, appropriate technology, and equity.",
     "learning_objective": "State principles of PHC.",
     "reference": "WHO PHC; Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q041",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "temperature",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which route of temperature measurement is generally considered most accurate?",
+    "options": [
+      "Axillary",
+      "Oral",
+      "Rectal",
+      "Skin"
+    ],
+    "correct_answer": 2,
+    "explanation": "Rectal temperature is closest to core body temperature and is considered most accurate, though oral/tympanic are commonly used.",
+    "learning_objective": "Compare temperature measurement sites.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q042",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "pulse",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "A pulse deficit is best assessed by:",
+    "options": [
+      "Counting radial pulse only",
+      "Counting apical and radial pulses simultaneously",
+      "Measuring blood pressure",
+      "Counting respirations"
+    ],
+    "correct_answer": 1,
+    "explanation": "A pulse deficit occurs when apical rate exceeds radial rate; both must be counted simultaneously by two nurses.",
+    "learning_objective": "Define pulse deficit and its assessment.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q043",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "blood-pressure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "When taking blood pressure, the patient's arm should be:",
+    "options": [
+      "Above heart level",
+      "At heart level",
+      "Below heart level",
+      "Any position"
+    ],
+    "correct_answer": 1,
+    "explanation": "The arm should be supported at heart level. Above or below heart level gives inaccurate readings.",
+    "learning_objective": "State correct positioning for BP measurement.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q044",
+    "category": "nursing-fundamentals",
+    "subject": "infection-prevention",
+    "topic": "hand-hygiene",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which of the following is the WHO '5 Moments' for hand hygiene?",
+    "options": [
+      "Before touching a patient",
+      "After drinking water",
+      "Before sleeping",
+      "After eating lunch"
+    ],
+    "correct_answer": 0,
+    "explanation": "WHO 5 Moments: before patient contact, before clean/aseptic procedure, after body fluid exposure, after patient contact, after touching patient surroundings.",
+    "learning_objective": "Recall WHO 5 Moments for hand hygiene.",
+    "reference": "WHO Hand Hygiene Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q045",
+    "category": "nursing-fundamentals",
+    "subject": "nursing-process",
+    "topic": "planning",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "A measurable nursing goal should follow the SMART principle. What does 'M' stand for?",
+    "options": [
+      "Meaningful",
+      "Manageable",
+      "Measurable",
+      "Medical"
+    ],
+    "correct_answer": 2,
+    "explanation": "SMART: Specific, Measurable, Achievable, Relevant, Time-bound.",
+    "learning_objective": "Apply SMART goals in nursing care plans.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q046",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "respiration",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is the correct technique for counting respiration?",
+    "options": [
+      "Tell the patient you are counting breathing",
+      "Count for 15 seconds and multiply by 4",
+      "Count for a full minute without telling the patient",
+      "Count for 30 seconds"
+    ],
+    "correct_answer": 2,
+    "explanation": "Respirations should be counted for a full minute without the patient knowing, to avoid altering breathing pattern.",
+    "learning_objective": "State correct technique for counting respirations.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q047",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "blood-pressure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a risk factor for hypertension?",
+    "options": [
+      "Low salt diet",
+      "Regular exercise",
+      "Obesity",
+      "Normal BMI"
+    ],
+    "correct_answer": 2,
+    "explanation": "Obesity, high salt intake, physical inactivity, smoking, and family history are risk factors for hypertension.",
+    "learning_objective": "List risk factors for hypertension.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q048",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "temperature",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "A patient with a temperature of 39.5°C is best described as having:",
+    "options": [
+      "Hypothermia",
+      "Normal temperature",
+      "Low-grade fever",
+      "High fever"
+    ],
+    "correct_answer": 3,
+    "explanation": "Temperature ≥38°C is fever; ≥39°C is considered high fever.",
+    "learning_objective": "Interpret body temperature.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q049",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "pulse",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which of the following is a common cause of tachycardia?",
+    "options": [
+      "Sleep",
+      "Fever",
+      "Rest",
+      "Meditation"
+    ],
+    "correct_answer": 1,
+    "explanation": "Fever, pain, anxiety, anaemia, dehydration, and haemorrhage increase heart rate.",
+    "learning_objective": "Identify causes of tachycardia.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q050",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "blood-pressure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which site is best for measuring blood pressure in an adult?",
+    "options": [
+      "Thigh",
+      "Upper arm (brachial artery)",
+      "Ankle",
+      "Wrist"
+    ],
+    "correct_answer": 1,
+    "explanation": "The brachial artery in the upper arm is standard for adult BP measurement.",
+    "learning_objective": "Identify correct BP measurement site.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q051",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "respiration",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Bradypnoea in an adult is defined as respiratory rate:",
+    "options": [
+      "Above 24/min",
+      "Below 12/min",
+      "Between 12 and 20/min",
+      "Above 30/min"
+    ],
+    "correct_answer": 1,
+    "explanation": "Bradypnoea is respiratory rate <12/min; tachypnoea is >20/min.",
+    "learning_objective": "Define bradypnoea.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q052",
+    "category": "nursing-fundamentals",
+    "subject": "nursing-process",
+    "topic": "implementation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is an example of a dependent nursing intervention?",
+    "options": [
+      "Turning patient every 2 hours",
+      "Educating patient about hygiene",
+      "Administering prescribed medication",
+      "Providing emotional support"
+    ],
+    "correct_answer": 2,
+    "explanation": "Dependent interventions require a physician's order, such as administering prescribed medications.",
+    "learning_objective": "Classify nursing interventions.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q053",
+    "category": "nursing-fundamentals",
+    "subject": "infection-prevention",
+    "topic": "aseptic-technique",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Aseptic non-touch technique (ANTT) means:",
+    "options": [
+      "Touching sterile equipment freely",
+      "Not touching key parts of sterile equipment",
+      "Washing hands only",
+      "Using clean gloves only"
+    ],
+    "correct_answer": 1,
+    "explanation": "ANTT protects the key parts of sterile equipment from contamination by not touching them.",
+    "learning_objective": "Define ANTT.",
+    "reference": "Infection Prevention and Control guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q054",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "temperature",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which of the following is the normal axillary temperature range?",
+    "options": [
+      "36.5–37.5°C",
+      "35.0–36.0°C",
+      "37.5–38.5°C",
+      "39.0–40.0°C"
+    ],
+    "correct_answer": 0,
+    "explanation": "Axillary temperature is usually 0.5°C lower than oral, approximately 36.0–37.0°C. Most references accept 36.5–37.5°C as normal oral; axillary slightly lower.",
+    "learning_objective": "State axillary temperature ranges.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q055",
+    "category": "nursing-fundamentals",
+    "subject": "vital-signs",
+    "topic": "pulse",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which factor would likely increase the heart rate?",
+    "options": [
+      "Sleep",
+      "Pain",
+      "Rest",
+      "Cool environment"
+    ],
+    "correct_answer": 1,
+    "explanation": "Pain, anxiety, fever, exercise, and stress increase heart rate.",
+    "learning_objective": "Identify factors increasing pulse.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q056",
+    "category": "anatomy",
+    "subject": "cardiovascular-anatomy",
+    "topic": "blood-vessels",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which blood vessel carries oxygenated blood from the heart to the body?",
+    "options": [
+      "Pulmonary artery",
+      "Aorta",
+      "Vena cava",
+      "Pulmonary vein"
+    ],
+    "correct_answer": 1,
+    "explanation": "The aorta carries oxygenated blood from the left ventricle to the systemic circulation.",
+    "learning_objective": "Identify major vessels and their function.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q057",
+    "category": "anatomy",
+    "subject": "skeletal-system",
+    "topic": "bone-structure",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "How many bones are in the adult human body?",
+    "options": [
+      "206",
+      "198",
+      "224",
+      "240"
+    ],
+    "correct_answer": 0,
+    "explanation": "The adult human skeleton has 206 bones; infants have more that fuse over time.",
+    "learning_objective": "State the number of bones in the adult human body.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q058",
+    "category": "anatomy",
+    "subject": "skeletal-system",
+    "topic": "skull",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which bone forms the movable jaw?",
+    "options": [
+      "Maxilla",
+      "Mandible",
+      "Zygomatic",
+      "Frontal"
+    ],
+    "correct_answer": 1,
+    "explanation": "The mandible is the only movable bone of the skull.",
+    "learning_objective": "Identify the movable facial bone.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q059",
+    "category": "anatomy",
+    "subject": "cardiovascular-anatomy",
+    "topic": "heart-structure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which valve separates the left atrium from the left ventricle?",
+    "options": [
+      "Tricuspid valve",
+      "Pulmonary valve",
+      "Mitral (bicuspid) valve",
+      "Aortic valve"
+    ],
+    "correct_answer": 2,
+    "explanation": "The mitral valve separates the left atrium from the left ventricle.",
+    "learning_objective": "Identify heart valves and their positions.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q060",
+    "category": "anatomy",
+    "subject": "cardiovascular-anatomy",
+    "topic": "heart-structure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which chamber of the heart pumps blood to the lungs?",
+    "options": [
+      "Left atrium",
+      "Left ventricle",
+      "Right atrium",
+      "Right ventricle"
+    ],
+    "correct_answer": 3,
+    "explanation": "The right ventricle pumps deoxygenated blood to the lungs via the pulmonary artery.",
+    "learning_objective": "Identify heart chambers and their functions.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q061",
+    "category": "anatomy",
+    "subject": "cell-tissues",
+    "topic": "connective-tissue",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which type of connective tissue is most abundant in the body?",
+    "options": [
+      "Bone",
+      "Cartilage",
+      "Loose connective tissue",
+      "Blood"
+    ],
+    "correct_answer": 2,
+    "explanation": "Loose (areolar) connective tissue is the most abundant and widespread connective tissue.",
+    "learning_objective": "Identify types of connective tissue.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q062",
+    "category": "anatomy",
+    "subject": "skeletal-system",
+    "topic": "vertebral-column",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which region of the vertebral column contains the largest number of vertebrae?",
+    "options": [
+      "Cervical",
+      "Thoracic",
+      "Lumbar",
+      "Sacral"
+    ],
+    "correct_answer": 1,
+    "explanation": "There are 12 thoracic vertebrae — the largest number in any mobile region.",
+    "learning_objective": "Count vertebrae by region.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q063",
+    "category": "anatomy",
+    "subject": "skeletal-system",
+    "topic": "bone-structure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which cell is responsible for bone resorption?",
+    "options": [
+      "Osteoblast",
+      "Osteoclast",
+      "Osteocyte",
+      "Chondrocyte"
+    ],
+    "correct_answer": 1,
+    "explanation": "Osteoclasts resorb bone; osteoblasts form bone; osteocytes are mature bone cells.",
+    "learning_objective": "Identify bone cells and functions.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q064",
+    "category": "anatomy",
+    "subject": "cell-tissues",
+    "topic": "epithelial-tissue",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which type of epithelium is found lining the airways and allows mucus clearance?",
+    "options": [
+      "Simple squamous",
+      "Simple cuboidal",
+      "Ciliated columnar",
+      "Stratified squamous"
+    ],
+    "correct_answer": 2,
+    "explanation": "Ciliated columnar epithelium lines the respiratory tract and moves mucus.",
+    "learning_objective": "Identify epithelium types by location.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q065",
+    "category": "anatomy",
+    "subject": "cardiovascular-anatomy",
+    "topic": "circulation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which vessel carries deoxygenated blood from the heart to the lungs?",
+    "options": [
+      "Aorta",
+      "Pulmonary artery",
+      "Pulmonary vein",
+      "Carotid artery"
+    ],
+    "correct_answer": 1,
+    "explanation": "The pulmonary artery is the only artery carrying deoxygenated blood — from the right ventricle to the lungs.",
+    "learning_objective": "Distinguish arteries and veins in pulmonary circulation.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q066",
+    "category": "anatomy",
+    "subject": "cardiovascular-anatomy",
+    "topic": "circulation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which vessels are the site of exchange of gases and nutrients between blood and tissues?",
+    "options": [
+      "Arteries",
+      "Veins",
+      "Capillaries",
+      "Lymphatics"
+    ],
+    "correct_answer": 2,
+    "explanation": "Capillaries have thin walls allowing exchange of gases, nutrients, and waste between blood and tissues.",
+    "learning_objective": "Identify the site of microcirculation exchange.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q067",
+    "category": "anatomy",
+    "subject": "skeletal-system",
+    "topic": "bone-structure",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which of the following is a function of bone?",
+    "options": [
+      "Produces hormones",
+      "Stores minerals like calcium",
+      "Produces bile",
+      "Digests food"
+    ],
+    "correct_answer": 1,
+    "explanation": "Bones store minerals (calcium, phosphate) and produce blood cells (in marrow).",
+    "learning_objective": "State functions of the skeletal system.",
+    "reference": "Standard anatomy textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q068",
+    "category": "physiology",
+    "subject": "cell-physiology",
+    "topic": "homeostasis",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which body organ plays a major role in regulating body temperature?",
+    "options": [
+      "Liver",
+      "Brain (hypothalamus)",
+      "Kidney",
+      "Heart"
+    ],
+    "correct_answer": 1,
+    "explanation": "The hypothalamus is the body's thermostat and regulates temperature.",
+    "learning_objective": "Identify the temperature control centre.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q069",
+    "category": "physiology",
+    "subject": "cardiovascular-physiology",
+    "topic": "blood-pressure-regulation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which receptors detect changes in blood pressure?",
+    "options": [
+      "Chemoreceptors",
+      "Baroreceptors",
+      "Photoreceptors",
+      "Thermoreceptors"
+    ],
+    "correct_answer": 1,
+    "explanation": "Baroreceptors in the carotid sinus and aortic arch detect changes in blood pressure.",
+    "learning_objective": "Identify baroreceptors and function.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q070",
+    "category": "physiology",
+    "subject": "cardiovascular-physiology",
+    "topic": "cardiac-cycle",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which heart sound is associated with closure of the atrioventricular (AV) valves?",
+    "options": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "correct_answer": 0,
+    "explanation": "S1 ('lub') is caused by closure of mitral and tricuspid (AV) valves during ventricular systole.",
+    "learning_objective": "Relate heart sounds to valve closure.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q071",
+    "category": "physiology",
+    "subject": "cell-physiology",
+    "topic": "transport-across-membranes",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which process requires energy to move substances across a cell membrane?",
+    "options": [
+      "Diffusion",
+      "Osmosis",
+      "Active transport",
+      "Filtration"
+    ],
+    "correct_answer": 2,
+    "explanation": "Active transport uses ATP to move substances against a concentration gradient.",
+    "learning_objective": "Differentiate passive vs active transport.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q072",
+    "category": "physiology",
+    "subject": "cell-physiology",
+    "topic": "homeostasis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which organ is primarily responsible for maintaining fluid and electrolyte balance?",
+    "options": [
+      "Lungs",
+      "Kidneys",
+      "Heart",
+      "Liver"
+    ],
+    "correct_answer": 1,
+    "explanation": "Kidneys regulate fluid volume, electrolytes, and acid-base balance.",
+    "learning_objective": "Identify the organ of fluid balance.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q073",
+    "category": "physiology",
+    "subject": "cardiovascular-physiology",
+    "topic": "blood-pressure-regulation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which factor does NOT affect blood pressure?",
+    "options": [
+      "Cardiac output",
+      "Peripheral resistance",
+      "Blood volume",
+      "Hair colour"
+    ],
+    "correct_answer": 3,
+    "explanation": "BP is determined by cardiac output, peripheral resistance, and blood volume — not hair colour.",
+    "learning_objective": "Identify determinants of BP.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q074",
+    "category": "physiology",
+    "subject": "cell-physiology",
+    "topic": "transport-across-membranes",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Movement of water across a semi-permeable membrane is called:",
+    "options": [
+      "Diffusion",
+      "Osmosis",
+      "Active transport",
+      "Pinocytosis"
+    ],
+    "correct_answer": 1,
+    "explanation": "Osmosis is the movement of water across a semi-permeable membrane from low to high solute concentration.",
+    "learning_objective": "Define osmosis.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q075",
+    "category": "physiology",
+    "subject": "cardiovascular-physiology",
+    "topic": "cardiac-cycle",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "The normal resting heart rate in adults is:",
+    "options": [
+      "40–60 bpm",
+      "60–100 bpm",
+      "100–120 bpm",
+      "120–160 bpm"
+    ],
+    "correct_answer": 1,
+    "explanation": "Normal adult resting heart rate is 60–100 beats per minute.",
+    "learning_objective": "State normal adult heart rate.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q076",
+    "category": "physiology",
+    "subject": "cell-physiology",
+    "topic": "homeostasis",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which of the following is an example of negative feedback?",
+    "options": [
+      "Blood clotting cascade",
+      "Childbirth contractions",
+      "Regulation of blood glucose by insulin",
+      "Ovulation surge"
+    ],
+    "correct_answer": 2,
+    "explanation": "Insulin lowers high blood glucose — a classic negative feedback mechanism that returns levels to normal.",
+    "learning_objective": "Identify examples of negative feedback.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q077",
+    "category": "physiology",
+    "subject": "cardiovascular-physiology",
+    "topic": "blood-pressure-regulation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which hormone raises blood pressure by causing vasoconstriction?",
+    "options": [
+      "Insulin",
+      "Adrenaline",
+      "Calcitonin",
+      "Thyroxine"
+    ],
+    "correct_answer": 1,
+    "explanation": "Adrenaline (epinephrine) causes vasoconstriction and increases heart rate, raising BP.",
+    "learning_objective": "Identify hormones affecting BP.",
+    "reference": "Standard physiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q078",
+    "category": "pathology",
+    "subject": "inflammation",
+    "topic": "acute-inflammation",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which of the following is NOT one of the cardinal signs of inflammation?",
+    "options": [
+      "Redness",
+      "Heat",
+      "Pallor",
+      "Pain"
+    ],
+    "correct_answer": 2,
+    "explanation": "Cardinal signs: redness, heat, swelling, pain, loss of function. Pallor is not one.",
+    "learning_objective": "List the cardinal signs of inflammation.",
+    "reference": "Standard pathology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q079",
+    "category": "pathology",
+    "subject": "cell-injury",
+    "topic": "cell-injury",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "The most common cause of cell injury is:",
+    "options": [
+      "Radiation",
+      "Hypoxia",
+      "Toxin",
+      "Infection"
+    ],
+    "correct_answer": 1,
+    "explanation": "Hypoxia (reduced oxygen supply) is the most common cause of cell injury.",
+    "learning_objective": "Identify the most common cause of cell injury.",
+    "reference": "Standard pathology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q080",
+    "category": "pathology",
+    "subject": "inflammation",
+    "topic": "wound-healing",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which phase of wound healing involves collagen synthesis and tissue remodelling?",
+    "options": [
+      "Haemostasis",
+      "Inflammation",
+      "Proliferation",
+      "Remodelling"
+    ],
+    "correct_answer": 3,
+    "explanation": "Remodelling (maturation) phase involves collagen cross-linking and tissue strengthening.",
+    "learning_objective": "Identify phases of wound healing.",
+    "reference": "Standard pathology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q081",
+    "category": "pathology",
+    "subject": "cell-injury",
+    "topic": "necrosis-apoptosis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which type of cell death is programmed and does not cause inflammation?",
+    "options": [
+      "Necrosis",
+      "Apoptosis",
+      "Gangrene",
+      "Coagulative necrosis"
+    ],
+    "correct_answer": 1,
+    "explanation": "Apoptosis is programmed cell death without inflammation; necrosis causes inflammation.",
+    "learning_objective": "Compare necrosis and apoptosis.",
+    "reference": "Standard pathology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q082",
+    "category": "pathology",
+    "subject": "inflammation",
+    "topic": "chronic-inflammation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which condition is an example of chronic inflammation?",
+    "options": [
+      "Acute appendicitis",
+      "Rheumatoid arthritis",
+      "Common cold",
+      "Acute tonsillitis"
+    ],
+    "correct_answer": 1,
+    "explanation": "Rheumatoid arthritis is a chronic autoimmune inflammatory disease.",
+    "learning_objective": "Identify examples of chronic inflammation.",
+    "reference": "Standard pathology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q083",
+    "category": "pathology",
+    "subject": "inflammation",
+    "topic": "wound-healing",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following delays wound healing?",
+    "options": [
+      "Good nutrition",
+      "Diabetes mellitus",
+      "Adequate blood supply",
+      "Youth"
+    ],
+    "correct_answer": 1,
+    "explanation": "Diabetes impairs healing through poor blood supply, neuropathy, and infection risk.",
+    "learning_objective": "List factors delaying wound healing.",
+    "reference": "Standard pathology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q084",
+    "category": "pathology",
+    "subject": "cell-injury",
+    "topic": "cell-injury",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Ischaemia is best defined as:",
+    "options": [
+      "Increased blood supply",
+      "Reduced blood supply to tissue",
+      "Excess oxygen",
+      "Absence of lymph"
+    ],
+    "correct_answer": 1,
+    "explanation": "Ischaemia is reduced blood supply to a tissue, causing hypoxia and potential cell injury.",
+    "learning_objective": "Define ischaemia.",
+    "reference": "Standard pathology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q085",
+    "category": "pathology",
+    "subject": "inflammation",
+    "topic": "acute-inflammation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which blood cells are the first to arrive at the site of acute inflammation?",
+    "options": [
+      "Lymphocytes",
+      "Macrophages",
+      "Neutrophils",
+      "Eosinophils"
+    ],
+    "correct_answer": 2,
+    "explanation": "Neutrophils are the first cells to reach the site of acute inflammation.",
+    "learning_objective": "Identify first responder cells in acute inflammation.",
+    "reference": "Standard pathology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q086",
+    "category": "microbiology",
+    "subject": "bacteriology",
+    "topic": "gram-positive-bacteria",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a Gram-positive bacterium?",
+    "options": [
+      "Escherichia coli",
+      "Staphylococcus aureus",
+      "Klebsiella pneumoniae",
+      "Neisseria gonorrhoeae"
+    ],
+    "correct_answer": 1,
+    "explanation": "Staphylococcus aureus is Gram-positive; the others are Gram-negative.",
+    "learning_objective": "Identify Gram-positive organisms.",
+    "reference": "Standard microbiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q087",
+    "category": "microbiology",
+    "subject": "bacteriology",
+    "topic": "gram-negative-bacteria",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which component of Gram-negative bacteria causes septic shock?",
+    "options": [
+      "Exotoxin",
+      "Endotoxin (LPS)",
+      "Capsule",
+      "Flagella"
+    ],
+    "correct_answer": 1,
+    "explanation": "Lipopolysaccharide (LPS) in the Gram-negative cell wall is an endotoxin that triggers septic shock.",
+    "learning_objective": "Identify endotoxin and significance.",
+    "reference": "Standard microbiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q088",
+    "category": "parasitology",
+    "subject": "protozoa",
+    "topic": "amoebiasis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Amoebiasis is transmitted mainly through:",
+    "options": [
+      "Mosquito bites",
+      "Contaminated food and water",
+      "Direct skin contact",
+      "Inhalation"
+    ],
+    "correct_answer": 1,
+    "explanation": "Entamoeba histolytica cysts are transmitted via contaminated food and water.",
+    "learning_objective": "State mode of transmission of amoebiasis.",
+    "reference": "Standard parasitology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q089",
+    "category": "parasitology",
+    "subject": "protozoa",
+    "topic": "malaria-parasite",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which stage of Plasmodium infects red blood cells?",
+    "options": [
+      "Sporozoite",
+      "Merozoite",
+      "Gametocyte",
+      "Oocyst"
+    ],
+    "correct_answer": 1,
+    "explanation": "Merozoites released from the liver invade red blood cells and cause symptoms.",
+    "learning_objective": "Identify infective stage for RBCs.",
+    "reference": "WHO Malaria Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q090",
+    "category": "microbiology",
+    "subject": "bacteriology",
+    "topic": "gram-positive-bacteria",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which organism is most commonly associated with sore throat and rheumatic fever?",
+    "options": [
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes",
+      "E. coli",
+      "Pseudomonas"
+    ],
+    "correct_answer": 1,
+    "explanation": "Streptococcus pyogenes (Group A Strep) causes strep throat and can lead to rheumatic fever.",
+    "learning_objective": "Identify organism causing strep throat.",
+    "reference": "Standard microbiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q091",
+    "category": "parasitology",
+    "subject": "protozoa",
+    "topic": "malaria-parasite",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "In which organ does the initial multiplication of malaria parasites occur?",
+    "options": [
+      "Lungs",
+      "Liver",
+      "Kidney",
+      "Spleen"
+    ],
+    "correct_answer": 1,
+    "explanation": "Sporozoites infect liver cells where they multiply before releasing merozoites into blood.",
+    "learning_objective": "Describe malaria life cycle in humans.",
+    "reference": "WHO Malaria Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q092",
+    "category": "microbiology",
+    "subject": "bacteriology",
+    "topic": "gram-negative-bacteria",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which bacterium is a common cause of urinary tract infection?",
+    "options": [
+      "Staphylococcus epidermidis",
+      "Escherichia coli",
+      "Streptococcus mutans",
+      "Clostridium tetani"
+    ],
+    "correct_answer": 1,
+    "explanation": "E. coli is the most common cause of urinary tract infection.",
+    "learning_objective": "Identify common organism in UTI.",
+    "reference": "Standard microbiology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q093",
+    "category": "parasitology",
+    "subject": "protozoa",
+    "topic": "malaria-parasite",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which of the following is used for routine malaria diagnosis in Uganda?",
+    "options": [
+      "Chest X-ray",
+      "Malaria rapid diagnostic test (mRDT)",
+      "Urinalysis",
+      "ECG"
+    ],
+    "correct_answer": 1,
+    "explanation": "mRDT or blood smear microscopy are used to confirm malaria.",
+    "learning_objective": "Identify diagnostic method for malaria.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q094",
+    "category": "internal-medicine",
+    "subject": "cardiovascular-medicine",
+    "topic": "heart-failure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which symptom is typical of left-sided heart failure?",
+    "options": [
+      "Ankle swelling",
+      "Breathlessness",
+      "Raised JVP",
+      "Hepatomegaly"
+    ],
+    "correct_answer": 1,
+    "explanation": "Left heart failure causes pulmonary congestion → breathlessness, orthopnoea, and paroxysmal nocturnal dyspnoea.",
+    "learning_objective": "Differentiate left vs right heart failure symptoms.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q095",
+    "category": "internal-medicine",
+    "subject": "cardiovascular-medicine",
+    "topic": "heart-failure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which symptom is typical of right-sided heart failure?",
+    "options": [
+      "Breathlessness",
+      "Orthopnoea",
+      "Ankle swelling and raised JVP",
+      "Cough with pink sputum"
+    ],
+    "correct_answer": 2,
+    "explanation": "Right heart failure causes systemic venous congestion: ankle swelling, raised JVP, hepatomegaly, ascites.",
+    "learning_objective": "Identify signs of right heart failure.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q096",
+    "category": "internal-medicine",
+    "subject": "respiratory-medicine",
+    "topic": "asthma",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which drug is a reliever in acute asthma?",
+    "options": [
+      "Inhaled corticosteroid",
+      "Salbutamol",
+      "Prednisolone",
+      "Montelukast"
+    ],
+    "correct_answer": 1,
+    "explanation": "Salbutamol is a short-acting beta-2 agonist used as a reliever for acute bronchospasm.",
+    "learning_objective": "Identify asthma reliever vs preventer.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q097",
+    "category": "internal-medicine",
+    "subject": "respiratory-medicine",
+    "topic": "asthma",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which drug is a preventer in asthma?",
+    "options": [
+      "Salbutamol",
+      "Inhaled corticosteroid",
+      "Paracetamol",
+      "Furosemide"
+    ],
+    "correct_answer": 1,
+    "explanation": "Inhaled corticosteroids are the main preventer therapy for persistent asthma.",
+    "learning_objective": "Identify asthma preventer.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q098",
+    "category": "internal-medicine",
+    "subject": "endocrine",
+    "topic": "diabetes-mellitus",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a classic symptom of diabetes mellitus?",
+    "options": [
+      "Weight gain",
+      "Polyuria",
+      "Bradycardia",
+      "Hypotension"
+    ],
+    "correct_answer": 1,
+    "explanation": "Polyuria, polydipsia, and polyphagia are classic symptoms of diabetes.",
+    "learning_objective": "Identify symptoms of diabetes.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q099",
+    "category": "internal-medicine",
+    "subject": "endocrine",
+    "topic": "diabetes-mellitus",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "A fasting plasma glucose of what value or higher confirms diabetes mellitus?",
+    "options": [
+      "5.5 mmol/L",
+      "6.0 mmol/L",
+      "7.0 mmol/L",
+      "8.5 mmol/L"
+    ],
+    "correct_answer": 2,
+    "explanation": "Fasting glucose ≥7.0 mmol/L (126 mg/dL) on two occasions confirms diabetes, per standard diagnostic criteria.",
+    "learning_objective": "State diagnostic criteria for diabetes.",
+    "reference": "WHO Diabetes Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q100",
+    "category": "internal-medicine",
+    "subject": "cardiovascular-medicine",
+    "topic": "hypertension",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which complication is most associated with uncontrolled hypertension?",
+    "options": [
+      "Stroke",
+      "Asthma",
+      "Peptic ulcer",
+      "Pneumonia"
+    ],
+    "correct_answer": 0,
+    "explanation": "Stroke is a major complication of uncontrolled hypertension, along with heart failure, kidney disease, and retinal damage.",
+    "learning_objective": "State complications of hypertension.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q101",
+    "category": "internal-medicine",
+    "subject": "cardiovascular-medicine",
+    "topic": "hypertension",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a lifestyle modification for hypertension?",
+    "options": [
+      "Increasing alcohol intake",
+      "Reducing salt intake",
+      "Smoking",
+      "Increasing saturated fat"
+    ],
+    "correct_answer": 1,
+    "explanation": "Reducing salt, weight control, exercise, and healthy diet are key lifestyle measures for hypertension.",
+    "learning_objective": "List lifestyle measures for BP control.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q102",
+    "category": "internal-medicine",
+    "subject": "respiratory-medicine",
+    "topic": "pneumonia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a common sign of pneumonia in adults?",
+    "options": [
+      "Bradycardia",
+      "Crepitations on auscultation",
+      "Hypotension alone",
+      "Normal breathing"
+    ],
+    "correct_answer": 1,
+    "explanation": "Crepitations, cough, fever, and tachypnoea suggest pneumonia.",
+    "learning_objective": "Identify physical signs of pneumonia.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q103",
+    "category": "internal-medicine",
+    "subject": "endocrine",
+    "topic": "diabetes-mellitus",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a major long-term complication of diabetes mellitus?",
+    "options": [
+      "Retinopathy",
+      "Asthma",
+      "Peptic ulcer",
+      "Common cold"
+    ],
+    "correct_answer": 0,
+    "explanation": "Diabetic retinopathy, nephropathy, neuropathy, and foot ulcers are major chronic complications.",
+    "learning_objective": "List long-term complications of diabetes.",
+    "reference": "WHO Diabetes Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q104",
+    "category": "internal-medicine",
+    "subject": "cardiovascular-medicine",
+    "topic": "heart-failure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which clinical sign suggests fluid overload in heart failure?",
+    "options": [
+      "Weight loss",
+      "Raised JVP",
+      "Dehydration",
+      "Low urine output only"
+    ],
+    "correct_answer": 1,
+    "explanation": "Raised jugular venous pressure, oedema, and weight gain indicate fluid overload.",
+    "learning_objective": "Recognise signs of fluid overload.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q105",
+    "category": "internal-medicine",
+    "subject": "respiratory-medicine",
+    "topic": "pneumonia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a danger sign in an adult with pneumonia requiring urgent referral?",
+    "options": [
+      "Mild cough",
+      "Cyanosis or confusion",
+      "Normal temperature",
+      "Clear chest"
+    ],
+    "correct_answer": 1,
+    "explanation": "Cyanosis, confusion, severe breathlessness, and hypotension indicate severe pneumonia needing urgent care.",
+    "learning_objective": "Recognise severe pneumonia danger signs.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q106",
+    "category": "internal-medicine",
+    "subject": "respiratory-medicine",
+    "topic": "asthma",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following commonly triggers asthma attacks?",
+    "options": [
+      "Dust and pollen",
+      "Adequate hydration",
+      "Sleep",
+      "Rest"
+    ],
+    "correct_answer": 0,
+    "explanation": "Allergens such as dust, pollen, cold air, smoke, and infections can trigger asthma attacks.",
+    "learning_objective": "Identify asthma triggers.",
+    "reference": "WHO Asthma Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q107",
+    "category": "internal-medicine",
+    "subject": "endocrine",
+    "topic": "diabetes-mellitus",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is the most important first aid action for a diabetic patient with hypoglycaemia who is conscious?",
+    "options": [
+      "Give insulin",
+      "Give oral glucose or sugary drink",
+      "Give water only",
+      "Wait"
+    ],
+    "correct_answer": 1,
+    "explanation": "Conscious hypoglycaemic patients should receive oral glucose immediately; if unconscious, use IV glucose or glucagon.",
+    "learning_objective": "State hypoglycaemia first aid.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q108",
+    "category": "internal-medicine",
+    "subject": "cardiovascular-medicine",
+    "topic": "hypertension",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "A patient's BP is 165/105 mmHg. This is classified as:",
+    "options": [
+      "Normal",
+      "Prehypertension",
+      "Stage 1 hypertension",
+      "Stage 2 hypertension"
+    ],
+    "correct_answer": 3,
+    "explanation": "Systolic ≥160 or diastolic ≥100 mmHg is classified as stage 2 (severe) hypertension.",
+    "learning_objective": "Classify hypertension severity.",
+    "reference": "WHO/ISH Hypertension Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q109",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "pharmacokinetics",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What does the abbreviation ADME stand for in pharmacokinetics?",
+    "options": [
+      "Absorption, Distribution, Metabolism, Excretion",
+      "Administration, Delivery, Measurement, Evaluation",
+      "Activity, Dose, Monitoring, Effect",
+      "Antibiotic, Drug, Medicine, Enzyme"
+    ],
+    "correct_answer": 0,
+    "explanation": "ADME = Absorption, Distribution, Metabolism, Excretion.",
+    "learning_objective": "Recall ADME processes.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q110",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "pharmacokinetics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which organ is the main site of drug metabolism?",
+    "options": [
+      "Kidney",
+      "Liver",
+      "Lungs",
+      "Skin"
+    ],
+    "correct_answer": 1,
+    "explanation": "The liver is the main organ of drug metabolism.",
+    "learning_objective": "Identify site of drug metabolism.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q111",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "pharmacodynamics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "A drug that binds to a receptor and activates it is called:",
+    "options": [
+      "Antagonist",
+      "Agonist",
+      "Blocker",
+      "Inhibitor"
+    ],
+    "correct_answer": 1,
+    "explanation": "An agonist activates a receptor; an antagonist blocks it.",
+    "learning_objective": "Differentiate agonist and antagonist.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q112",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "drug-administration-routes",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which route gives the most rapid drug action?",
+    "options": [
+      "Oral",
+      "Intravenous",
+      "Subcutaneous",
+      "Topical"
+    ],
+    "correct_answer": 1,
+    "explanation": "IV drugs enter circulation immediately, giving the fastest onset.",
+    "learning_objective": "Compare drug route onset.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q113",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "pharmacodynamics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Therapeutic index is a measure of:",
+    "options": [
+      "Drug cost",
+      "Drug safety",
+      "Drug taste",
+      "Drug shelf life"
+    ],
+    "correct_answer": 1,
+    "explanation": "Therapeutic index measures drug safety: ratio of toxic to therapeutic dose.",
+    "learning_objective": "Define therapeutic index.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q114",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "pharmacokinetics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which organ is mainly responsible for drug excretion?",
+    "options": [
+      "Liver",
+      "Kidneys",
+      "Lungs",
+      "Heart"
+    ],
+    "correct_answer": 1,
+    "explanation": "Kidneys excrete most drugs and their metabolites.",
+    "learning_objective": "Identify main organ of drug excretion.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q115",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "drug-administration-routes",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which route avoids first-pass metabolism?",
+    "options": [
+      "Oral",
+      "Sublingual",
+      "Rectal (partially)",
+      "Gastric"
+    ],
+    "correct_answer": 1,
+    "explanation": "Sublingual drugs are absorbed directly into systemic circulation, avoiding first-pass hepatic metabolism.",
+    "learning_objective": "Identify routes avoiding first-pass metabolism.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q116",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "pharmacokinetics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Half-life of a drug is:",
+    "options": [
+      "Time taken to excrete half the dose",
+      "Time taken for plasma concentration to halve",
+      "Half of the usual dose",
+      "Time to reach peak level"
+    ],
+    "correct_answer": 1,
+    "explanation": "Half-life is the time required for drug plasma concentration to decrease by 50%.",
+    "learning_objective": "Define drug half-life.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q117",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "pharmacodynamics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is an adverse drug reaction?",
+    "options": [
+      "Expected therapeutic effect",
+      "Harmful unintended effect",
+      "Drug expiration",
+      "Drug storage"
+    ],
+    "correct_answer": 1,
+    "explanation": "An adverse drug reaction is a harmful, unintended response to a drug.",
+    "learning_objective": "Define adverse drug reaction.",
+    "reference": "WHO Pharmacovigilance",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q118",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "pharmacokinetics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "In renal impairment, drug doses may need to be:",
+    "options": [
+      "Increased",
+      "Unchanged",
+      "Reduced",
+      "Doubled"
+    ],
+    "correct_answer": 2,
+    "explanation": "Renal impairment reduces drug excretion, so doses are often reduced to avoid toxicity.",
+    "learning_objective": "Adjust dosing in renal impairment.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q119",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "drug-administration-routes",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which route is preferred for rapid effect in an emergency when IV access is not available?",
+    "options": [
+      "Oral",
+      "Intramuscular",
+      "Topical",
+      "Rectal"
+    ],
+    "correct_answer": 1,
+    "explanation": "IM injection provides faster absorption than oral/topical when IV access is unavailable.",
+    "learning_objective": "Compare routes in emergencies.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q120",
+    "category": "pharmacology",
+    "subject": "general-pharmacology",
+    "topic": "pharmacodynamics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Drug tolerance means:",
+    "options": [
+      "Increased response to drug",
+      "Reduced response to drug after repeated use",
+      "Allergic reaction",
+      "Drug toxicity"
+    ],
+    "correct_answer": 1,
+    "explanation": "Tolerance is a reduced response to a drug after repeated administration.",
+    "learning_objective": "Define drug tolerance.",
+    "reference": "Standard pharmacology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q121",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "paediatric-pneumonia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "In IMCI, a child with cough and fast breathing but no chest indrawing is classified as:",
+    "options": [
+      "No pneumonia",
+      "Pneumonia",
+      "Severe pneumonia",
+      "Asthma"
+    ],
+    "correct_answer": 1,
+    "explanation": "Fast breathing without chest indrawing = pneumonia (oral antibiotic); chest indrawing = severe pneumonia.",
+    "learning_objective": "Apply IMCI classification of pneumonia.",
+    "reference": "WHO IMCI",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q122",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "diarrhoea-dehydration",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is the first-line treatment for a child with some dehydration?",
+    "options": [
+      "IV fluids",
+      "ORS and zinc",
+      "Antibiotics",
+      "Anti-diarrhoeal"
+    ],
+    "correct_answer": 1,
+    "explanation": "ORS and zinc are the first-line treatment for some dehydration per IMCI.",
+    "learning_objective": "State first-line treatment for some dehydration.",
+    "reference": "WHO IMCI",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q123",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "malaria-in-children",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a danger sign of severe malaria in a child?",
+    "options": [
+      "Mild fever",
+      "Convulsions",
+      "Runny nose",
+      "Mild cough"
+    ],
+    "correct_answer": 1,
+    "explanation": "Convulsions, altered consciousness, severe anaemia, respiratory distress indicate severe malaria.",
+    "learning_objective": "Recognise severe malaria danger signs.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q124",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "diarrhoea-dehydration",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Zinc supplementation in diarrhoea is given for:",
+    "options": [
+      "1 day",
+      "3 days",
+      "10–14 days",
+      "30 days"
+    ],
+    "correct_answer": 2,
+    "explanation": "Zinc is given for 10–14 days to reduce duration and recurrence of diarrhoea.",
+    "learning_objective": "State duration of zinc therapy.",
+    "reference": "WHO IMCI",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q125",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "diarrhoea-dehydration",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign indicates severe dehydration in a child?",
+    "options": [
+      "Eager drinking",
+      "Lethargy and very slow skin pinch",
+      "Mild thirst",
+      "Moist mucous membranes"
+    ],
+    "correct_answer": 1,
+    "explanation": "Lethargy, sunken eyes, very slow skin pinch, and inability to drink indicate severe dehydration.",
+    "learning_objective": "Identify severe dehydration signs.",
+    "reference": "WHO IMCI",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q126",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "paediatric-pneumonia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a general danger sign in IMCI requiring urgent referral?",
+    "options": [
+      "Mild cough",
+      "Inability to drink",
+      "Mild fever",
+      "Runny nose"
+    ],
+    "correct_answer": 1,
+    "explanation": "General danger signs: inability to drink/breastfeed, vomiting everything, convulsions, lethargy/unconsciousness.",
+    "learning_objective": "List IMCI general danger signs.",
+    "reference": "WHO IMCI",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q127",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "malaria-in-children",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a common complication of severe malaria in children?",
+    "options": [
+      "Severe anaemia",
+      "Asthma",
+      "Dental caries",
+      "Obesity"
+    ],
+    "correct_answer": 0,
+    "explanation": "Severe anaemia, cerebral malaria, hypoglycaemia, and acidosis are complications of severe malaria.",
+    "learning_objective": "Identify complications of severe malaria in children.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q128",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "diarrhoea-dehydration",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "How should ORS be prepared?",
+    "options": [
+      "With clean water at correct concentration",
+      "With milk",
+      "With sugar only",
+      "With soda"
+    ],
+    "correct_answer": 0,
+    "explanation": "ORS must be prepared with clean water exactly as per sachet instructions.",
+    "learning_objective": "State correct ORS preparation.",
+    "reference": "WHO IMCI",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q129",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "paediatric-pneumonia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which immunisation helps prevent pneumonia in children?",
+    "options": [
+      "BCG",
+      "Pneumococcal vaccine",
+      "Polio vaccine",
+      "Measles vaccine"
+    ],
+    "correct_answer": 1,
+    "explanation": "Pneumococcal conjugate vaccine (PCV) helps prevent pneumococcal pneumonia.",
+    "learning_objective": "Identify vaccine preventing pneumonia.",
+    "reference": "Uganda National Immunisation Schedule",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q130",
+    "category": "paediatrics",
+    "subject": "common-childhood-illnesses",
+    "topic": "malaria-in-children",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which measure helps prevent malaria in children?",
+    "options": [
+      "Sleeping under an ITN",
+      "Avoiding water only",
+      "Skipping meals",
+      "Staying indoors at noon"
+    ],
+    "correct_answer": 0,
+    "explanation": "Insecticide-treated nets are a proven preventive measure against malaria.",
+    "learning_objective": "State malaria prevention in children.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q131",
+    "category": "obgyn",
+    "subject": "antenatal-care",
+    "topic": "antenatal-visits",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "How many ANC contacts does WHO recommend during pregnancy?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correct_answer": 2,
+    "explanation": "WHO recommends at least 8 ANC contacts for positive pregnancy experience.",
+    "learning_objective": "State WHO recommended ANC contacts.",
+    "reference": "WHO ANC Recommendations",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q132",
+    "category": "midwifery",
+    "subject": "normal-labour",
+    "topic": "stages-of-labour",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "The second stage of labour begins with:",
+    "options": [
+      "Onset of contractions",
+      "Full cervical dilatation",
+      "Delivery of baby",
+      "Delivery of placenta"
+    ],
+    "correct_answer": 1,
+    "explanation": "Second stage begins at full cervical dilatation and ends with delivery of the baby.",
+    "learning_objective": "Define second stage of labour.",
+    "reference": "Midwifery textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q133",
+    "category": "midwifery",
+    "subject": "normal-labour",
+    "topic": "stages-of-labour",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "The third stage of labour ends with:",
+    "options": [
+      "Full dilatation",
+      "Delivery of baby",
+      "Delivery of placenta",
+      "Rupture of membranes"
+    ],
+    "correct_answer": 2,
+    "explanation": "Third stage ends with delivery of the placenta and membranes.",
+    "learning_objective": "Define third stage of labour.",
+    "reference": "Midwifery textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q134",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "preeclampsia-eclampsia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which drug is used to prevent and treat convulsions in severe pre-eclampsia/eclampsia?",
+    "options": [
+      "Paracetamol",
+      "Magnesium sulphate",
+      "Amoxicillin",
+      "Furosemide"
+    ],
+    "correct_answer": 1,
+    "explanation": "Magnesium sulphate is the drug of choice for seizure prevention and treatment in pre-eclampsia/eclampsia.",
+    "learning_objective": "Identify drug for eclampsia seizure prevention.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q135",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "postpartum-haemorrhage",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a uterotonic used to prevent PPH?",
+    "options": [
+      "Oxytocin",
+      "Paracetamol",
+      "Amoxicillin",
+      "Ranitidine"
+    ],
+    "correct_answer": 0,
+    "explanation": "Oxytocin is a first-line uterotonic for prevention and treatment of PPH.",
+    "learning_objective": "Identify uterotonics used in PPH.",
+    "reference": "WHO PPH Recommendations",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q136",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "preeclampsia-eclampsia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "After how many weeks of gestation does pre-eclampsia typically occur?",
+    "options": [
+      "Before 12 weeks",
+      "After 20 weeks",
+      "Before 20 weeks",
+      "Only during labour"
+    ],
+    "correct_answer": 1,
+    "explanation": "Pre-eclampsia typically occurs after 20 weeks of gestation.",
+    "learning_objective": "State onset timing of pre-eclampsia.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q137",
+    "category": "midwifery",
+    "subject": "postnatal-care",
+    "topic": "postnatal-visits",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "When should the first postnatal check ideally take place?",
+    "options": [
+      "Within 24 hours",
+      "After 7 days",
+      "After 2 weeks",
+      "After 6 weeks"
+    ],
+    "correct_answer": 0,
+    "explanation": "WHO recommends first PNC within 24 hours of delivery.",
+    "learning_objective": "State timing of first PNC.",
+    "reference": "WHO PNC Recommendations",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q138",
+    "category": "midwifery",
+    "subject": "postnatal-care",
+    "topic": "breastfeeding-support",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Exclusive breastfeeding is recommended for:",
+    "options": [
+      "2 months",
+      "4 months",
+      "6 months",
+      "12 months"
+    ],
+    "correct_answer": 2,
+    "explanation": "WHO recommends exclusive breastfeeding for the first 6 months of life.",
+    "learning_objective": "State duration of exclusive breastfeeding.",
+    "reference": "WHO Breastfeeding Recommendations",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q139",
+    "category": "obgyn",
+    "subject": "antenatal-care",
+    "topic": "danger-signs-pregnancy",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which of the following is a danger sign in pregnancy?",
+    "options": [
+      "Mild backache",
+      "Vaginal bleeding",
+      "Occasional tiredness",
+      "Mild ankle swelling"
+    ],
+    "correct_answer": 1,
+    "explanation": "Vaginal bleeding, severe headache, convulsions, reduced fetal movement are danger signs.",
+    "learning_objective": "List danger signs in pregnancy.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q140",
+    "category": "midwifery",
+    "subject": "normal-labour",
+    "topic": "partograph",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "In the partograph, the alert line represents:",
+    "options": [
+      "1 cm dilatation per hour",
+      "2 cm dilatation per hour",
+      "3 cm dilatation per hour",
+      "0.5 cm dilatation per hour"
+    ],
+    "correct_answer": 0,
+    "explanation": "The alert line represents a cervical dilatation rate of 1 cm/hour. Crossing it warns of slow progress.",
+    "learning_objective": "Interpret partograph alert line.",
+    "reference": "WHO Partograph Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q141",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "postpartum-haemorrhage",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a risk factor for PPH?",
+    "options": [
+      "Prolonged labour",
+      "Normal delivery",
+      "Good nutrition",
+      "Young maternal age only"
+    ],
+    "correct_answer": 0,
+    "explanation": "Prolonged labour, multiple pregnancy, previous PPH, and grand multiparity are risk factors.",
+    "learning_objective": "List risk factors for PPH.",
+    "reference": "WHO PPH Recommendations",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q142",
+    "category": "obgyn",
+    "subject": "antenatal-care",
+    "topic": "antenatal-visits",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which supplement is routinely given in pregnancy to prevent anaemia?",
+    "options": [
+      "Iron and folic acid",
+      "Vitamin C only",
+      "Calcium only",
+      "Protein powder"
+    ],
+    "correct_answer": 0,
+    "explanation": "Iron and folic acid supplementation is routine in pregnancy to prevent anaemia.",
+    "learning_objective": "State routine supplements in pregnancy.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q143",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "preeclampsia-eclampsia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which symptom suggests severe pre-eclampsia?",
+    "options": [
+      "Severe headache and visual disturbance",
+      "Mild ankle swelling",
+      "Occasional backache",
+      "Normal BP"
+    ],
+    "correct_answer": 0,
+    "explanation": "Severe headache, visual disturbance, epigastric pain, and high BP indicate severe pre-eclampsia.",
+    "learning_objective": "Identify severe pre-eclampsia symptoms.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q144",
+    "category": "midwifery",
+    "subject": "normal-labour",
+    "topic": "partograph",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "The partograph is used to monitor all EXCEPT:",
+    "options": [
+      "Fetal condition",
+      "Progress of labour",
+      "Maternal condition",
+      "Blood sugar level"
+    ],
+    "correct_answer": 3,
+    "explanation": "The partograph monitors labour progress, fetal condition, and maternal vitals — not blood sugar.",
+    "learning_objective": "Know partograph purpose.",
+    "reference": "WHO Partograph Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q145",
+    "category": "surgery",
+    "subject": "general-surgery",
+    "topic": "surgical-site-infection",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following reduces the risk of surgical site infection?",
+    "options": [
+      "Prolonged surgery",
+      "Sterile technique",
+      "Poor glycaemic control",
+      "Smoking"
+    ],
+    "correct_answer": 1,
+    "explanation": "Sterile technique, hand hygiene, and proper antibiotic prophylaxis reduce SSI risk.",
+    "learning_objective": "List preventive measures for SSI.",
+    "reference": "WHO Surgical Safety Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q146",
+    "category": "surgery",
+    "subject": "general-surgery",
+    "topic": "wound-management",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign suggests wound infection?",
+    "options": [
+      "Reducing size",
+      "Healthy granulation",
+      "Pus and foul smell",
+      "Clean dry wound"
+    ],
+    "correct_answer": 2,
+    "explanation": "Pus, foul smell, increasing pain, redness, swelling, and fever suggest wound infection.",
+    "learning_objective": "Recognise signs of wound infection.",
+    "reference": "Institutional IPC protocols",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q147",
+    "category": "clinical-procedures",
+    "subject": "basic-procedures",
+    "topic": "iv-cannulation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign suggests phlebitis at an IV cannulation site?",
+    "options": [
+      "Pain, redness, and warmth along vein",
+      "Normal appearance",
+      "Improved perfusion",
+      "Cool pale skin only"
+    ],
+    "correct_answer": 0,
+    "explanation": "Phlebitis presents with pain, redness, warmth, and swelling along the vein.",
+    "learning_objective": "Recognise phlebitis.",
+    "reference": "Institutional IPC protocols",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q148",
+    "category": "clinical-procedures",
+    "subject": "basic-procedures",
+    "topic": "urinary-catheterisation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which measure helps prevent CAUTI?",
+    "options": [
+      "Keeping catheter in as long as possible",
+      "Closed drainage system and early removal",
+      "Routine antibiotics for all",
+      "Irrigating daily with tap water"
+    ],
+    "correct_answer": 1,
+    "explanation": "Closed drainage, aseptic insertion, and early removal prevent catheter-associated UTI.",
+    "learning_objective": "List CAUTI prevention measures.",
+    "reference": "Institutional IPC protocols",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q149",
+    "category": "surgery",
+    "subject": "general-surgery",
+    "topic": "wound-management",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which type of wound heals by primary intention?",
+    "options": [
+      "Infected wound",
+      "Clean surgical incision",
+      "Burn ulcer",
+      "Pressure ulcer"
+    ],
+    "correct_answer": 1,
+    "explanation": "Clean surgical incisions with closely apposed edges heal by primary intention.",
+    "learning_objective": "Identify primary intention healing.",
+    "reference": "Standard pathology textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q150",
+    "category": "clinical-procedures",
+    "subject": "basic-procedures",
+    "topic": "wound-dressing",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which order is used for cleaning a wound?",
+    "options": [
+      "Dirty to clean",
+      "Clean to dirty",
+      "Any order",
+      "Only with water"
+    ],
+    "correct_answer": 1,
+    "explanation": "Clean the wound from clean to dirty areas to avoid spreading contamination.",
+    "learning_objective": "State wound cleaning principle.",
+    "reference": "Institutional IPC protocols",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q151",
+    "category": "clinical-procedures",
+    "subject": "basic-procedures",
+    "topic": "urinary-catheterisation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which type of catheter is commonly used for long-term bladder drainage?",
+    "options": [
+      "Intermittent straight catheter",
+      "Indwelling Foley catheter",
+      "Nephrostomy",
+      "Suprapubic only"
+    ],
+    "correct_answer": 1,
+    "explanation": "Foley catheter has a retention balloon for indwelling drainage.",
+    "learning_objective": "Identify catheter types.",
+    "reference": "Standard nursing textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q152",
+    "category": "surgery",
+    "subject": "general-surgery",
+    "topic": "wound-management",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which vitamin is important for collagen synthesis and wound healing?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "correct_answer": 1,
+    "explanation": "Vitamin C is essential for collagen synthesis and wound healing.",
+    "learning_objective": "Identify nutrient important for wound healing.",
+    "reference": "Standard nutrition textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q153",
+    "category": "community-health",
+    "subject": "primary-health-care",
+    "topic": "immunisation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is part of the Uganda national immunisation schedule?",
+    "options": [
+      "BCG",
+      "Vitamin C",
+      "Zinc",
+      "ORS"
+    ],
+    "correct_answer": 0,
+    "explanation": "BCG is given at birth in Uganda; others include OPV, DPT-HepB-Hib, PCV, Rota, MR.",
+    "learning_objective": "List Uganda immunisation schedule vaccines.",
+    "reference": "Uganda National Immunisation Schedule",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q154",
+    "category": "mental-health",
+    "subject": "common-mental-disorders",
+    "topic": "depression",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a core symptom of depression?",
+    "options": [
+      "Elation",
+      "Anhedonia (loss of interest/pleasure)",
+      "Flight of ideas",
+      "Increased energy"
+    ],
+    "correct_answer": 1,
+    "explanation": "Persistent low mood and anhedonia are core symptoms of depression.",
+    "learning_objective": "Identify core symptoms of depression.",
+    "reference": "WHO Mental Health Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q155",
+    "category": "mental-health",
+    "subject": "common-mental-disorders",
+    "topic": "depression",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is the most serious complication of untreated depression?",
+    "options": [
+      "Suicide",
+      "Obesity",
+      "Hypertension",
+      "Diabetes"
+    ],
+    "correct_answer": 0,
+    "explanation": "Suicide is the most serious complication; always assess suicide risk.",
+    "learning_objective": "Recognise suicide risk in depression.",
+    "reference": "WHO Mental Health Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q156",
+    "category": "emergency",
+    "subject": "resuscitation",
+    "topic": "basic-life-support",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the compression-to-breath ratio in adult BLS?",
+    "options": [
+      "15:2",
+      "30:2",
+      "5:1",
+      "10:2"
+    ],
+    "correct_answer": 1,
+    "explanation": "Adult BLS uses 30 chest compressions to 2 rescue breaths.",
+    "learning_objective": "State adult BLS compression-breath ratio.",
+    "reference": "WHO/ILCOR BLS Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q157",
+    "category": "emergency",
+    "subject": "resuscitation",
+    "topic": "basic-life-support",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "The recommended depth for adult chest compressions is:",
+    "options": [
+      "1–2 cm",
+      "3–4 cm",
+      "5–6 cm",
+      "8–10 cm"
+    ],
+    "correct_answer": 2,
+    "explanation": "Adult chest compressions should be 5–6 cm (2–2.4 inches) deep.",
+    "learning_objective": "State adult compression depth.",
+    "reference": "WHO/ILCOR BLS Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q158",
+    "category": "emergency",
+    "subject": "resuscitation",
+    "topic": "shock-management",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign indicates shock in an adult?",
+    "options": [
+      "Tachycardia and hypotension",
+      "Bradycardia and hypertension",
+      "Warm dry skin and bounding pulse",
+      "Normal mental state"
+    ],
+    "correct_answer": 0,
+    "explanation": "Shock presents with tachycardia, hypotension, cold clammy skin, altered mental state, and reduced urine output.",
+    "learning_objective": "Identify signs of shock.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q159",
+    "category": "community-health",
+    "subject": "primary-health-care",
+    "topic": "phc-principles",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which of the following is a PHC principle?",
+    "options": [
+      "Community participation",
+      "Hospital-only care",
+      "Ignoring prevention",
+      "Centralised only"
+    ],
+    "correct_answer": 0,
+    "explanation": "PHC principles include accessibility, community participation, intersectoral collaboration, appropriate technology, and equity.",
+    "learning_objective": "List PHC principles.",
+    "reference": "WHO PHC",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q160",
+    "category": "emergency",
+    "subject": "resuscitation",
+    "topic": "basic-life-support",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "When should an AED be used?",
+    "options": [
+      "As soon as available during cardiac arrest",
+      "Only after 30 minutes",
+      "Only by doctors",
+      "Never"
+    ],
+    "correct_answer": 0,
+    "explanation": "Use an AED as soon as available during cardiac arrest; it analyses rhythm and delivers shock if indicated.",
+    "learning_objective": "State AED use in BLS.",
+    "reference": "WHO/ILCOR BLS Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q161",
+    "category": "nutrition",
+    "subject": "malnutrition",
+    "topic": "protein-energy-malnutrition",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which condition is characterised by oedema and distended abdomen?",
+    "options": [
+      "Marasmus",
+      "Kwashiorkor",
+      "Obesity",
+      "Vitamin C deficiency"
+    ],
+    "correct_answer": 1,
+    "explanation": "Kwashiorkor is characterised by oedema, distended abdomen, and skin/hair changes due to protein deficiency.",
+    "learning_objective": "Differentiate kwashiorkor and marasmus.",
+    "reference": "WHO Malnutrition Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q162",
+    "category": "nutrition",
+    "subject": "malnutrition",
+    "topic": "micronutrient-deficiencies",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which micronutrient deficiency causes night blindness?",
+    "options": [
+      "Iron",
+      "Vitamin A",
+      "Iodine",
+      "Zinc"
+    ],
+    "correct_answer": 1,
+    "explanation": "Vitamin A deficiency causes night blindness and xerophthalmia.",
+    "learning_objective": "Identify vitamin A deficiency signs.",
+    "reference": "WHO Malnutrition Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q163",
+    "category": "nutrition",
+    "subject": "malnutrition",
+    "topic": "micronutrient-deficiencies",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which deficiency causes goitre?",
+    "options": [
+      "Iodine",
+      "Iron",
+      "Vitamin A",
+      "Vitamin C"
+    ],
+    "correct_answer": 0,
+    "explanation": "Iodine deficiency causes goitre and other iodine deficiency disorders.",
+    "learning_objective": "Identify iodine deficiency sign.",
+    "reference": "WHO Malnutrition Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q164",
+    "category": "ethics",
+    "subject": "principles",
+    "topic": "autonomy",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Autonomy in healthcare means:",
+    "options": [
+      "Doctor decides everything",
+      "Respecting patient's right to make informed decisions",
+      "Ignoring patient wishes",
+      "Forcing treatment"
+    ],
+    "correct_answer": 1,
+    "explanation": "Autonomy is respecting the patient's right to make informed healthcare decisions.",
+    "learning_objective": "Define autonomy.",
+    "reference": "Medical ethics textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q165",
+    "category": "ethics",
+    "subject": "principles",
+    "topic": "beneficence",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Beneficence means:",
+    "options": [
+      "Doing harm",
+      "Acting in patient's best interest",
+      "Ignoring consent",
+      "Prioritising money"
+    ],
+    "correct_answer": 1,
+    "explanation": "Beneficence is the duty to act in the patient's best interest.",
+    "learning_objective": "Define beneficence.",
+    "reference": "Medical ethics textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q166",
+    "category": "ethics",
+    "subject": "principles",
+    "topic": "confidentiality",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Confidentiality may be breached in which situation?",
+    "options": [
+      "When required by law or to protect life",
+      "When gossiping",
+      "For fun",
+      "Never"
+    ],
+    "correct_answer": 0,
+    "explanation": "Confidentiality may be breached only when legally required or to protect the patient/public from serious harm.",
+    "learning_objective": "State exceptions to confidentiality.",
+    "reference": "Medical ethics textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q167",
+    "category": "infectious-diseases",
+    "subject": "common-infections",
+    "topic": "tuberculosis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which test is commonly used to diagnose pulmonary TB in Uganda?",
+    "options": [
+      "Sputum GeneXpert",
+      "Urinalysis",
+      "ECG",
+      "Skin biopsy"
+    ],
+    "correct_answer": 0,
+    "explanation": "Sputum GeneXpert (Xpert MTB/RIF) is the preferred diagnostic test for TB.",
+    "learning_objective": "Identify preferred diagnostic test for TB.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q168",
+    "category": "infectious-diseases",
+    "subject": "common-infections",
+    "topic": "tuberculosis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "How long is a standard TB treatment course for drug-susceptible TB?",
+    "options": [
+      "2 weeks",
+      "2 months",
+      "6 months",
+      "2 years"
+    ],
+    "correct_answer": 2,
+    "explanation": "Standard treatment for drug-susceptible TB is 6 months (2 intensive + 4 continuation).",
+    "learning_objective": "State duration of standard TB treatment.",
+    "reference": "WHO TB Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q169",
+    "category": "first-aid",
+    "subject": "basic-first-aid",
+    "topic": "bleeding-control",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What is the first step in controlling severe external bleeding?",
+    "options": [
+      "Wash wound",
+      "Apply direct pressure",
+      "Give oral fluids",
+      "Leave open"
+    ],
+    "correct_answer": 1,
+    "explanation": "Direct pressure is the first and most effective way to control bleeding.",
+    "learning_objective": "State first aid for bleeding.",
+    "reference": "WHO Basic Emergency Care",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q170",
+    "category": "first-aid",
+    "subject": "basic-first-aid",
+    "topic": "fracture-immobilisation",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "When should a suspected fracture be immobilised?",
+    "options": [
+      "Before moving the patient",
+      "After 1 hour",
+      "Only in hospital",
+      "Never"
+    ],
+    "correct_answer": 0,
+    "explanation": "Immobilise the suspected fracture before movement to prevent further injury.",
+    "learning_objective": "State fracture first aid.",
+    "reference": "WHO Basic Emergency Care",
     "review_status": "needs-medical-review"
   }
 ]

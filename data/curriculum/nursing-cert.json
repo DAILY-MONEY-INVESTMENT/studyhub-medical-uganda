@@ -290,15 +290,17 @@
             },
             {
               "code": "CN 213",
-              "title": "Paediatric Nursing (I)",
+              "title": "Paediatric Nursing (I) and Palliative Care",
               "sections": [
                 {
-                  "name": "Paediatric Nursing I",
+                  "name": "Paediatric Nursing (I) — Official Notes",
                   "subtopics": [
-                    "growth-development",
-                    "childhood-illnesses",
-                    "paediatric-pneumonia",
-                    "diarrhoea-dehydration"
+                    "paed-2-1-intro-newborn",
+                    "paed-2-1-newborn-care",
+                    "paed-2-1-newborn-exam",
+                    "paed-2-1-growth-dev",
+                    "paed-2-1-breastfeeding",
+                    "paed-2-1-malnutrition"
                   ]
                 }
               ]

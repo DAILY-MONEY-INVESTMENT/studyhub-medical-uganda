@@ -7038,5 +7038,197 @@
       ],
       "exam_points": "Define entrepreneurship and its application in nursing."
     }
+  },
+  "terms-human-body": {
+    "id": "terms-human-body",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Terms & Human Body Organization",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); standard anatomy/physiology/nursing textbooks",
+    "sections": {
+      "definition": "Anatomy studies body structure; physiology studies function. The body is organised from cells → tissues → organs → systems → organism.",
+      "key_points": [
+        "Anatomical position",
+        "Directional terms: superior/inferior, anterior/posterior, medial/lateral, proximal/distal",
+        "Body cavities: cranial, thoracic, abdominal, pelvic",
+        "Levels of organisation: cell, tissue, organ, system, organism"
+      ],
+      "management_principles": "Anatomical position · Directional terms: superior/inferior, anterior/posterior, medial/lateral, proximal/distal · Body cavities: cranial, thoracic, abdominal, pelvic · Levels of organisation: cell, tissue, organ, system, organism",
+      "nursing_management": [
+        "Use correct terminology when documenting",
+        "Understand body planes for examination"
+      ],
+      "exam_points": "Define anatomy and physiology; list levels of organisation; use directional terms."
+    }
+  },
+  "body-fluids-homeostasis": {
+    "id": "body-fluids-homeostasis",
+    "category": "physiology",
+    "subject": "certificate-nursing",
+    "title": "Body Fluids, Transport & Homeostasis",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); standard anatomy/physiology/nursing textbooks",
+    "sections": {
+      "definition": "Body fluids are distributed in intracellular and extracellular compartments. Homeostasis maintains stable internal conditions.",
+      "key_points": [
+        "Intracellular fluid ~2/3, extracellular ~1/3",
+        "Total body water ~60% of body weight",
+        "Homeostasis via negative feedback",
+        "Transport: diffusion, osmosis, active transport"
+      ],
+      "management_principles": "Intracellular fluid ~2/3, extracellular ~1/3 · Total body water ~60% of body weight · Homeostasis via negative feedback · Transport: diffusion, osmosis, active transport",
+      "nursing_management": [
+        "Monitor fluid balance",
+        "Observe for dehydration/overload",
+        "Record intake/output"
+      ],
+      "exam_points": "Define homeostasis, describe fluid compartments and transport mechanisms."
+    }
+  },
+  "atoms-molecules": {
+    "id": "atoms-molecules",
+    "category": "physiology",
+    "subject": "certificate-nursing",
+    "title": "Atoms, Molecules & Chemical Organisation",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); standard anatomy/physiology/nursing textbooks",
+    "sections": {
+      "definition": "Atoms are the basic units of matter; molecules form when atoms bond. Chemical organisation underlies all body processes.",
+      "key_points": [
+        "Atoms: protons, neutrons, electrons",
+        "Ionic, covalent, hydrogen bonds",
+        "pH scale (acid-base balance)",
+        "Electrolytes and their roles"
+      ],
+      "management_principles": "Atoms: protons, neutrons, electrons · Ionic, covalent, hydrogen bonds · pH scale (acid-base balance) · Electrolytes and their roles",
+      "nursing_management": [
+        "Understand electrolyte balance in patient care",
+        "Monitor acid-base status in illness"
+      ],
+      "exam_points": "Describe atomic structure, chemical bonds, and pH significance."
+    }
+  },
+  "tissues": {
+    "id": "tissues",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Tissue Structure, Classification and Functions",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); standard anatomy/physiology/nursing textbooks",
+    "sections": {
+      "definition": "Tissues are groups of similar cells performing a common function.",
+      "key_points": [
+        "Epithelial — covering/lining, protection, absorption, secretion",
+        "Connective — support (bone, cartilage, blood, adipose)",
+        "Muscular — movement",
+        "Nervous — communication"
+      ],
+      "management_principles": "Epithelial — covering/lining, protection, absorption, secretion · Connective — support (bone, cartilage, blood, adipose) · Muscular — movement · Nervous — communication",
+      "nursing_management": [
+        "Recognise normal tissue in wound assessment",
+        "Understand tissue repair in healing"
+      ],
+      "exam_points": "Classify tissues, give examples, and state functions."
+    }
+  },
+  "blood-composition": {
+    "id": "blood-composition",
+    "category": "physiology",
+    "subject": "certificate-nursing",
+    "title": "Blood and its Composition",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); standard anatomy/physiology/nursing textbooks",
+    "sections": {
+      "definition": "Blood is a specialised connective tissue consisting of plasma and formed elements (RBCs, WBCs, platelets).",
+      "key_points": [
+        "Plasma (~55%) — water, proteins, electrolytes",
+        "RBCs — oxygen transport (Hb)",
+        "WBCs — immunity",
+        "Platelets — clotting",
+        "Blood groups ABO and Rh"
+      ],
+      "management_principles": "Plasma (~55%) — water, proteins, electrolytes · RBCs — oxygen transport (Hb) · WBCs — immunity · Platelets — clotting · Blood groups ABO and Rh",
+      "nursing_management": [
+        "Monitor Hb for anaemia",
+        "Handle blood safely",
+        "Know blood transfusion principles"
+      ],
+      "exam_points": "State blood composition, functions, and blood groups."
+    }
+  },
+  "heart-anatomy": {
+    "id": "heart-anatomy",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Anatomy of the Heart",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); standard anatomy/physiology/nursing textbooks",
+    "sections": {
+      "definition": "The heart is a muscular pump with four chambers (2 atria, 2 ventricles), valves, and coronary circulation.",
+      "key_points": [
+        "Right atrium/ventricle — pulmonary circulation",
+        "Left atrium/ventricle — systemic circulation",
+        "Valves: tricuspid, pulmonary, mitral, aortic",
+        "Coronary arteries supply heart muscle"
+      ],
+      "management_principles": "Right atrium/ventricle — pulmonary circulation · Left atrium/ventricle — systemic circulation · Valves: tricuspid, pulmonary, mitral, aortic · Coronary arteries supply heart muscle",
+      "nursing_management": [
+        "Auscultate heart sounds",
+        "Monitor pulse and BP",
+        "Recognise signs of cardiac disease"
+      ],
+      "exam_points": "Identify chambers, valves, and great vessels; trace circulation pathways."
+    }
+  },
+  "heart-physiology": {
+    "id": "heart-physiology",
+    "category": "physiology",
+    "subject": "certificate-nursing",
+    "title": "Physiology of the Heart",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); standard anatomy/physiology/nursing textbooks",
+    "sections": {
+      "definition": "Cardiac physiology involves electrical conduction, cardiac cycle, heart sounds, and regulation of cardiac output.",
+      "key_points": [
+        "SA node — pacemaker",
+        "Cardiac cycle: systole, diastole",
+        "Heart sounds S1, S2",
+        "Cardiac output = HR × stroke volume",
+        "Autonomic regulation"
+      ],
+      "management_principles": "SA node — pacemaker · Cardiac cycle: systole, diastole · Heart sounds S1, S2 · Cardiac output = HR × stroke volume · Autonomic regulation",
+      "nursing_management": [
+        "Monitor heart rate and rhythm",
+        "Understand effects of shock/exercise on circulation"
+      ],
+      "exam_points": "Describe cardiac conduction, cardiac cycle, and factors affecting cardiac output."
+    }
+  },
+  "computer-basics": {
+    "id": "computer-basics",
+    "category": "community-health",
+    "subject": "certificate-nursing",
+    "title": "Introduction to Computer and Computing",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing Curriculum (2018); standard anatomy/physiology/nursing textbooks",
+    "sections": {
+      "definition": "A computer is an electronic device that accepts data, processes it, stores it, and outputs information. In nursing, computers support records, communication, and learning.",
+      "key_points": [
+        "Components: input, CPU, memory, output, storage",
+        "Hardware vs software",
+        "Operating systems (Windows, Android)",
+        "Computer packages: word processing, spreadsheets, presentations",
+        "Data security and confidentiality"
+      ],
+      "management_principles": "Components: input, CPU, memory, output, storage · Hardware vs software · Operating systems (Windows, Android) · Computer packages: word processing, spreadsheets, presentations · Data security and confidentiality",
+      "nursing_management": [
+        "Use computers for patient records safely",
+        "Protect patient data confidentiality",
+        "Basic typing and file management",
+        "Use word processing and spreadsheets for reports"
+      ],
+      "exam_points": "Define a computer, list components, and state uses of computers in healthcare."
+    }
   }
 }

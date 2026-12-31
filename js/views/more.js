@@ -3,6 +3,7 @@ export async function renderMore() {
   const wrap = el("div");
   wrap.innerHTML = `
     <h1>More</h1>
+    <a href="#/curriculum" class="list-item"><div class="list-item__main"><div class="list-item__icon">🎓</div><div><div class="list-item__title">Curriculum (Certificate in Nursing)</div><div class="list-item__meta">Full UNMEB modules <a href="#/search" class="list-item"> subtopics</div></div></div><span>›</span></a>
     <a href="#/search" class="list-item"><div class="list-item__main"><div class="list-item__icon">🔎</div><div><div class="list-item__title">Global Search</div><div class="list-item__meta">Topics, drugs, procedures, cases</div></div></div><span>›</span></a>
     <a href="#/progress" class="list-item"><div class="list-item__main"><div class="list-item__icon">📊</div><div><div class="list-item__title">My Progress</div><div class="list-item__meta">Stats, history, bookmarks</div></div></div><span>›</span></a>
     <a href="#/pharmacology" class="list-item"><div class="list-item__main"><div class="list-item__icon">💊</div><div><div class="list-item__title">Pharmacology Database</div><div class="list-item__meta">Search medicines and classes</div></div></div><span>›</span></a>

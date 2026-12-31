@@ -3075,5 +3075,1194 @@
       "patient_education": "Learn CPR.",
       "exam_points": "Adult CPR sequence and rates."
     }
+  },
+  "history-of-nursing": {
+    "id": "history-of-nursing",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "History of Nursing",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Nursing has evolved from informal caregiving to a professional discipline. Florence Nightingale is considered the founder of modern nursing. In Uganda, nursing training began during colonial times and is now regulated by the Uganda Nurses and Midwives Council.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Florence Nightingale — founder of modern nursing · Nursing evolved through religious and military care traditions · Uganda nursing regulated by UNMC (Uganda Nurses and Midwives Council) · UNMEB conducts examinations",
+      "nursing_management": [
+        "Understand the professional roots of nursing",
+        "Appreciate the nurse's role in modern healthcare"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Know Florence Nightingale's contribution, the role of UNMC and UNMEB, and the development of nursing in Uganda.",
+      "key_points": [
+        "Florence Nightingale — founder of modern nursing",
+        "Nursing evolved through religious and military care traditions",
+        "Uganda nursing regulated by UNMC (Uganda Nurses and Midwives Council)",
+        "UNMEB conducts examinations"
+      ]
+    }
+  },
+  "role-of-the-nurse": {
+    "id": "role-of-the-nurse",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "The Role of the Nurse",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The nurse provides holistic patient care, promotes health, prevents illness, restores health, and alleviates suffering.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Caregiver · Advocate · Educator · Communicator · Manager · Researcher · Change agent",
+      "nursing_management": [
+        "Patient advocacy is central",
+        "Maintain professional boundaries",
+        "Collaborate with the healthcare team"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "List and explain the roles of a professional nurse.",
+      "key_points": [
+        "Caregiver",
+        "Advocate",
+        "Educator",
+        "Communicator",
+        "Manager",
+        "Researcher",
+        "Change agent"
+      ]
+    }
+  },
+  "code-of-conduct": {
+    "id": "code-of-conduct",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Code of Conduct for Nurses",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A set of professional standards guiding nurses' behaviour and practice.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Maintain patient confidentiality · Provide safe, competent care · Respect patient dignity and autonomy · Follow professional boundaries · Report unsafe practice",
+      "nursing_management": [
+        "Follow UNMC code of conduct",
+        "Avoid discrimination",
+        "Maintain competence through continuous learning"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "List the main principles of the nurses' code of conduct.",
+      "key_points": [
+        "Maintain patient confidentiality",
+        "Provide safe, competent care",
+        "Respect patient dignity and autonomy",
+        "Follow professional boundaries",
+        "Report unsafe practice"
+      ]
+    }
+  },
+  "nursing-ethics": {
+    "id": "nursing-ethics",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Nursing Ethics and Etiquette",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Ethics are moral principles guiding nursing practice; etiquette refers to professional manners and conduct.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Autonomy · Beneficence · Non-maleficence · Justice · Confidentiality · Veracity",
+      "nursing_management": [
+        "Respect patient choices",
+        "Do no harm",
+        "Treat all patients fairly",
+        "Professional appearance and courtesy"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Name and explain the principles of nursing ethics.",
+      "key_points": [
+        "Autonomy",
+        "Beneficence",
+        "Non-maleficence",
+        "Justice",
+        "Confidentiality",
+        "Veracity"
+      ]
+    }
+  },
+  "medico-legal-issues": {
+    "id": "medico-legal-issues",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Medico-Legal Issues in Nursing",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Legal aspects of nursing practice, including accountability, negligence, and patient rights.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Negligence · Malpractice · Informed consent · Documentation · Confidentiality · Scope of practice",
+      "nursing_management": [
+        "Document all care accurately",
+        "Obtain informed consent per protocol",
+        "Practice within scope",
+        "Maintain confidentiality"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Define negligence, malpractice, and informed consent.",
+      "key_points": [
+        "Negligence",
+        "Malpractice",
+        "Informed consent",
+        "Documentation",
+        "Confidentiality",
+        "Scope of practice"
+      ]
+    }
+  },
+  "health-facility-team": {
+    "id": "health-facility-team",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Composition and Role of the Health Facility Team",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The healthcare team includes doctors, nurses, midwives, clinical officers, lab technicians, pharmacists, and support staff working together.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Doctor — diagnosis and prescribing · Nurse — care and monitoring · Pharmacist — drug dispensation · Lab technician — diagnostics · Support staff — logistics and hygiene",
+      "nursing_management": [
+        "Effective communication is essential",
+        "Respect each team member's role",
+        "Collaborate in patient care"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "List members of the health facility team and their roles.",
+      "key_points": [
+        "Doctor — diagnosis and prescribing",
+        "Nurse — care and monitoring",
+        "Pharmacist — drug dispensation",
+        "Lab technician — diagnostics",
+        "Support staff — logistics and hygiene"
+      ]
+    }
+  },
+  "patient-rights": {
+    "id": "patient-rights",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Patient's Rights",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Fundamental rights patients have when receiving healthcare.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Right to informed consent · Right to confidentiality · Right to respectful care · Right to information · Right to refuse treatment (with legal limits) · Right to complain",
+      "nursing_management": [
+        "Explain procedures",
+        "Protect privacy",
+        "Respect autonomy"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "List patient rights in Uganda.",
+      "key_points": [
+        "Right to informed consent",
+        "Right to confidentiality",
+        "Right to respectful care",
+        "Right to information",
+        "Right to refuse treatment (with legal limits)",
+        "Right to complain"
+      ]
+    }
+  },
+  "nurses-rights": {
+    "id": "nurses-rights",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Nurses' Rights",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The professional rights of nurses in the workplace.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Right to safe working conditions · Right to fair pay · Right to professional development · Right to be treated with respect · Right to refuse unsafe practice",
+      "nursing_management": [
+        "Advocate for safe staffing",
+        "Report unsafe conditions"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "List the rights of a nurse in the workplace.",
+      "key_points": [
+        "Right to safe working conditions",
+        "Right to fair pay",
+        "Right to professional development",
+        "Right to be treated with respect",
+        "Right to refuse unsafe practice"
+      ]
+    }
+  },
+  "nursing-and-law": {
+    "id": "nursing-and-law",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Nursing and the Law",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Legal frameworks governing nursing practice in Uganda.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Nurses and Midwives Council Act · Scope of practice · Licensing and registration · Mandatory reporting · Legal accountability",
+      "nursing_management": [
+        "Practice within legal scope",
+        "Maintain valid license",
+        "Report notifiable diseases"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Explain how the law regulates nursing practice in Uganda.",
+      "key_points": [
+        "Nurses and Midwives Council Act",
+        "Scope of practice",
+        "Licensing and registration",
+        "Mandatory reporting",
+        "Legal accountability"
+      ]
+    }
+  },
+  "nursing-standards": {
+    "id": "nursing-standards",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Nursing Standards and Qualities of a Nurse",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Standards are agreed levels of care; qualities are personal attributes expected of a nurse.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Professional competence · Compassion and empathy · Patience · Honesty · Punctuality · Good communication · Teamwork",
+      "nursing_management": [
+        "Continuously update skills",
+        "Maintain professional appearance",
+        "Be reliable"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "List the qualities of a good nurse and the nursing standards.",
+      "key_points": [
+        "Professional competence",
+        "Compassion and empathy",
+        "Patience",
+        "Honesty",
+        "Punctuality",
+        "Good communication",
+        "Teamwork"
+      ]
+    }
+  },
+  "infection-prevention": {
+    "id": "infection-prevention",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Infection Prevention and Control",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Measures taken to prevent and control the spread of infection in healthcare settings.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Hand hygiene · Use of PPE · Safe waste disposal · Aseptic technique · Isolation precautions · Environmental cleaning · Immunisation",
+      "nursing_management": [
+        "Perform hand hygiene at WHO 5 moments",
+        "Follow aseptic technique",
+        "Dispose sharps safely"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "State the principles of infection prevention and control.",
+      "key_points": [
+        "Hand hygiene",
+        "Use of PPE",
+        "Safe waste disposal",
+        "Aseptic technique",
+        "Isolation precautions",
+        "Environmental cleaning",
+        "Immunisation"
+      ]
+    }
+  },
+  "principles-nursing-procedures": {
+    "id": "principles-nursing-procedures",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "General Principles and Rules of Nursing Procedures",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Core rules that apply to every nursing procedure to ensure safety and effectiveness.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Explain procedure to patient · Gather equipment · Perform hand hygiene · Maintain privacy · Maintain aseptic technique where needed · Ensure patient safety · Document accurately",
+      "nursing_management": [
+        "Check doctor's order where required",
+        "Check patient identity",
+        "Check allergies",
+        "Follow institutional protocol"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "List the general principles of nursing procedures.",
+      "key_points": [
+        "Explain procedure to patient",
+        "Gather equipment",
+        "Perform hand hygiene",
+        "Maintain privacy",
+        "Maintain aseptic technique where needed",
+        "Ensure patient safety",
+        "Document accurately"
+      ]
+    }
+  },
+  "hospital-economy": {
+    "id": "hospital-economy",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Hospital Economy",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The efficient and economical use of hospital resources (equipment, supplies, time) to provide quality care.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Avoid waste of supplies · Proper use of equipment · Cost-effective care · Maintain records of stock · Prevent damage/loss of equipment",
+      "nursing_management": [
+        "Use resources wisely",
+        "Report damaged equipment",
+        "Maintain inventory"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Explain the importance of hospital economy in nursing.",
+      "key_points": [
+        "Avoid waste of supplies",
+        "Proper use of equipment",
+        "Cost-effective care",
+        "Maintain records of stock",
+        "Prevent damage/loss of equipment"
+      ]
+    }
+  },
+  "ppe-use": {
+    "id": "ppe-use",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Use of Personal Protective Equipment (PPE)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "PPE protects healthcare workers from exposure to infectious agents and hazardous materials.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Gloves · Gowns/aprons · Masks · Eye protection · Proper donning and doffing order · Safe disposal",
+      "nursing_management": [
+        "Select PPE according to task",
+        "Follow donning/doffing sequence",
+        "Hand hygiene before/after"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "List types of PPE and explain how to use them correctly.",
+      "key_points": [
+        "Gloves",
+        "Gowns/aprons",
+        "Masks",
+        "Eye protection",
+        "Proper donning and doffing order",
+        "Safe disposal"
+      ]
+    }
+  },
+  "ward-cleaning": {
+    "id": "ward-cleaning",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Routine and Weekly Cleaning of the Ward",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Scheduled cleaning to maintain a clean, safe, infection-free patient environment.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Damp dusting · Floor cleaning · Bed cleaning · Toilet/bathroom cleaning · Cleaning of windows and vents · Weekly deep cleaning",
+      "nursing_management": [
+        "Use appropriate disinfectants",
+        "Clean from clean to dirty areas",
+        "Maintain cleaning records"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Describe routine and weekly cleaning procedures.",
+      "key_points": [
+        "Damp dusting",
+        "Floor cleaning",
+        "Bed cleaning",
+        "Toilet/bathroom cleaning",
+        "Cleaning of windows and vents",
+        "Weekly deep cleaning"
+      ]
+    }
+  },
+  "waste-management": {
+    "id": "waste-management",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Waste Management and Disposal",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Safe handling and disposal of healthcare waste to prevent infection and environmental harm.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Types: general, infectious, sharps, chemical, radioactive · Sharps disposal in puncture-proof containers · Infectious waste incineration/autoclaving · Segregation at source",
+      "nursing_management": [
+        "Never recap needles",
+        "Use correct waste bags (yellow for infectious, black for general)",
+        "Dispose sharps immediately"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Classify healthcare waste and describe safe disposal.",
+      "key_points": [
+        "Types: general, infectious, sharps, chemical, radioactive",
+        "Sharps disposal in puncture-proof containers",
+        "Infectious waste incineration/autoclaving",
+        "Segregation at source"
+      ]
+    }
+  },
+  "isolation-infectious": {
+    "id": "isolation-infectious",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Isolation of Infectious Patients",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Separating infectious patients to prevent transmission of infection to others.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Standard precautions · Contact precautions · Droplet precautions · Airborne precautions · Protective isolation",
+      "nursing_management": [
+        "Use appropriate PPE",
+        "Limit movement",
+        "Clean environment",
+        "Educate visitors"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Explain types of isolation and precautions for each.",
+      "key_points": [
+        "Standard precautions",
+        "Contact precautions",
+        "Droplet precautions",
+        "Airborne precautions",
+        "Protective isolation"
+      ]
+    }
+  },
+  "causes-of-infection": {
+    "id": "causes-of-infection",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Causes of Infection",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Infection occurs when pathogenic microorganisms enter the body and multiply, causing illness.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Bacteria · Viruses · Fungi · Parasites · Chain of infection: source → portal of exit → transmission → portal of entry → susceptible host",
+      "nursing_management": [
+        "Break the chain at any point",
+        "Hand hygiene",
+        "Aseptic technique"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Describe the chain of infection and how to break it.",
+      "key_points": [
+        "Bacteria",
+        "Viruses",
+        "Fungi",
+        "Parasites",
+        "Chain of infection: source → portal of exit → transmission → portal of entry → susceptible host"
+      ]
+    }
+  },
+  "medical-waste": {
+    "id": "medical-waste",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Medical Waste Disposal and Management",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Safe handling and disposal of waste generated from healthcare activities.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Segregation at source · Color-coded bags/containers · Sharps container for needles/blades · Incineration or autoclaving · Final disposal",
+      "nursing_management": [
+        "Wear gloves",
+        "Do not mix waste types",
+        "Never recap needles",
+        "Report spills per protocol"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Describe safe medical waste management.",
+      "key_points": [
+        "Segregation at source",
+        "Color-coded bags/containers",
+        "Sharps container for needles/blades",
+        "Incineration or autoclaving",
+        "Final disposal"
+      ]
+    }
+  },
+  "cleaning-methods": {
+    "id": "cleaning-methods",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Cleaning Methods",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Physical and chemical methods to remove dirt and microorganisms from surfaces and equipment.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Dry cleaning (dusting, sweeping) · Damp cleaning (mopping, wiping) · Deep cleaning · Disinfection · Sterilisation",
+      "nursing_management": [
+        "Clean from clean to dirty",
+        "Use appropriate disinfectant",
+        "Allow contact time",
+        "Rinse where required"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Differentiate cleaning, disinfection, and sterilisation.",
+      "key_points": [
+        "Dry cleaning (dusting, sweeping)",
+        "Damp cleaning (mopping, wiping)",
+        "Deep cleaning",
+        "Disinfection",
+        "Sterilisation"
+      ]
+    }
+  },
+  "principles-patient-care": {
+    "id": "principles-patient-care",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "General Principles in Patient Care",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Core principles guiding safe, respectful, effective nursing care.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Assess patient · Individualised care · Safety · Privacy and dignity · Maintain hygiene · Provide comfort · Communication · Documentation",
+      "nursing_management": [
+        "Involve patient and family",
+        "Follow plan of care",
+        "Maintain aseptic technique",
+        "Report changes"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "List the general principles in patient care.",
+      "key_points": [
+        "Assess patient",
+        "Individualised care",
+        "Safety",
+        "Privacy and dignity",
+        "Maintain hygiene",
+        "Provide comfort",
+        "Communication",
+        "Documentation"
+      ]
+    }
+  },
+  "body-mechanics": {
+    "id": "body-mechanics",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Body Mechanics and Positions in Nursing",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Body mechanics is the safe use of body movements to prevent injury; positions are ways of aligning patients for comfort and treatment.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Safe lifting technique · Avoid twisting · Bend knees not back · Keep load close · Positions: supine, prone, lateral, Fowler's, Trendelenburg, Sims",
+      "nursing_management": [
+        "Use assistive devices",
+        "Ask for help with heavy lifting",
+        "Explain position changes",
+        "Check skin for pressure areas"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Describe correct lifting technique and list common nursing positions.",
+      "key_points": [
+        "Safe lifting technique",
+        "Avoid twisting",
+        "Bend knees not back",
+        "Keep load close",
+        "Positions: supine, prone, lateral, Fowler's, Trendelenburg, Sims"
+      ]
+    }
+  },
+  "lifting-positioning": {
+    "id": "lifting-positioning",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Lifting and Positioning a Patient",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Moving a patient safely from one position to another to maintain comfort and prevent complications.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Assess patient's mobility · Use correct body mechanics · Explain procedure · Use appropriate equipment · Prevent falls and pressure injuries",
+      "nursing_management": [
+        "Turn patient every 2 hours",
+        "Check circulation and skin",
+        "Maintain alignment",
+        "Document position changes"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Outline steps for safely turning and positioning a patient.",
+      "key_points": [
+        "Assess patient's mobility",
+        "Use correct body mechanics",
+        "Explain procedure",
+        "Use appropriate equipment",
+        "Prevent falls and pressure injuries"
+      ]
+    }
+  },
+  "tepid-sponging": {
+    "id": "tepid-sponging",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Tepid Sponging",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Application of lukewarm water to the body to lower high fever by evaporation.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Use lukewarm water (not cold) · Sponge forehead, neck, axillae, groin · Monitor temperature · Provide privacy · Avoid shivering",
+      "nursing_management": [
+        "Continue until fever reduces",
+        "Ensure patient is comfortable",
+        "Document temperature",
+        "Watch for febrile convulsions in children"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Describe the procedure and rationale for tepid sponging.",
+      "key_points": [
+        "Use lukewarm water (not cold)",
+        "Sponge forehead, neck, axillae, groin",
+        "Monitor temperature",
+        "Provide privacy",
+        "Avoid shivering"
+      ]
+    }
+  },
+  "vital-observations": {
+    "id": "vital-observations",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Vital Observations (TPR, BP, Pulse, Respiration)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Measurement of temperature, pulse, respiration, blood pressure, and oxygen saturation to monitor patient condition.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Temperature 36.5–37.5°C · Pulse 60–100 bpm · Respirations 12–20/min · BP <120/80 mmHg normal · SpO2 95–100%",
+      "nursing_management": [
+        "Record accurately",
+        "Report abnormal values",
+        "Ensure rest before measurement",
+        "Use correct equipment"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "State normal ranges and describe how to measure each vital sign.",
+      "key_points": [
+        "Temperature 36.5–37.5°C",
+        "Pulse 60–100 bpm",
+        "Respirations 12–20/min",
+        "BP <120/80 mmHg normal",
+        "SpO2 95–100%"
+      ]
+    }
+  },
+  "feeding-patients": {
+    "id": "feeding-patients",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Adequate Feeding of Patients",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Assisting or providing nutrition to patients according to their condition and needs.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Assess nutritional needs · Position upright · Offer small frequent feeds · Provide oral hygiene · Record intake and output · Assist if unable to feed",
+      "nursing_management": [
+        "Check food allergies",
+        "Enteral feeding if unable to eat",
+        "Monitor for aspiration",
+        "Encourage independence where possible"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "State principles of feeding patients.",
+      "key_points": [
+        "Assess nutritional needs",
+        "Position upright",
+        "Offer small frequent feeds",
+        "Provide oral hygiene",
+        "Record intake and output",
+        "Assist if unable to feed"
+      ]
+    }
+  },
+  "bladder-bowel-care": {
+    "id": "bladder-bowel-care",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Bladder and Bowel Care",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Assisting patients to maintain normal elimination and hygiene.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Provide bedpan/urinal or commode · Maintain privacy · Ensure hygiene · Monitor frequency and characteristics · Record intake/output and stool pattern",
+      "nursing_management": [
+        "Encourage fluids",
+        "Prevent constipation",
+        "Catheter care if needed",
+        "Report abnormal urine/stool"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Explain how to assist a patient with bladder and bowel elimination.",
+      "key_points": [
+        "Provide bedpan/urinal or commode",
+        "Maintain privacy",
+        "Ensure hygiene",
+        "Monitor frequency and characteristics",
+        "Record intake/output and stool pattern"
+      ]
+    }
+  },
+  "flatus-tube": {
+    "id": "flatus-tube",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Passing a Flatus Tube",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Insertion of a rectal tube to relieve abdominal distension by releasing flatus.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Indications: abdominal distension/bloating · Equipment: flatus tube, lubricant, gloves, kidney dish · Explain procedure · Maintain privacy · Insert gently 10–15 cm · Observe for relief",
+      "nursing_management": [
+        "Aseptic technique",
+        "Lubricate tip",
+        "Stop if resistance/pain",
+        "Document flatus passed"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Describe the procedure for passing a flatus tube.",
+      "key_points": [
+        "Indications: abdominal distension/bloating",
+        "Equipment: flatus tube, lubricant, gloves, kidney dish",
+        "Explain procedure",
+        "Maintain privacy",
+        "Insert gently 10–15 cm",
+        "Observe for relief"
+      ]
+    }
+  },
+  "enema-administration": {
+    "id": "enema-administration",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Administration of Enema",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Instillation of fluid into the rectum to relieve constipation or prepare the bowel for examination.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Types: cleansing, retention, carminative · Solutions per protocol · Position: left lateral (Sims') · Temperature of solution · Insert gently",
+      "nursing_management": [
+        "Explain procedure",
+        "Maintain privacy",
+        "Monitor for cramps",
+        "Encourage retention if retention enema",
+        "Document result"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Describe the procedure and precautions for administering an enema.",
+      "key_points": [
+        "Types: cleansing, retention, carminative",
+        "Solutions per protocol",
+        "Position: left lateral (Sims')",
+        "Temperature of solution",
+        "Insert gently"
+      ]
+    }
+  },
+  "ward-report": {
+    "id": "ward-report",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Ward Report",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Structured communication of patient information between shifts for continuity of care.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Use SBAR (Situation, Background, Assessment, Recommendation) · Include changes in condition · Report critical labs/results · Document handover",
+      "nursing_management": [
+        "Be concise, accurate, complete",
+        "Include patient safety concerns",
+        "Ensure closed-loop communication"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Explain the importance and structure of a ward report.",
+      "key_points": [
+        "Use SBAR (Situation, Background, Assessment, Recommendation)",
+        "Include changes in condition",
+        "Report critical labs/results",
+        "Document handover"
+      ]
+    }
+  },
+  "bed-making": {
+    "id": "bed-making",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Bed Making",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Preparation of a clean, comfortable, safe bed for patient care.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Types: simple/empty bed, occupied bed · Use clean linen · Avoid shaking linen · Tuck corners neatly · Maintain privacy",
+      "nursing_management": [
+        "Hand hygiene before/after",
+        "Avoid cross-contamination",
+        "Check for pressure risk",
+        "Comfort patient"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Describe how to make an unoccupied bed and an occupied bed.",
+      "key_points": [
+        "Types: simple/empty bed, occupied bed",
+        "Use clean linen",
+        "Avoid shaking linen",
+        "Tuck corners neatly",
+        "Maintain privacy"
+      ]
+    }
+  },
+  "bed-bath": {
+    "id": "bed-bath",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Bed Bath",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Cleaning the whole body of a bedridden patient to maintain hygiene and comfort.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Explain procedure · Maintain privacy · Use warm water · Wash from clean to dirty (face → feet) · Dry skin well · Clean perineum last",
+      "nursing_management": [
+        "Maintain patient dignity",
+        "Assess skin for pressure sores",
+        "Check for IVs/catheters",
+        "Document findings"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Outline the procedure for a bed bath.",
+      "key_points": [
+        "Explain procedure",
+        "Maintain privacy",
+        "Use warm water",
+        "Wash from clean to dirty (face → feet)",
+        "Dry skin well",
+        "Clean perineum last"
+      ]
+    }
+  },
+  "oral-care": {
+    "id": "oral-care",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Oral / Mouth Care",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Cleaning the mouth, teeth, gums, and lips to maintain hygiene and comfort.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Assess mouth · Use soft toothbrush or swab · Clean tongue and gums · Moisturise lips · Handle unconscious patient carefully",
+      "nursing_management": [
+        "Prevent aspiration",
+        "Do not force mouth open",
+        "Check for mouth ulcers",
+        "Document"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Explain oral care for conscious and unconscious patients.",
+      "key_points": [
+        "Assess mouth",
+        "Use soft toothbrush or swab",
+        "Clean tongue and gums",
+        "Moisturise lips",
+        "Handle unconscious patient carefully"
+      ]
+    }
+  },
+  "pressure-sores": {
+    "id": "pressure-sores",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Care and Treatment of Pressure Sores",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Pressure sores (pressure injuries) are areas of skin/tissue damage caused by prolonged pressure.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Common sites: sacrum, heels, hips, elbows, shoulders · Stages 1–4 · Prevention: turn every 2 hours, pressure-relieving mattress, skin care, nutrition",
+      "nursing_management": [
+        "Assess skin regularly",
+        "Keep skin clean and dry",
+        "Use pressure-relieving devices",
+        "Dress wounds aseptically",
+        "Refer if severe"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Identify pressure sore sites, stages, prevention, and care.",
+      "key_points": [
+        "Common sites: sacrum, heels, hips, elbows, shoulders",
+        "Stages 1–4",
+        "Prevention: turn every 2 hours, pressure-relieving mattress, skin care, nutrition"
+      ]
+    }
+  },
+  "eye-ear-nose-care": {
+    "id": "eye-ear-nose-care",
+    "category": "nursing-fundamentals",
+    "subject": "foundations-nursing",
+    "title": "Eye, Ear, and Nose Care",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Hygiene care for eyes, ears, and nose to prevent infection and maintain cleanliness.",
+      "causes": "",
+      "risk_factors": [],
+      "pathophysiology": "",
+      "clinical_manifestations": [],
+      "investigations": [],
+      "management_principles": "Clean eyes from inner to outer canthus · Clean ears outer only (no deep swabs) · Clean nose gently · Use separate swabs for each eye · Use correct solutions per protocol",
+      "nursing_management": [
+        "Maintain aseptic technique",
+        "Check for discharge, redness",
+        "Document findings",
+        "Refer if abnormal"
+      ],
+      "complications": [],
+      "prevention": [],
+      "patient_education": "",
+      "exam_points": "Describe eye, ear, and nose care procedures.",
+      "key_points": [
+        "Clean eyes from inner to outer canthus",
+        "Clean ears outer only (no deep swabs)",
+        "Clean nose gently",
+        "Use separate swabs for each eye",
+        "Use correct solutions per protocol"
+      ]
+    }
   }
 }

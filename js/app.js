@@ -14,6 +14,7 @@ import { renderSearch } from "./views/search.js";
 import { renderProgress } from "./views/progress.js";
 import { renderPage } from "./views/pages.js";
 import { renderMore } from "./views/more.js";
+import { renderCurriculum } from "./views/curriculum.js";
 
 Theme.init();
 Offline.init();
@@ -32,6 +33,7 @@ const router = new Router({
   search: renderSearch,
   progress: renderProgress,
   page: renderPage,
+  curriculum: renderCurriculum,
   more: renderMore
 });
 

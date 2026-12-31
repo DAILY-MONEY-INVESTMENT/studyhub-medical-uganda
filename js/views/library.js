@@ -130,6 +130,7 @@ export async function renderTopic(topicId) {
   const sections = t.sections || {};
   const labels = {
     definition: "Definition",
+    key_points: "Key Points",
     structure: "Structure",
     function: "Function",
     causes: "Causes",

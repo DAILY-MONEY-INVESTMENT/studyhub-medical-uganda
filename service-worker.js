@@ -1,4 +1,4 @@
-const CACHE = "studyhub-v1-content-pack2";
+const CACHE = "studyhub-v1-curriculum-v1";
 const SHELL = [
   "./", "./index.html", "./manifest.json",
   "./css/style.css", "./css/layout.css", "./css/components.css", "./css/dark-mode.css",
@@ -10,9 +10,11 @@ const SHELL = [
   "./js/views/calculators.js", "./js/views/pharmacology.js", "./js/views/cases.js",
   "./js/views/procedures.js", "./js/views/documentation.js", "./js/views/dictionary.js",
   "./js/views/search.js", "./js/views/progress.js", "./js/views/pages.js", "./js/views/more.js",
+  "./js/views/curriculum.js",
   "./data/categories.json", "./data/subjects.json", "./data/topics.json",
   "./data/pharmacology.json", "./data/procedures.json", "./data/cases.json",
   "./data/questions/bank.json",
+  "./data/curriculum/nursing-cert.json",
   "./assets/images/logo.svg", "./assets/icons/favicon.svg",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",

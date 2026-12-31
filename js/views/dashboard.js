@@ -25,6 +25,7 @@ export async function renderDashboard() {
       ${currentProgram
         ? `<p class="muted" style="font-size:0.85rem;margin-top:6px;">Library and learning content are tailored to <strong>${Program.name(currentProgram)}</strong>.</p>
            <a href="#/library" class="btn btn--primary btn--block mt-3">Open My Library</a>
+           <a href="#/curriculum" class="btn btn--secondary btn--block mt-2">Open Curriculum</a>
            <button id="change-program" class="btn btn--secondary btn--block mt-2">Change Program</button>`
         : `<p class="muted" style="font-size:0.85rem;margin-top:6px;">Choose your program to get tailored content.</p>
            <div id="program-list" class="mt-3"></div>`}

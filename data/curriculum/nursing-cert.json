@@ -102,7 +102,11 @@
                 {
                   "name": "Computer",
                   "subtopics": [
-                    "computer-basics"
+                    "computer-basics",
+                    "computer-io-devices",
+                    "computer-storage-devices",
+                    "computer-software",
+                    "computer-viruses"
                   ]
                 }
               ]

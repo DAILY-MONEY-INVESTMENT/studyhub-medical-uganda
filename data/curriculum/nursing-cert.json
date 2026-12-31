@@ -271,24 +271,10 @@
               "title": "Surgical Nursing (I) and Gynaecological Nursing",
               "sections": [
                 {
-                  "name": "Surgical Nursing I",
+                  "name": "Surgical Nursing (I) — Official Notes",
                   "subtopics": [
-                    "surgical-infections",
-                    "surgical-shock",
-                    "burns",
-                    "haemorrhage",
-                    "blood-transfusion",
-                    "fluid-electrolyte",
-                    "tumours",
-                    "fractures",
-                    "wounds"
-                  ]
-                },
-                {
-                  "name": "Gynaecological Nursing",
-                  "subtopics": [
-                    "gynaecological-conditions",
-                    "menstrual-disorders"
+                    "surgical-nursing-2-1-part1",
+                    "surgical-nursing-2-1-part2"
                   ]
                 }
               ]

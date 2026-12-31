@@ -76,7 +76,6 @@ export async function renderCategory(categoryId) {
   const program = Program.get();
   const highlights = Program.highlightedSubjects(program);
 
-  // Sort highlighted subjects first for the selected program
   if (highlights.length) {
     subjects = [...subjects].sort((a, b) => {
       const ai = highlights.indexOf(a.id);
@@ -127,6 +126,32 @@ export async function renderTopic(topicId) {
   }
   Progress.recordTopicView(topicId);
 
+  const backHref = t.category ? `#/library/${t.category}` : "#/library";
+  const backLabel = t.category ? `‹ Back to ${t.category.replace(/-/g, " ")}` : "‹ Back to Library";
+  const isBookmarked = Bookmarks.isBookmarked(topicId);
+
+  // RICH HTML RENDERER (textbook style like Nurses Revision Uganda)
+  if (t.rich_html) {
+    wrap.innerHTML = `
+      <a class="back-link" href="${backHref}">${backLabel}</a>
+      <div class="flex justify-between items-center" style="margin-bottom:10px;gap:8px;">
+        <h1 style="margin:0;">${t.title}</h1>
+        <button id="bm-btn" class="btn btn--secondary btn--sm">${isBookmarked ? "★ Saved" : "☆ Save"}</button>
+      </div>
+      <div class="disclaimer-box">
+        <strong>Review status:</strong> ${t.review_status || "needs-medical-review"} · <strong>Reference:</strong> ${t.reference || "UNMEB Curriculum; standard textbooks"}
+      </div>
+      <div class="topic-rich">${t.rich_html}</div>
+    `;
+    const bmBtn = wrap.querySelector("#bm-btn");
+    bmBtn.addEventListener("click", () => {
+      const now = Bookmarks.toggle(topicId);
+      bmBtn.textContent = now ? "★ Saved" : "☆ Save";
+    });
+    return wrap;
+  }
+
+  // STANDARD SECTION RENDERER
   const sections = t.sections || {};
   const labels = {
     definition: "Definition",
@@ -146,16 +171,14 @@ export async function renderTopic(topicId) {
     exam_points: "Examination Points"
   };
 
-  const isBookmarked = Bookmarks.isBookmarked(topicId);
-
   wrap.innerHTML = `
-    <a class="back-link" href="#/library/${t.category}">‹ Back to ${t.category.replace(/-/g, " ")}</a>
+    <a class="back-link" href="${backHref}">${backLabel}</a>
     <div class="flex justify-between items-center" style="margin-bottom:10px;">
       <h1 style="margin:0;">${t.title}</h1>
       <button id="bm-btn" class="btn btn--secondary btn--sm">${isBookmarked ? "★ Saved" : "☆ Save"}</button>
     </div>
     <div class="disclaimer-box">
-      <strong>Review status:</strong> ${t.review_status || "draft"} · <strong>Reference:</strong> ${t.reference || "Uganda Clinical Guidelines / WHO / recognised textbooks"}
+      <strong>Review status:</strong> ${t.review_status || "draft"} · <strong>Reference:</strong> ${t.reference || "Pending verification"}
     </div>
     <div id="topic-sections"></div>
   `;

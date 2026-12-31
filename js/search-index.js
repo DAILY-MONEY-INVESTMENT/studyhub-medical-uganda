@@ -6,7 +6,7 @@ export async function buildSearchIndex() {
   try {
     const topics = await (await fetch("./data/topics.json")).json();
     Object.values(topics).forEach(t => index.push({
-      type: "Topic", title: t.title, route: `#/topic/${t.id}`, text: `${t.title} ${Object.values(t.sections || {}).flat().join(" ")}`.toLowerCase()
+      type: "Topic", title: t.title, route: `#/topic/${t.id}`, text: `${t.title} ${Object.values(t.sections || {}).flat().join(" ")} ${(t.rich_html || "").replace(/<[^>]+>/g, " ")}`.toLowerCase()
     }));
   } catch {}
   try {

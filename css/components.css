@@ -61,3 +61,60 @@ label input, label select { display: block; width: 100%; padding: 8px 10px; bord
 .ad-slot { margin: 12px 0; min-height: 50px; border-radius: 8px; background: var(--surface-alt); }
 #floating-install-btn { -webkit-tap-highlight-color: transparent; }
 #floating-install-btn:active { transform: scale(0.97); }
+/* Rich Textbook Notes */
+.topic-rich h2 {
+  font-size: 1.15rem;
+  color: var(--teal-dark);
+  border-bottom: 2px solid var(--teal);
+  padding-bottom: 4px;
+  margin-top: 22px;
+  margin-bottom: 10px;
+}
+.topic-rich h3 {
+  font-size: 1rem;
+  color: var(--navy);
+  margin-top: 16px;
+  margin-bottom: 6px;
+}
+.topic-rich p { margin-bottom: 10px; line-height: 1.65; }
+.topic-rich ul, .topic-rich ol { margin: 6px 0 12px 20px; padding: 0; }
+.topic-rich li { margin-bottom: 5px; line-height: 1.55; }
+.topic-rich table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 16px;
+  font-size: 0.88rem;
+  display: block;
+  overflow-x: auto;
+}
+.topic-rich th, .topic-rich td {
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.topic-rich th {
+  background: var(--light-blue);
+  color: var(--navy);
+  font-weight: 700;
+}
+.topic-rich .note-box {
+  background: var(--surface-alt);
+  border-left: 4px solid var(--teal);
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin: 10px 0 14px;
+  font-size: 0.9rem;
+}
+.topic-rich .exam-box {
+  background: #FFF8E1;
+  border-left: 4px solid var(--warning);
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin: 14px 0;
+  font-size: 0.9rem;
+}
+[data-theme="dark"] .topic-rich .exam-box {
+  background: #332A14;
+  color: #FFE082;
+}

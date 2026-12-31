@@ -1,4 +1,4 @@
-const CACHE = "studyhub-v1-quiz-170";
+const CACHE = "studyhub-v1-content-pack2";
 const SHELL = [
   "./", "./index.html", "./manifest.json",
   "./css/style.css", "./css/layout.css", "./css/components.css", "./css/dark-mode.css",

@@ -276,42 +276,28 @@
   "wound-dressing": {
     "id": "wound-dressing",
     "category": "clinical-procedures",
-    "subject": "basic-procedures",
+    "subject": "certificate-nursing",
     "title": "Wound Dressing",
     "review_status": "needs-medical-review",
-    "reference": "Uganda Clinical Guidelines; WHO; recognised nursing/medical textbooks",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
     "sections": {
       "definition": "Wound dressing is cleaning, protecting, and covering a wound to promote healing.",
-      "causes": "Wounds from trauma, surgery, ulcers",
-      "risk_factors": [
-        "Infection",
-        "Poor technique"
+      "key_points": [
+        "Aseptic non-touch technique",
+        "Clean from clean to dirty",
+        "Choose appropriate dressing",
+        "Provide pain relief before procedure",
+        "Document wound"
       ],
-      "pathophysiology": "Aseptic technique prevents infection; dressing maintains moist environment.",
-      "clinical_manifestations": [
-        "Healthy granulation; reducing wound"
-      ],
-      "investigations": [
-        "Wound assessment",
-        "Swab if infected"
-      ],
-      "management_principles": "Aseptic non-touch technique; appropriate dressing; pain relief before procedure.",
+      "management_principles": "Aseptic non-touch technique · Clean from clean to dirty · Choose appropriate dressing · Provide pain relief before procedure · Document wound",
       "nursing_management": [
-        "Prepare trolley",
         "Explain procedure",
+        "Gather sterile equipment",
+        "Perform hand hygiene",
         "Use ANTT",
-        "Document"
+        "Monitor healing"
       ],
-      "complications": [
-        "Infection",
-        "Delayed healing"
-      ],
-      "prevention": [
-        "Hand hygiene",
-        "Aseptic technique"
-      ],
-      "patient_education": "Keep dressing dry; report signs of infection.",
-      "exam_points": "Steps of wound dressing using ANTT."
+      "exam_points": "Describe steps of wound dressing using aseptic technique."
     }
   },
   "cell-structure": {
@@ -4263,6 +4249,834 @@
         "Use separate swabs for each eye",
         "Use correct solutions per protocol"
       ]
+    }
+  },
+  "respiratory-system": {
+    "id": "respiratory-system",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Respiratory System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The respiratory system delivers oxygen to the body and removes carbon dioxide through the lungs and airways.",
+      "key_points": [
+        "Upper airway: nose, pharynx, larynx",
+        "Lower airway: trachea, bronchi, lungs",
+        "Alveoli — gas exchange",
+        "Diaphragm and intercostal muscles — breathing",
+        "Normal adult rate: 12–20/min"
+      ],
+      "management_principles": "Upper airway: nose, pharynx, larynx · Lower airway: trachea, bronchi, lungs · Alveoli — gas exchange · Diaphragm and intercostal muscles — breathing · Normal adult rate: 12–20/min",
+      "nursing_management": [
+        "Monitor respiratory rate and depth",
+        "Observe for cyanosis",
+        "Maintain airway patency",
+        "Position for comfort"
+      ],
+      "exam_points": "Describe structures and functions of the respiratory system."
+    }
+  },
+  "digestive-system": {
+    "id": "digestive-system",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Digestive System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The digestive system ingests, digests, absorbs nutrients, and eliminates waste.",
+      "key_points": [
+        "Mouth, oesophagus, stomach",
+        "Small intestine — main absorption",
+        "Large intestine — water absorption, faeces",
+        "Liver — bile, metabolism",
+        "Pancreas — digestive enzymes"
+      ],
+      "management_principles": "Mouth, oesophagus, stomach · Small intestine — main absorption · Large intestine — water absorption, faeces · Liver — bile, metabolism · Pancreas — digestive enzymes",
+      "nursing_management": [
+        "Assist with feeding",
+        "Monitor bowel pattern",
+        "Provide oral care",
+        "Observe for vomiting or blood in stool"
+      ],
+      "exam_points": "Trace digestion pathway and describe organ functions."
+    }
+  },
+  "urinary-system": {
+    "id": "urinary-system",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Urinary System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The urinary system filters blood, removes waste as urine, and maintains fluid and electrolyte balance.",
+      "key_points": [
+        "Kidneys — filtration, urine formation",
+        "Ureters — transport urine",
+        "Bladder — storage",
+        "Urethra — elimination",
+        "Normal urine output ~30 mL/hr"
+      ],
+      "management_principles": "Kidneys — filtration, urine formation · Ureters — transport urine · Bladder — storage · Urethra — elimination · Normal urine output ~30 mL/hr",
+      "nursing_management": [
+        "Monitor urine output",
+        "Maintain fluid balance chart",
+        "Provide catheter care",
+        "Observe urine colour and clarity"
+      ],
+      "exam_points": "Identify urinary structures and describe kidney function."
+    }
+  },
+  "nervous-system": {
+    "id": "nervous-system",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Nervous System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The nervous system controls body functions through the brain, spinal cord, and nerves.",
+      "key_points": [
+        "Central nervous system — brain and spinal cord",
+        "Peripheral nervous system — cranial and spinal nerves",
+        "Neurons transmit impulses",
+        "Autonomic nervous system — involuntary control"
+      ],
+      "management_principles": "Central nervous system — brain and spinal cord · Peripheral nervous system — cranial and spinal nerves · Neurons transmit impulses · Autonomic nervous system — involuntary control",
+      "nursing_management": [
+        "Assess conscious level (GCS)",
+        "Monitor for neurological changes",
+        "Maintain safety for confused patients"
+      ],
+      "exam_points": "Describe CNS and PNS structure, function, and assessment."
+    }
+  },
+  "endocrine-system": {
+    "id": "endocrine-system",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Endocrine System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Endocrine glands release hormones controlling growth, metabolism, and reproduction.",
+      "key_points": [
+        "Pituitary — master gland",
+        "Thyroid — metabolism",
+        "Adrenals — stress response",
+        "Pancreas — insulin and glucagon",
+        "Gonads — sex hormones"
+      ],
+      "management_principles": "Pituitary — master gland · Thyroid — metabolism · Adrenals — stress response · Pancreas — insulin and glucagon · Gonads — sex hormones",
+      "nursing_management": [
+        "Monitor blood glucose",
+        "Recognise hormonal imbalance signs",
+        "Educate on hormonal medications"
+      ],
+      "exam_points": "Identify major endocrine glands and their hormones."
+    }
+  },
+  "reproductive-system": {
+    "id": "reproductive-system",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Reproductive System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The reproductive system produces gametes and sex hormones for reproduction.",
+      "key_points": [
+        "Male: testes, epididymis, vas deferens, prostate, penis",
+        "Female: ovaries, fallopian tubes, uterus, vagina",
+        "Menstrual cycle and fertility",
+        "Hormonal regulation"
+      ],
+      "management_principles": "Male: testes, epididymis, vas deferens, prostate, penis · Female: ovaries, fallopian tubes, uterus, vagina · Menstrual cycle and fertility · Hormonal regulation",
+      "nursing_management": [
+        "Maintain privacy during care",
+        "Provide reproductive health education",
+        "Support family planning counselling"
+      ],
+      "exam_points": "Describe male and female reproductive anatomy and functions."
+    }
+  },
+  "skeletal-system": {
+    "id": "skeletal-system",
+    "category": "anatomy",
+    "subject": "certificate-nursing",
+    "title": "Skeletal System",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The skeletal system provides support, protection, movement, mineral storage, and blood cell production.",
+      "key_points": [
+        "206 bones in adult",
+        "Axial skeleton — skull, spine, ribcage",
+        "Appendicular skeleton — limbs and girdles",
+        "Joints: fibrous, cartilaginous, synovial",
+        "Bone cells: osteoblasts, osteoclasts"
+      ],
+      "management_principles": "206 bones in adult · Axial skeleton — skull, spine, ribcage · Appendicular skeleton — limbs and girdles · Joints: fibrous, cartilaginous, synovial · Bone cells: osteoblasts, osteoclasts",
+      "nursing_management": [
+        "Handle fractures carefully",
+        "Monitor mobility",
+        "Prevent pressure injuries",
+        "Support rehabilitation"
+      ],
+      "exam_points": "Classify bones, joints, and state functions of the skeletal system."
+    }
+  },
+  "colostomy-care": {
+    "id": "colostomy-care",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Colostomy Care",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Care of a surgically created colostomy to maintain hygiene and prevent complications.",
+      "key_points": [
+        "Assess stoma: pink/red, moist",
+        "Change bag/appliance aseptically",
+        "Clean skin around stoma",
+        "Monitor output",
+        "Prevent skin irritation"
+      ],
+      "management_principles": "Assess stoma: pink/red, moist · Change bag/appliance aseptically · Clean skin around stoma · Monitor output · Prevent skin irritation",
+      "nursing_management": [
+        "Explain procedure",
+        "Maintain dignity",
+        "Teach patient self-care",
+        "Document output and stoma appearance"
+      ],
+      "exam_points": "Describe colostomy care and complications."
+    }
+  },
+  "abdominal-paracentesis": {
+    "id": "abdominal-paracentesis",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Abdominal Paracentesis (Abdominal Tapping)",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Aspiration of fluid from the peritoneal cavity for diagnosis or relief of ascites.",
+      "key_points": [
+        "Indications: diagnostic or therapeutic",
+        "Prepare patient and sterile equipment",
+        "Aseptic technique",
+        "Monitor vital signs",
+        "Observe fluid characteristics"
+      ],
+      "management_principles": "Indications: diagnostic or therapeutic · Prepare patient and sterile equipment · Aseptic technique · Monitor vital signs · Observe fluid characteristics",
+      "nursing_management": [
+        "Explain procedure and consent",
+        "Assist during procedure",
+        "Monitor for shock or leakage",
+        "Send samples to lab"
+      ],
+      "exam_points": "Outline indications, procedure, and nursing care for paracentesis."
+    }
+  },
+  "vulva-toilet": {
+    "id": "vulva-toilet",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Vulva Toilet / Swabbing",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Cleaning of the external female genitalia for hygiene or before/after procedures.",
+      "key_points": [
+        "Aseptic technique",
+        "Clean front to back",
+        "Use separate swabs",
+        "Maintain privacy",
+        "Observe for discharge or lesions"
+      ],
+      "management_principles": "Aseptic technique · Clean front to back · Use separate swabs · Maintain privacy · Observe for discharge or lesions",
+      "nursing_management": [
+        "Explain procedure",
+        "Position patient",
+        "Document findings",
+        "Maintain dignity"
+      ],
+      "exam_points": "Describe vulva toilet procedure and principles."
+    }
+  },
+  "oxygen-administration": {
+    "id": "oxygen-administration",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Oxygen Administration",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Administration of oxygen to treat hypoxaemia and support breathing.",
+      "key_points": [
+        "Devices: nasal cannula, face mask, non-rebreather",
+        "Prescribed flow rate",
+        "Humidify if high flow",
+        "Monitor SpO2 and respiratory status",
+        "No smoking near oxygen"
+      ],
+      "management_principles": "Devices: nasal cannula, face mask, non-rebreather · Prescribed flow rate · Humidify if high flow · Monitor SpO2 and respiratory status · No smoking near oxygen",
+      "nursing_management": [
+        "Explain procedure",
+        "Check oxygen source",
+        "Apply device correctly",
+        "Monitor response",
+        "Document flow rate and SpO2"
+      ],
+      "exam_points": "Describe oxygen delivery devices, flow rates, and nursing care."
+    }
+  },
+  "lumbar-puncture": {
+    "id": "lumbar-puncture",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Lumbar Puncture",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Insertion of a needle into the lumbar subarachnoid space to obtain CSF or administer medication.",
+      "key_points": [
+        "Position: lateral with knees to chest",
+        "Aseptic technique",
+        "Monitor vital signs",
+        "Label samples",
+        "Post-procedure headache monitoring"
+      ],
+      "management_principles": "Position: lateral with knees to chest · Aseptic technique · Monitor vital signs · Label samples · Post-procedure headache monitoring",
+      "nursing_management": [
+        "Explain and consent",
+        "Assist",
+        "Monitor neurological status",
+        "Document"
+      ],
+      "exam_points": "State indications, preparation, and nursing care for lumbar puncture."
+    }
+  },
+  "nasogastric-tube": {
+    "id": "nasogastric-tube",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Nasogastric Tube to Feed Patients",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Insertion of a tube through the nose into the stomach for feeding or decompression.",
+      "key_points": [
+        "Measure NEX (nose–ear–xiphoid)",
+        "Lubricate and insert gently",
+        "Confirm placement before use",
+        "Secure tube",
+        "Monitor tolerance"
+      ],
+      "management_principles": "Measure NEX (nose–ear–xiphoid) · Lubricate and insert gently · Confirm placement before use · Secure tube · Monitor tolerance",
+      "nursing_management": [
+        "Explain procedure",
+        "Maintain aseptic technique",
+        "Check placement each feed",
+        "Document"
+      ],
+      "exam_points": "Describe NG tube insertion, confirmation, and feeding."
+    }
+  },
+  "gastrostomy-feeding": {
+    "id": "gastrostomy-feeding",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Gastrostomy Feeding",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Feeding through a tube surgically placed directly into the stomach.",
+      "key_points": [
+        "Check tube position",
+        "Elevate head of bed",
+        "Give feed slowly",
+        "Flush tube after feeds",
+        "Monitor tolerance"
+      ],
+      "management_principles": "Check tube position · Elevate head of bed · Give feed slowly · Flush tube after feeds · Monitor tolerance",
+      "nursing_management": [
+        "Explain procedure",
+        "Maintain hygiene",
+        "Prevent aspiration",
+        "Document intake"
+      ],
+      "exam_points": "Describe gastrostomy feeding procedure and care."
+    }
+  },
+  "gastric-lavage": {
+    "id": "gastric-lavage",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Gastric Lavage",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Washing out the stomach via a nasogastric tube to remove toxic substances or blood.",
+      "key_points": [
+        "Indications: poisoning, GI bleeding",
+        "Aseptic technique",
+        "Check tube position",
+        "Use prescribed solution",
+        "Monitor for complications"
+      ],
+      "management_principles": "Indications: poisoning, GI bleeding · Aseptic technique · Check tube position · Use prescribed solution · Monitor for complications",
+      "nursing_management": [
+        "Explain procedure",
+        "Monitor vital signs",
+        "Document fluid return",
+        "Refer urgently if indicated"
+      ],
+      "exam_points": "Outline indications, procedure, and nursing care for gastric lavage."
+    }
+  },
+  "catheterisation": {
+    "id": "catheterisation",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Catheterisation",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Insertion of a catheter into the bladder to drain urine.",
+      "key_points": [
+        "Types: intermittent, indwelling (Foley)",
+        "Aseptic technique",
+        "Appropriate size",
+        "Inflate balloon as required",
+        "Closed drainage system"
+      ],
+      "management_principles": "Types: intermittent, indwelling (Foley) · Aseptic technique · Appropriate size · Inflate balloon as required · Closed drainage system",
+      "nursing_management": [
+        "Explain procedure",
+        "Maintain privacy",
+        "Use sterile equipment",
+        "Monitor urine output",
+        "Prevent CAUTI"
+      ],
+      "exam_points": "Describe catheterisation procedure and CAUTI prevention."
+    }
+  },
+  "tracheostomy-care": {
+    "id": "tracheostomy-care",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Tracheostomy Care",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Care of a patient with a tracheostomy tube to maintain airway patency and prevent infection.",
+      "key_points": [
+        "Suction as needed",
+        "Clean stoma and tube",
+        "Change dressing",
+        "Humidification",
+        "Monitor respiratory status"
+      ],
+      "management_principles": "Suction as needed · Clean stoma and tube · Change dressing · Humidification · Monitor respiratory status",
+      "nursing_management": [
+        "Aseptic technique",
+        "Explain procedure",
+        "Reassure patient",
+        "Document"
+      ],
+      "exam_points": "Describe tracheostomy care and complications."
+    }
+  },
+  "traction-care": {
+    "id": "traction-care",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Care of Patients on Traction",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Traction applies pulling force to align and immobilise fractures or relieve pressure.",
+      "key_points": [
+        "Maintain alignment and weights",
+        "Check circulation and sensation",
+        "Skin care",
+        "Monitor for complications",
+        "Encourage appropriate movement"
+      ],
+      "management_principles": "Maintain alignment and weights · Check circulation and sensation · Skin care · Monitor for complications · Encourage appropriate movement",
+      "nursing_management": [
+        "Explain purpose",
+        "Monitor neurovascular status",
+        "Prevent pressure sores",
+        "Document"
+      ],
+      "exam_points": "State principles and nursing care for patients on traction."
+    }
+  },
+  "orthopaedic-splints": {
+    "id": "orthopaedic-splints",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Preparation for Application of Orthopaedic Splints",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Splints immobilise injured limbs to promote healing and prevent further damage.",
+      "key_points": [
+        "Assess neurovascular status",
+        "Apply padding",
+        "Immobilise above and below the joint",
+        "Check circulation",
+        "Provide pain relief"
+      ],
+      "management_principles": "Assess neurovascular status · Apply padding · Immobilise above and below the joint · Check circulation · Provide pain relief",
+      "nursing_management": [
+        "Explain procedure",
+        "Assist application",
+        "Monitor limb",
+        "Educate patient"
+      ],
+      "exam_points": "Describe preparation and care after splint application."
+    }
+  },
+  "bandaging": {
+    "id": "bandaging",
+    "category": "clinical-procedures",
+    "subject": "certificate-nursing",
+    "title": "Bandaging",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Application of a bandage to support, immobilise, or protect a body part.",
+      "key_points": [
+        "Types: roller, triangular, tubular",
+        "Apply from distal to proximal",
+        "Avoid tight bandaging",
+        "Check circulation",
+        "Secure properly"
+      ],
+      "management_principles": "Types: roller, triangular, tubular · Apply from distal to proximal · Avoid tight bandaging · Check circulation · Secure properly",
+      "nursing_management": [
+        "Explain procedure",
+        "Monitor for swelling or numbness",
+        "Document"
+      ],
+      "exam_points": "Describe types and principles of bandaging."
+    }
+  },
+  "nursing-process": {
+    "id": "nursing-process",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Nursing Process",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A systematic problem-solving approach to nursing care: assessment, diagnosis, planning, implementation, evaluation.",
+      "key_points": [
+        "Assessment — collect data",
+        "Diagnosis — identify patient problems",
+        "Planning — set goals and interventions",
+        "Implementation — carry out care",
+        "Evaluation — assess outcomes"
+      ],
+      "management_principles": "Assessment — collect data · Diagnosis — identify patient problems · Planning — set goals and interventions · Implementation — carry out care · Evaluation — assess outcomes",
+      "nursing_management": [
+        "Use systematic approach",
+        "Involve patient",
+        "Document each step",
+        "Reassess regularly"
+      ],
+      "exam_points": "List and explain the 5 steps of the nursing process."
+    }
+  },
+  "take-history-patient": {
+    "id": "take-history-patient",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Take History of the Patient",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Systematic collection of subjective and objective information about the patient's health.",
+      "key_points": [
+        "Demographics",
+        "Presenting complaint",
+        "History of presenting illness",
+        "Past medical/surgical history",
+        "Drug/allergy history",
+        "Family/social history",
+        "Review of systems"
+      ],
+      "management_principles": "Demographics · Presenting complaint · History of presenting illness · Past medical/surgical history · Drug/allergy history · Family/social history · Review of systems",
+      "nursing_management": [
+        "Establish rapport",
+        "Maintain confidentiality",
+        "Document accurately",
+        "Use open-ended questions"
+      ],
+      "exam_points": "List components of a patient history and communication skills."
+    }
+  },
+  "physical-examination-patient": {
+    "id": "physical-examination-patient",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Perform Physical Examination of the Patient",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Systematic assessment of the body using inspection, palpation, percussion, and auscultation.",
+      "key_points": [
+        "Inspection",
+        "Palpation",
+        "Percussion",
+        "Auscultation",
+        "Measure vital signs",
+        "Examine systems"
+      ],
+      "management_principles": "Inspection · Palpation · Percussion · Auscultation · Measure vital signs · Examine systems",
+      "nursing_management": [
+        "Explain to patient",
+        "Ensure privacy",
+        "Use correct technique",
+        "Document findings"
+      ],
+      "exam_points": "Describe the four techniques of physical examination."
+    }
+  },
+  "making-nursing-care-plan": {
+    "id": "making-nursing-care-plan",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Making a Nursing Care Plan",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "A written plan of nursing care based on assessed needs and nursing diagnosis.",
+      "key_points": [
+        "Assessment data",
+        "Nursing diagnosis",
+        "Goals/outcomes",
+        "Interventions",
+        "Rationale",
+        "Evaluation"
+      ],
+      "management_principles": "Assessment data · Nursing diagnosis · Goals/outcomes · Interventions · Rationale · Evaluation",
+      "nursing_management": [
+        "Use SMART goals",
+        "Involve patient/family",
+        "Review and update plan"
+      ],
+      "exam_points": "Outline the components of a nursing care plan."
+    }
+  },
+  "admission-patient": {
+    "id": "admission-patient",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Admission of a Patient",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "The process of receiving a patient into a health facility for care.",
+      "key_points": [
+        "Welcome and orient patient",
+        "Collect history and vital signs",
+        "Assess condition",
+        "Explain ward routines",
+        "Document admission",
+        "Inform relatives"
+      ],
+      "management_principles": "Welcome and orient patient · Collect history and vital signs · Assess condition · Explain ward routines · Document admission · Inform relatives",
+      "nursing_management": [
+        "Maintain dignity",
+        "Ensure safety",
+        "Provide information",
+        "Document"
+      ],
+      "exam_points": "Describe the procedure and nursing responsibilities in patient admission."
+    }
+  },
+  "drug-administration": {
+    "id": "drug-administration",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Drug Administration",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Safe and accurate giving of prescribed medication via appropriate routes.",
+      "key_points": [
+        "5 Rights: patient, drug, dose, route, time",
+        "Check allergies",
+        "Aseptic technique for injectables",
+        "Document",
+        "Monitor response"
+      ],
+      "management_principles": "5 Rights: patient, drug, dose, route, time · Check allergies · Aseptic technique for injectables · Document · Monitor response",
+      "nursing_management": [
+        "Verify prescription",
+        "Explain to patient",
+        "Report adverse reactions",
+        "Safe sharps disposal"
+      ],
+      "exam_points": "State the 5 Rights and principles of drug administration."
+    }
+  },
+  "transfer-patient": {
+    "id": "transfer-patient",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Transfer of a Patient",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Moving a patient from one ward or facility to another for care.",
+      "key_points": [
+        "Assess patient stability",
+        "Inform receiving unit",
+        "Prepare documentation",
+        "Arrange transport",
+        "Ensure safe transfer"
+      ],
+      "management_principles": "Assess patient stability · Inform receiving unit · Prepare documentation · Arrange transport · Ensure safe transfer",
+      "nursing_management": [
+        "Communicate clearly",
+        "Monitor during transfer",
+        "Handover report"
+      ],
+      "exam_points": "State the nursing responsibilities during patient transfer."
+    }
+  },
+  "discharge-patient": {
+    "id": "discharge-patient",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Discharge of a Patient",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Preparing a patient to leave the facility safely with continued care plans.",
+      "key_points": [
+        "Assess readiness",
+        "Provide discharge summary",
+        "Educate on medication and follow-up",
+        "Arrange support",
+        "Document"
+      ],
+      "management_principles": "Assess readiness · Provide discharge summary · Educate on medication and follow-up · Arrange support · Document",
+      "nursing_management": [
+        "Explain instructions",
+        "Confirm understanding",
+        "Provide contact details"
+      ],
+      "exam_points": "Describe discharge planning and patient education."
+    }
+  },
+  "last-office": {
+    "id": "last-office",
+    "category": "nursing-fundamentals",
+    "subject": "certificate-nursing",
+    "title": "Last Office",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Care given to a deceased patient to maintain dignity and prepare the body.",
+      "key_points": [
+        "Confirm death per protocol",
+        "Notify relatives",
+        "Respect dignity and cultural beliefs",
+        "Prepare body",
+        "Document"
+      ],
+      "management_principles": "Confirm death per protocol · Notify relatives · Respect dignity and cultural beliefs · Prepare body · Document",
+      "nursing_management": [
+        "Handle respectfully",
+        "Follow infection prevention",
+        "Support family"
+      ],
+      "exam_points": "Outline the steps and principles of last office."
+    }
+  },
+  "sociology": {
+    "id": "sociology",
+    "category": "community-health",
+    "subject": "certificate-nursing",
+    "title": "Sociology",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Sociology studies human society, social relationships, and their effects on health behaviour.",
+      "key_points": [
+        "Social determinants of health",
+        "Family structure and roles",
+        "Culture and health beliefs",
+        "Social change and health",
+        "Community dynamics"
+      ],
+      "management_principles": "Social determinants of health · Family structure and roles · Culture and health beliefs · Social change and health · Community dynamics",
+      "nursing_management": [
+        "Assess social factors affecting health",
+        "Respect cultural beliefs",
+        "Involve family in care",
+        "Community health education"
+      ],
+      "exam_points": "Define sociology and explain social determinants of health."
+    }
+  },
+  "psychology": {
+    "id": "psychology",
+    "category": "mental-health",
+    "subject": "certificate-nursing",
+    "title": "Psychology",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Psychology studies the mind and behaviour, including development, personality, and mental processes.",
+      "key_points": [
+        "Developmental stages",
+        "Learning and memory",
+        "Emotion and motivation",
+        "Personality",
+        "Stress and coping"
+      ],
+      "management_principles": "Developmental stages · Learning and memory · Emotion and motivation · Personality · Stress and coping",
+      "nursing_management": [
+        "Assess psychological state",
+        "Provide emotional support",
+        "Use therapeutic communication",
+        "Recognise stress signs"
+      ],
+      "exam_points": "Define psychology and describe key concepts in patient care."
+    }
+  },
+  "community-health": {
+    "id": "community-health",
+    "category": "community-health",
+    "subject": "certificate-nursing",
+    "title": "Community Health",
+    "review_status": "needs-medical-review",
+    "reference": "UNMEB Certificate in Nursing curriculum; Uganda Clinical Guidelines; standard nursing textbooks",
+    "sections": {
+      "definition": "Community health focuses on promoting health and preventing disease in communities.",
+      "key_points": [
+        "Health promotion",
+        "Disease prevention",
+        "Community diagnosis",
+        "Health education",
+        "Immunisation"
+      ],
+      "management_principles": "Health promotion · Disease prevention · Community diagnosis · Health education · Immunisation",
+      "nursing_management": [
+        "Conduct health education",
+        "Promote sanitation",
+        "Participate in immunisation campaigns"
+      ],
+      "exam_points": "Define community health and its key activities."
     }
   }
 }

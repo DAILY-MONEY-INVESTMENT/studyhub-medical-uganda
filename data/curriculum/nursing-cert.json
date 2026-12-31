@@ -112,19 +112,21 @@
               "title": "Personal and Communal Health & Microbiology",
               "sections": [
                 {
-                  "name": "Microbiology",
+                  "name": "Microbiology (Official Notes)",
                   "subtopics": [
                     "microbiology-introduction",
+                    "classification-microorganisms",
                     "bacteria",
+                    "normal-flora",
+                    "gram-positive-bacteria",
+                    "gram-negative-bacteria",
                     "viruses",
-                    "fungi"
-                  ]
-                },
-                {
-                  "name": "Personal and Communal Health",
-                  "subtopics": [
-                    "personal-hygiene",
-                    "communicable-diseases"
+                    "simple-laboratory-tests",
+                    "infection-prevention",
+                    "sources-of-infection",
+                    "nosocomial-infections",
+                    "sterilization-disinfection",
+                    "chemotherapy-antibiotics"
                   ]
                 }
               ]

@@ -368,11 +368,9 @@
                 {
                   "name": "Surgical Nursing II",
                   "subtopics": [
-                    "head-injury",
-                    "neck-conditions",
-                    "chest-conditions",
-                    "abdominal-conditions",
-                    "genitourinary-conditions"
+                    "surg-2-2-intro-theatre",
+                    "surg-2-2-assessment-defence",
+                    "surg-2-2-infections"
                   ]
                 },
                 {

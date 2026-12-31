@@ -376,16 +376,13 @@
                 {
                   "name": "Paediatric Nursing II",
                   "subtopics": [
-                    "childhood-diseases",
-                    "malaria-in-children",
-                    "hiv-aids",
-                    "tuberculosis",
-                    "malnutrition",
-                    "intestinal-worms",
-                    "cholera",
-                    "measles",
-                    "ebola",
-                    "imci"
+                    "paed-2-2-respiratory",
+                    "paed-2-2-git",
+                    "paed-2-2-cardiovascular",
+                    "paed-2-2-cns",
+                    "paed-2-2-genitourinary",
+                    "paed-2-2-bones",
+                    "paed-2-2-eye-ear"
                   ]
                 }
               ]

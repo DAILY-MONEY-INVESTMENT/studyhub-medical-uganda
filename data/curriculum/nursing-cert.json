@@ -394,9 +394,16 @@
                 {
                   "name": "Mental Health",
                   "subtopics": [
-                    "mental-health-intro",
-                    "depression",
-                    "anxiety-disorders"
+                    "mh-2-2-intro-principles",
+                    "mh-2-2-assessment-symptom",
+                    "mh-2-2-therapeutic-relationship",
+                    "mh-2-2-classification",
+                    "mh-2-2-anxiety-ocd-ptsd",
+                    "mh-2-2-schizophrenia-puerperal",
+                    "mh-2-2-substance-abuse",
+                    "mh-2-2-child-eating-delinquency",
+                    "mh-2-2-emergencies",
+                    "mh-2-2-community-rehab"
                   ]
                 }
               ]

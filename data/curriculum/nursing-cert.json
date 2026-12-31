@@ -302,6 +302,17 @@
                     "paed-2-1-breastfeeding",
                     "paed-2-1-malnutrition"
                   ]
+                },
+                {
+                  "name": "Palliative Care — Official Slides",
+                  "subtopics": [
+                    "palliative-intro-concepts",
+                    "palliative-pain-management",
+                    "palliative-common-symptoms",
+                    "palliative-psychosocial",
+                    "palliative-terminal-care",
+                    "palliative-ethics-bereavement"
+                  ]
                 }
               ]
             },

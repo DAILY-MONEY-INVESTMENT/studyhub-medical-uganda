@@ -276,6 +276,15 @@
                     "surgical-nursing-2-1-part1",
                     "surgical-nursing-2-1-part2"
                   ]
+                },
+                {
+                  "name": "Gynaecological Nursing — Official Notes",
+                  "subtopics": [
+                    "gynae-intro-menstrual",
+                    "gynae-abortion-ectopic",
+                    "gynae-cervical-pid",
+                    "gynae-infertility-fistula-cancer"
+                  ]
                 }
               ]
             },

@@ -292,5 +292,593 @@
         "explanation": "Severe dehydration, persistent vomiting, or inability to tolerate oral fluids requires IV rehydration."
       }
     ]
+  },
+  {
+    "id": "hypertension-adult",
+    "title": "Adult with Headache and High Blood Pressure",
+    "category": "Internal Medicine",
+    "difficulty": "medium",
+    "presentation": "A 50-year-old man presents with a 1-week history of headache and dizziness. BP is 168/108 mmHg on two readings. He has no chest pain or breathlessness.",
+    "steps": [
+      {
+        "prompt": "What is the most likely diagnosis?",
+        "options": [
+          "Normal BP",
+          "Hypertension",
+          "Hypotension",
+          "Asthma"
+        ],
+        "correct": 1,
+        "explanation": "Persistent BP ≥140/90 on two readings = hypertension. Headache is a possible symptom."
+      },
+      {
+        "prompt": "What is the immediate step?",
+        "options": [
+          "Discharge without advice",
+          "Assess for target organ damage and complications, start management per guidelines",
+          "Give only painkillers",
+          "Wait 1 month"
+        ],
+        "correct": 1,
+        "explanation": "Assess for complications (renal, cardiac, neurological), start treatment and lifestyle counselling per Uganda Clinical Guidelines."
+      },
+      {
+        "prompt": "Which lifestyle advice is appropriate?",
+        "options": [
+          "Increase salt intake",
+          "Reduce salt, exercise, stop smoking, healthy diet",
+          "Drink more alcohol",
+          "Avoid exercise"
+        ],
+        "correct": 1,
+        "explanation": "Salt reduction, exercise, smoking cessation, weight control, and healthy diet are essential."
+      }
+    ]
+  },
+  {
+    "id": "asthma-attack",
+    "title": "Child with Acute Asthma Attack",
+    "category": "Paediatrics",
+    "difficulty": "medium",
+    "presentation": "An 8-year-old known asthmatic presents with wheezing, cough, and difficulty breathing for 6 hours. Respiratory rate is 40/min, SpO2 88% on air. Cannot complete sentences.",
+    "steps": [
+      {
+        "prompt": "How would you classify severity?",
+        "options": [
+          "Mild",
+          "Moderate",
+          "Severe asthma attack",
+          "Normal"
+        ],
+        "correct": 2,
+        "explanation": "Inability to complete sentences, tachypnoea, and SpO2 <92% indicate severe asthma attack."
+      },
+      {
+        "prompt": "What is the immediate management?",
+        "options": [
+          "Position upright, oxygen, nebulised salbutamol, systemic corticosteroid, urgent referral",
+          "Oral antibiotics only",
+          "Send home",
+          "No treatment"
+        ],
+        "correct": 0,
+        "explanation": "Severe asthma needs oxygen, bronchodilators, systemic corticosteroids, and urgent hospital care."
+      },
+      {
+        "prompt": "Which sign suggests deterioration?",
+        "options": [
+          "Normal speech",
+          "Silent chest or exhaustion",
+          "Improved wheeze",
+          "Normal SpO2"
+        ],
+        "correct": 1,
+        "explanation": "Silent chest, exhaustion, cyanosis, altered consciousness indicate life-threatening asthma."
+      }
+    ]
+  },
+  {
+    "id": "anaemia-child",
+    "title": "Child with Severe Anaemia",
+    "category": "Paediatrics",
+    "difficulty": "hard",
+    "presentation": "A 3-year-old presents with weakness, pallor, breathlessness, and Hb 4 g/dL. No active bleeding reported. History of poor feeding and malaria.",
+    "steps": [
+      {
+        "prompt": "What is the priority assessment?",
+        "options": [
+          "Assess airway, breathing, circulation, and hydration",
+          "Wait for lunch",
+          "Only give oral iron",
+          "Discharge"
+        ],
+        "correct": 0,
+        "explanation": "ABC and hydration assessment come first; severe anaemia may need urgent transfusion."
+      },
+      {
+        "prompt": "What is the immediate management?",
+        "options": [
+          "Oral iron only and discharge",
+          "Refer urgently for transfusion consideration and treat cause",
+          "Give antibiotics only",
+          "No treatment"
+        ],
+        "correct": 1,
+        "explanation": "Hb 4 g/dL with symptoms needs urgent hospital referral for transfusion assessment and investigation of cause (malaria, iron deficiency, etc.)."
+      },
+      {
+        "prompt": "Which investigation is most urgent?",
+        "options": [
+          "Malaria test and Hb repeat",
+          "Skin biopsy",
+          "ECG only",
+          "Stool only"
+        ],
+        "correct": 0,
+        "explanation": "In Uganda, malaria testing is critical in anaemic children, alongside Hb and other tests."
+      }
+    ]
+  },
+  {
+    "id": "typhoid-adult",
+    "title": "Adult with Prolonged Fever",
+    "category": "Infectious Diseases",
+    "difficulty": "medium",
+    "presentation": "A 25-year-old presents with fever for 10 days, headache, abdominal pain, and poor appetite. Mild splenomegaly. Suspicion of typhoid.",
+    "steps": [
+      {
+        "prompt": "What is the most likely diagnosis?",
+        "options": [
+          "Malaria only",
+          "Typhoid fever",
+          "Asthma",
+          "Common cold"
+        ],
+        "correct": 1,
+        "explanation": "Prolonged fever, abdominal symptoms, and splenomegaly suggest typhoid fever."
+      },
+      {
+        "prompt": "What is the appropriate investigation?",
+        "options": [
+          "Blood culture",
+          "Urinalysis only",
+          "ECG",
+          "Skin biopsy"
+        ],
+        "correct": 0,
+        "explanation": "Blood culture is the gold standard; Widal test has limitations."
+      },
+      {
+        "prompt": "What nursing advice is important?",
+        "options": [
+          "Personal hygiene and food/water safety",
+          "Ignore",
+          "Only drink milk",
+          "Skip meals"
+        ],
+        "correct": 0,
+        "explanation": "Typhoid is transmitted via contaminated food/water; hygiene education is critical."
+      }
+    ]
+  },
+  {
+    "id": "tuberculosis-adult",
+    "title": "Adult with Chronic Cough",
+    "category": "Infectious Diseases",
+    "difficulty": "medium",
+    "presentation": "A 32-year-old has coughed for 4 weeks, night sweats, weight loss, and fever. Lives in crowded area. HIV status unknown.",
+    "steps": [
+      {
+        "prompt": "What is the most likely diagnosis?",
+        "options": [
+          "Asthma",
+          "Pulmonary tuberculosis",
+          "Pneumonia",
+          "Common cold"
+        ],
+        "correct": 1,
+        "explanation": "Cough >2 weeks with night sweats, weight loss, and fever strongly suggests TB."
+      },
+      {
+        "prompt": "What test is preferred?",
+        "options": [
+          "Sputum GeneXpert",
+          "Urinalysis",
+          "ECG",
+          "X-ray only"
+        ],
+        "correct": 0,
+        "explanation": "GeneXpert is the preferred test for TB in Uganda."
+      },
+      {
+        "prompt": "What infection prevention measure is needed?",
+        "options": [
+          "Airborne precautions and separation if possible",
+          "No precautions",
+          "Share utensils",
+          "Cough openly"
+        ],
+        "correct": 0,
+        "explanation": "TB is spread by airborne droplets; airborne precautions and ventilation are essential."
+      }
+    ]
+  },
+  {
+    "id": "hiv-testing",
+    "title": "Adult Newly Diagnosed with HIV",
+    "category": "Infectious Diseases",
+    "difficulty": "medium",
+    "presentation": "A 28-year-old woman tested HIV positive after routine screening. She is asymptomatic. CD4 count 420 cells/µL.",
+    "steps": [
+      {
+        "prompt": "What is the next step?",
+        "options": [
+          "Start ART per national guidelines",
+          "Wait until CD4 <200",
+          "No treatment needed",
+          "Only antibiotics"
+        ],
+        "correct": 0,
+        "explanation": "Current WHO/Uganda guidelines recommend starting ART for all HIV-positive people regardless of CD4 count."
+      },
+      {
+        "prompt": "Which education is most important?",
+        "options": [
+          "Adherence to daily ART, condom use, partner testing, PMTCT if pregnant",
+          "Stop ART when feeling better",
+          "Share ART with family",
+          "Avoid follow-up"
+        ],
+        "correct": 0,
+        "explanation": "Adherence, prevention of transmission, and PMTCT are key counselling points."
+      },
+      {
+        "prompt": "Which opportunistic infection should be screened for?",
+        "options": [
+          "TB",
+          "Dental caries",
+          "Peptic ulcer",
+          "Obesity"
+        ],
+        "correct": 0,
+        "explanation": "TB screening is critical in HIV-positive patients."
+      }
+    ]
+  },
+  {
+    "id": "postnatal-mother",
+    "title": "Mother after Normal Delivery",
+    "category": "Midwifery",
+    "difficulty": "medium",
+    "presentation": "A 24-year-old delivered 6 hours ago. Baby is breastfeeding. Vital signs normal. She asks about family planning and danger signs.",
+    "steps": [
+      {
+        "prompt": "What is a key PNC priority?",
+        "options": [
+          "Assess mother and baby, support breastfeeding, counsel on family planning",
+          "Discharge immediately without check",
+          "Only give antibiotics",
+          "No care needed"
+        ],
+        "correct": 0,
+        "explanation": "PNC includes assessment, breastfeeding support, family planning counselling, and danger sign education."
+      },
+      {
+        "prompt": "Which of these is a danger sign for mother?",
+        "options": [
+          "Mild tiredness",
+          "Heavy bleeding or foul-smelling discharge",
+          "Mild afterpains",
+          "Mild sweating"
+        ],
+        "correct": 1,
+        "explanation": "Heavy bleeding, foul-smelling discharge, fever, severe headache are danger signs."
+      },
+      {
+        "prompt": "What is the recommended exclusive breastfeeding duration?",
+        "options": [
+          "2 months",
+          "4 months",
+          "6 months",
+          "12 months"
+        ],
+        "correct": 2,
+        "explanation": "WHO recommends exclusive breastfeeding for 6 months."
+      }
+    ]
+  },
+  {
+    "id": "antenatal-first-visit",
+    "title": "First Antenatal Visit",
+    "category": "Midwifery",
+    "difficulty": "medium",
+    "presentation": "A 22-year-old primigravida at 12 weeks gestation attends first ANC visit. No complaints. BP 110/70.",
+    "steps": [
+      {
+        "prompt": "What investigations are routine at first ANC?",
+        "options": [
+          "Hb, blood group, HIV, syphilis, urinalysis",
+          "ECG only",
+          "Stool only",
+          "No tests"
+        ],
+        "correct": 0,
+        "explanation": "Routine ANC tests include Hb, blood group, HIV, syphilis, urinalysis, and others per national guidelines."
+      },
+      {
+        "prompt": "What supplements should be started?",
+        "options": [
+          "Iron and folic acid",
+          "Calcium only",
+          "Vitamin C only",
+          "No supplements"
+        ],
+        "correct": 0,
+        "explanation": "Iron and folic acid supplementation is routine in pregnancy."
+      },
+      {
+        "prompt": "Which measure helps prevent malaria in pregnancy?",
+        "options": [
+          "Sleep under ITN, IPTp per schedule",
+          "Avoid water",
+          "No prevention",
+          "Only use paracetamol"
+        ],
+        "correct": 0,
+        "explanation": "ITNs and intermittent preventive treatment (IPTp) are recommended."
+      }
+    ]
+  },
+  {
+    "id": "fever-child-5days",
+    "title": "Child with Fever for 5 Days",
+    "category": "Paediatrics",
+    "difficulty": "medium",
+    "presentation": "A 4-year-old presents with fever for 5 days, mild cough, and reduced appetite. No rash, no convulsions. Temperature 38.9°C.",
+    "steps": [
+      {
+        "prompt": "What is your first assessment?",
+        "options": [
+          "Check danger signs and test for malaria",
+          "Discharge immediately",
+          "Only give vitamins",
+          "Wait for 1 week"
+        ],
+        "correct": 0,
+        "explanation": "Assess IMCI danger signs and test for malaria first."
+      },
+      {
+        "prompt": "If malaria test is negative, what else should be considered?",
+        "options": [
+          "Respiratory infection, other infectious causes",
+          "No further assessment",
+          "Only surgery",
+          "Only fracture"
+        ],
+        "correct": 0,
+        "explanation": "Other common causes include respiratory infection, UTI, etc."
+      },
+      {
+        "prompt": "When should caregiver return urgently?",
+        "options": [
+          "If danger signs appear — unable to drink, convulsions, fast breathing",
+          "Only after 2 weeks",
+          "Never",
+          "Only if fever persists 1 month"
+        ],
+        "correct": 0,
+        "explanation": "Teach caregivers danger signs requiring urgent return."
+      }
+    ]
+  },
+  {
+    "id": "burn-child",
+    "title": "Child with Hot Water Burn",
+    "category": "Emergency Medicine",
+    "difficulty": "medium",
+    "presentation": "A 5-year-old sustained burns to chest and right arm from hot water. Total burn area ~15%. Child crying, no stridor. No other injuries.",
+    "steps": [
+      {
+        "prompt": "What is your first action?",
+        "options": [
+          "Stop burning process and cool area with clean running water 20 minutes",
+          "Apply butter",
+          "Wait",
+          "Give antibiotics only"
+        ],
+        "correct": 0,
+        "explanation": "Cool burn with clean running water (not ice) for 20 minutes."
+      },
+      {
+        "prompt": "What is essential in burn care?",
+        "options": [
+          "Assess airway, fluid loss, pain, infection risk",
+          "Ignore fluids",
+          "No dressings",
+          "Send home immediately"
+        ],
+        "correct": 0,
+        "explanation": "Assess ABC, fluid replacement, pain relief, sterile dressing, infection prevention, referral."
+      },
+      {
+        "prompt": "Which sign suggests airway involvement?",
+        "options": [
+          "Hoarse voice or stridor",
+          "Normal breathing",
+          "Mild crying",
+          "Normal appetite"
+        ],
+        "correct": 0,
+        "explanation": "Hoarse voice, stridor, or facial burns may indicate airway injury — urgent referral."
+      }
+    ]
+  },
+  {
+    "id": "dka-adult",
+    "title": "Adult with Diabetic Ketoacidosis",
+    "category": "Internal Medicine",
+    "difficulty": "hard",
+    "presentation": "A 25-year-old known diabetic presents with vomiting, abdominal pain, deep rapid breathing, fruity breath. Blood glucose 22 mmol/L.",
+    "steps": [
+      {
+        "prompt": "What is the likely diagnosis?",
+        "options": [
+          "Diabetic ketoacidosis",
+          "Simple gastroenteritis",
+          "Common cold",
+          "Malaria only"
+        ],
+        "correct": 0,
+        "explanation": "Hyperglycaemia, Kussmaul breathing, fruity breath, and vomiting indicate DKA."
+      },
+      {
+        "prompt": "What is the immediate management?",
+        "options": [
+          "ABC, IV fluids, insulin per protocol, monitor potassium, urgent referral",
+          "Oral fluids only",
+          "No treatment",
+          "Wait"
+        ],
+        "correct": 0,
+        "explanation": "DKA requires IV fluids, insulin infusion, potassium monitoring, and urgent hospital care."
+      },
+      {
+        "prompt": "Which sign indicates deterioration?",
+        "options": [
+          "Improved consciousness",
+          "Worsening hypotension, coma, deep acidosis",
+          "Improved appetite",
+          "Normal breathing"
+        ],
+        "correct": 1,
+        "explanation": "Worsening hypotension, coma, or severe acidosis indicate deterioration."
+      }
+    ]
+  },
+  {
+    "id": "fracture-arm",
+    "title": "Adult with Forearm Injury",
+    "category": "Emergency Medicine",
+    "difficulty": "easy",
+    "presentation": "A 30-year-old fell and injured right forearm. Swelling and deformity, painful movement. No open wound.",
+    "steps": [
+      {
+        "prompt": "What is the first step?",
+        "options": [
+          "Immobilise and check distal pulses",
+          "Straighten deformity forcefully",
+          "Apply hot water",
+          "Ignore"
+        ],
+        "correct": 0,
+        "explanation": "Immobilise, check distal circulation, and refer for X-ray assessment."
+      },
+      {
+        "prompt": "Which action avoids harm?",
+        "options": [
+          "Applying splint before moving",
+          "Attempting to straighten the deformity",
+          "Massaging the area",
+          "Delay treatment"
+        ],
+        "correct": 0,
+        "explanation": "Do not forcefully straighten. Splint and immobilise."
+      },
+      {
+        "prompt": "Which sign suggests neurovascular compromise?",
+        "options": [
+          "Cold blue fingers, absent pulse",
+          "Warm pink fingers",
+          "Pain only at fracture site",
+          "Good finger movement"
+        ],
+        "correct": 0,
+        "explanation": "Cold, pale, pulseless, or numb fingers indicate neurovascular compromise — urgent referral."
+      }
+    ]
+  },
+  {
+    "id": "pneumonia-elderly",
+    "title": "Elderly Adult with Breathlessness",
+    "category": "Internal Medicine",
+    "difficulty": "medium",
+    "presentation": "A 70-year-old presents with fever, cough, and breathlessness for 3 days. Respiratory rate 30/min, SpO2 86%. Confused.",
+    "steps": [
+      {
+        "prompt": "What is the likely diagnosis?",
+        "options": [
+          "Severe pneumonia",
+          "Asthma only",
+          "Common cold",
+          "Normal aging"
+        ],
+        "correct": 0,
+        "explanation": "Fever, cough, tachypnoea, hypoxia, and confusion indicate severe pneumonia."
+      },
+      {
+        "prompt": "What is immediate management?",
+        "options": [
+          "Oxygen, first-dose antibiotic, urgent hospital referral",
+          "Oral antibiotic and home care",
+          "No treatment",
+          "Paracetamol only"
+        ],
+        "correct": 0,
+        "explanation": "Severe pneumonia needs oxygen, IV antibiotics, and urgent referral."
+      },
+      {
+        "prompt": "Which sign requires most urgent concern?",
+        "options": [
+          "Confusion and hypoxia",
+          "Mild cough",
+          "Normal temperature",
+          "Good appetite"
+        ],
+        "correct": 0,
+        "explanation": "Confusion, hypoxia, and tachypnoea indicate severity."
+      }
+    ]
+  },
+  {
+    "id": "epilepsy-child",
+    "title": "Child with First Seizure",
+    "category": "Paediatrics",
+    "difficulty": "medium",
+    "presentation": "A 6-year-old is brought after a 2-minute generalized seizure. Now drowsy but breathing normally. History of fever.",
+    "steps": [
+      {
+        "prompt": "What is the first action?",
+        "options": [
+          "Ensure safety, recovery position, monitor",
+          "Put spoon in mouth",
+          "Force feed",
+          "Shake child"
+        ],
+        "correct": 0,
+        "explanation": "Protect from injury, place in recovery position, monitor airway and breathing."
+      },
+      {
+        "prompt": "What is important to check?",
+        "options": [
+          "Blood glucose and temperature; assess for malaria/CNS infection",
+          "Only hair colour",
+          "No tests",
+          "Only BP"
+        ],
+        "correct": 0,
+        "explanation": "Hypoglycaemia, fever, malaria, meningitis are common causes to assess."
+      },
+      {
+        "prompt": "Which sign indicates need for urgent referral?",
+        "options": [
+          "Seizure lasting >5 minutes or repeated seizures",
+          "Full recovery after 1 minute",
+          "Mild drowsiness",
+          "Normal breathing"
+        ],
+        "correct": 0,
+        "explanation": "Prolonged or recurrent seizures (status epilepticus) require urgent treatment."
+      }
+    ]
   }
 ]

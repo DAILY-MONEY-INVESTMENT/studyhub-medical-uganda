@@ -4,11 +4,26 @@
     "generic_name": "Paracetamol (Acetaminophen)",
     "class": "Analgesic / Antipyretic",
     "mechanism": "Inhibits prostaglandin synthesis in the CNS, reducing pain and fever.",
-    "indications": ["Mild to moderate pain", "Fever"],
-    "contraindications": ["Severe hepatic impairment", "Known hypersensitivity"],
-    "adverse_effects": ["Rare skin rash", "Hepatotoxicity in overdose"],
-    "interactions": ["Warfarin (prolonged high-dose use)", "Alcohol (increased hepatotoxicity risk)"],
-    "monitoring": ["Liver function in prolonged use or overdose", "Pain and temperature response"],
+    "indications": [
+      "Mild to moderate pain",
+      "Fever"
+    ],
+    "contraindications": [
+      "Severe hepatic impairment",
+      "Known hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Rare skin rash",
+      "Hepatotoxicity in overdose"
+    ],
+    "interactions": [
+      "Warfarin (prolonged high-dose use)",
+      "Alcohol (increased hepatotoxicity risk)"
+    ],
+    "monitoring": [
+      "Liver function in prolonged use or overdose",
+      "Pain and temperature response"
+    ],
     "administration": "Can be given orally, rectally, or IV depending on formulation and setting. Follow authorised prescription and local guidelines.",
     "patient_education": "Do not exceed recommended dose. Avoid combining multiple products containing paracetamol.",
     "dosage_note": "Dosage varies by age, weight, route, and clinical context. Always verify against Uganda Clinical Guidelines and an authorised prescription.",
@@ -20,11 +35,28 @@
     "generic_name": "Amoxicillin",
     "class": "Penicillin antibiotic",
     "mechanism": "Inhibits bacterial cell wall synthesis, causing bacterial lysis.",
-    "indications": ["Bacterial respiratory infections", "Ear infections", "Urinary tract infections (susceptible organisms)"],
-    "contraindications": ["Penicillin allergy"],
-    "adverse_effects": ["Diarrhoea", "Rash", "Nausea", "Rare anaphylaxis"],
-    "interactions": ["Probenecid (increases levels)", "Methotrexate (increased toxicity)"],
-    "monitoring": ["Allergic reactions", "Clinical response"],
+    "indications": [
+      "Bacterial respiratory infections",
+      "Ear infections",
+      "Urinary tract infections (susceptible organisms)"
+    ],
+    "contraindications": [
+      "Penicillin allergy"
+    ],
+    "adverse_effects": [
+      "Diarrhoea",
+      "Rash",
+      "Nausea",
+      "Rare anaphylaxis"
+    ],
+    "interactions": [
+      "Probenecid (increases levels)",
+      "Methotrexate (increased toxicity)"
+    ],
+    "monitoring": [
+      "Allergic reactions",
+      "Clinical response"
+    ],
     "administration": "Usually oral; follow prescription and local guidelines for dose and duration.",
     "patient_education": "Complete the full course even if you feel better. Report rash or breathing difficulty immediately.",
     "dosage_note": "Dosage depends on indication, age, weight, and renal function. Verify against Uganda Clinical Guidelines.",
@@ -36,11 +68,28 @@
     "generic_name": "Artemether-Lumefantrine",
     "class": "Artemisinin-based combination therapy (ACT)",
     "mechanism": "Artemether rapidly reduces parasite biomass; lumefantrine eliminates residual parasites.",
-    "indications": ["Uncomplicated Plasmodium falciparum malaria"],
-    "contraindications": ["First trimester of pregnancy (relative; follow national guidance)", "Severe hypersensitivity"],
-    "adverse_effects": ["Headache", "Dizziness", "Nausea", "Palpitations"],
-    "interactions": ["QT-prolonging drugs", "CYP3A4 inducers/inhibitors"],
-    "monitoring": ["Clinical response", "Parasite clearance where available", "ECG in at-risk patients"],
+    "indications": [
+      "Uncomplicated Plasmodium falciparum malaria"
+    ],
+    "contraindications": [
+      "First trimester of pregnancy (relative; follow national guidance)",
+      "Severe hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Headache",
+      "Dizziness",
+      "Nausea",
+      "Palpitations"
+    ],
+    "interactions": [
+      "QT-prolonging drugs",
+      "CYP3A4 inducers/inhibitors"
+    ],
+    "monitoring": [
+      "Clinical response",
+      "Parasite clearance where available",
+      "ECG in at-risk patients"
+    ],
     "administration": "Oral, taken with fatty food/milk to improve absorption. Follow national dosing schedule.",
     "patient_education": "Complete all doses. Return if danger signs appear.",
     "dosage_note": "Use weight-based dosing per Uganda Clinical Guidelines. Verify before administration.",
@@ -52,11 +101,33 @@
     "generic_name": "Ceftriaxone",
     "class": "Third-generation cephalosporin",
     "mechanism": "Inhibits bacterial cell wall synthesis.",
-    "indications": ["Severe bacterial infections", "Meningitis", "Pneumonia", "Sepsis (susceptible organisms)"],
-    "contraindications": ["Cephalosporin allergy", "Neonates with hyperbilirubinaemia", "Calcium-containing IV solutions in neonates"],
-    "adverse_effects": ["Diarrhoea", "Rash", "Injection site pain", "Rare anaphylaxis", "Biliary sludging"],
-    "interactions": ["Calcium-containing solutions (neonates)", "Warfarin (increased INR)"],
-    "monitoring": ["Renal and hepatic function", "Clinical response", "Allergic reactions"],
+    "indications": [
+      "Severe bacterial infections",
+      "Meningitis",
+      "Pneumonia",
+      "Sepsis (susceptible organisms)"
+    ],
+    "contraindications": [
+      "Cephalosporin allergy",
+      "Neonates with hyperbilirubinaemia",
+      "Calcium-containing IV solutions in neonates"
+    ],
+    "adverse_effects": [
+      "Diarrhoea",
+      "Rash",
+      "Injection site pain",
+      "Rare anaphylaxis",
+      "Biliary sludging"
+    ],
+    "interactions": [
+      "Calcium-containing solutions (neonates)",
+      "Warfarin (increased INR)"
+    ],
+    "monitoring": [
+      "Renal and hepatic function",
+      "Clinical response",
+      "Allergic reactions"
+    ],
     "administration": "IV or IM. Reconstitute and administer per institutional protocol.",
     "patient_education": "Explain purpose and report rash or breathing difficulty.",
     "dosage_note": "Dose depends on indication, age, weight, and renal function. Verify against Uganda Clinical Guidelines.",
@@ -68,11 +139,31 @@
     "generic_name": "Metronidazole",
     "class": "Nitroimidazole antimicrobial",
     "mechanism": "Disrupts DNA structure in anaerobic bacteria and protozoa.",
-    "indications": ["Anaerobic infections", "Amoebiasis", "Giardiasis", "Trichomoniasis"],
-    "contraindications": ["First trimester (relative)", "Hypersensitivity"],
-    "adverse_effects": ["Metallic taste", "Nausea", "Headache", "Dark urine", "Peripheral neuropathy with prolonged use"],
-    "interactions": ["Alcohol (disulfiram-like reaction)", "Warfarin (increased INR)"],
-    "monitoring": ["Clinical response", "Neurological symptoms in prolonged use"],
+    "indications": [
+      "Anaerobic infections",
+      "Amoebiasis",
+      "Giardiasis",
+      "Trichomoniasis"
+    ],
+    "contraindications": [
+      "First trimester (relative)",
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Metallic taste",
+      "Nausea",
+      "Headache",
+      "Dark urine",
+      "Peripheral neuropathy with prolonged use"
+    ],
+    "interactions": [
+      "Alcohol (disulfiram-like reaction)",
+      "Warfarin (increased INR)"
+    ],
+    "monitoring": [
+      "Clinical response",
+      "Neurological symptoms in prolonged use"
+    ],
     "administration": "Oral, IV, or topical depending on indication. Follow prescription.",
     "patient_education": "Avoid alcohol during and for 48 hours after treatment.",
     "dosage_note": "Dose depends on indication and route. Verify against Uganda Clinical Guidelines.",
@@ -84,11 +175,33 @@
     "generic_name": "Diazepam",
     "class": "Benzodiazepine",
     "mechanism": "Enhances GABA activity, producing anxiolytic, sedative, anticonvulsant, and muscle relaxant effects.",
-    "indications": ["Status epilepticus", "Severe anxiety", "Muscle spasm", "Alcohol withdrawal (selected cases)"],
-    "contraindications": ["Respiratory depression", "Severe hepatic impairment", "Myasthenia gravis"],
-    "adverse_effects": ["Drowsiness", "Respiratory depression", "Hypotension", "Dependence"],
-    "interactions": ["Opioids (additive respiratory depression)", "Alcohol", "CNS depressants"],
-    "monitoring": ["Respiratory rate", "Level of consciousness", "Blood pressure"],
+    "indications": [
+      "Status epilepticus",
+      "Severe anxiety",
+      "Muscle spasm",
+      "Alcohol withdrawal (selected cases)"
+    ],
+    "contraindications": [
+      "Respiratory depression",
+      "Severe hepatic impairment",
+      "Myasthenia gravis"
+    ],
+    "adverse_effects": [
+      "Drowsiness",
+      "Respiratory depression",
+      "Hypotension",
+      "Dependence"
+    ],
+    "interactions": [
+      "Opioids (additive respiratory depression)",
+      "Alcohol",
+      "CNS depressants"
+    ],
+    "monitoring": [
+      "Respiratory rate",
+      "Level of consciousness",
+      "Blood pressure"
+    ],
     "administration": "IV (slow), rectal, or oral. Resuscitation equipment must be available for IV use.",
     "patient_education": "Avoid driving or alcohol. Report excessive drowsiness.",
     "dosage_note": "Dose depends on indication and age. Verify against Uganda Clinical Guidelines and emergency protocols.",
@@ -100,11 +213,28 @@
     "generic_name": "Oxytocin",
     "class": "Uterotonic hormone",
     "mechanism": "Stimulates uterine contraction and milk ejection.",
-    "indications": ["Induction/augmentation of labour (selected cases)", "Prevention and treatment of postpartum haemorrhage"],
-    "contraindications": ["Obstructed labour", "Fetal distress (for induction)", "Hypersensitivity"],
-    "adverse_effects": ["Uterine hyperstimulation", "Water intoxication (high doses)", "Fetal distress"],
-    "interactions": ["Other uterotonics (additive effects)"],
-    "monitoring": ["Uterine contractions", "Fetal heart rate during labour", "Blood loss postpartum"],
+    "indications": [
+      "Induction/augmentation of labour (selected cases)",
+      "Prevention and treatment of postpartum haemorrhage"
+    ],
+    "contraindications": [
+      "Obstructed labour",
+      "Fetal distress (for induction)",
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Uterine hyperstimulation",
+      "Water intoxication (high doses)",
+      "Fetal distress"
+    ],
+    "interactions": [
+      "Other uterotonics (additive effects)"
+    ],
+    "monitoring": [
+      "Uterine contractions",
+      "Fetal heart rate during labour",
+      "Blood loss postpartum"
+    ],
     "administration": "IV infusion or IM depending on indication. Follow protocol carefully.",
     "patient_education": "Explain purpose during labour/postpartum.",
     "dosage_note": "Dose and route depend on indication. Verify against Uganda Clinical Guidelines and maternity protocols.",
@@ -116,11 +246,29 @@
     "generic_name": "Salbutamol (Albuterol)",
     "class": "Short-acting beta-2 agonist",
     "mechanism": "Relaxes bronchial smooth muscle by stimulating beta-2 receptors.",
-    "indications": ["Acute asthma", "Bronchospasm"],
-    "contraindications": ["Hypersensitivity"],
-    "adverse_effects": ["Tremor", "Tachycardia", "Palpitations", "Hypokalaemia (high doses)"],
-    "interactions": ["Beta-blockers (antagonism)", "Diuretics (hypokalaemia)"],
-    "monitoring": ["Respiratory rate", "Oxygen saturation", "Heart rate", "Potassium in severe cases"],
+    "indications": [
+      "Acute asthma",
+      "Bronchospasm"
+    ],
+    "contraindications": [
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Tremor",
+      "Tachycardia",
+      "Palpitations",
+      "Hypokalaemia (high doses)"
+    ],
+    "interactions": [
+      "Beta-blockers (antagonism)",
+      "Diuretics (hypokalaemia)"
+    ],
+    "monitoring": [
+      "Respiratory rate",
+      "Oxygen saturation",
+      "Heart rate",
+      "Potassium in severe cases"
+    ],
     "administration": "Inhaled (MDI or nebuliser) or IV in severe cases per protocol.",
     "patient_education": "Teach correct inhaler technique. Report worsening breathlessness.",
     "dosage_note": "Dose depends on age, route, and severity. Verify against Uganda Clinical Guidelines.",
@@ -132,11 +280,33 @@
     "generic_name": "Furosemide",
     "class": "Loop diuretic",
     "mechanism": "Inhibits sodium reabsorption in the loop of Henle, increasing urine output.",
-    "indications": ["Pulmonary oedema", "Heart failure", "Oedema due to renal/hepatic disease"],
-    "contraindications": ["Anuria", "Severe electrolyte depletion", "Hypersensitivity"],
-    "adverse_effects": ["Hypokalaemia", "Hypotension", "Dehydration", "Ototoxicity (high doses)"],
-    "interactions": ["Digoxin (hypokalaemia increases toxicity)", "Aminoglycosides (ototoxicity)", "NSAIDs (reduced effect)"],
-    "monitoring": ["Fluid balance", "Electrolytes", "Blood pressure", "Renal function"],
+    "indications": [
+      "Pulmonary oedema",
+      "Heart failure",
+      "Oedema due to renal/hepatic disease"
+    ],
+    "contraindications": [
+      "Anuria",
+      "Severe electrolyte depletion",
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Hypokalaemia",
+      "Hypotension",
+      "Dehydration",
+      "Ototoxicity (high doses)"
+    ],
+    "interactions": [
+      "Digoxin (hypokalaemia increases toxicity)",
+      "Aminoglycosides (ototoxicity)",
+      "NSAIDs (reduced effect)"
+    ],
+    "monitoring": [
+      "Fluid balance",
+      "Electrolytes",
+      "Blood pressure",
+      "Renal function"
+    ],
     "administration": "Oral or IV. Slow IV administration recommended.",
     "patient_education": "Report excessive urination, dizziness, or muscle cramps.",
     "dosage_note": "Dose depends on indication and response. Verify against Uganda Clinical Guidelines.",
@@ -148,15 +318,1957 @@
     "generic_name": "Soluble Insulin (Regular Insulin)",
     "class": "Antidiabetic hormone",
     "mechanism": "Promotes cellular glucose uptake and inhibits hepatic glucose production.",
-    "indications": ["Type 1 diabetes", "Diabetic ketoacidosis", "Hyperglycaemia in Type 2 diabetes when required"],
-    "contraindications": ["Hypoglycaemia"],
-    "adverse_effects": ["Hypoglycaemia", "Injection site reactions", "Lipodystrophy"],
-    "interactions": ["Beta-blockers (mask hypoglycaemia)", "Corticosteroids (raise glucose)", "Alcohol"],
-    "monitoring": ["Blood glucose", "HbA1c", "Signs of hypoglycaemia"],
+    "indications": [
+      "Type 1 diabetes",
+      "Diabetic ketoacidosis",
+      "Hyperglycaemia in Type 2 diabetes when required"
+    ],
+    "contraindications": [
+      "Hypoglycaemia"
+    ],
+    "adverse_effects": [
+      "Hypoglycaemia",
+      "Injection site reactions",
+      "Lipodystrophy"
+    ],
+    "interactions": [
+      "Beta-blockers (mask hypoglycaemia)",
+      "Corticosteroids (raise glucose)",
+      "Alcohol"
+    ],
+    "monitoring": [
+      "Blood glucose",
+      "HbA1c",
+      "Signs of hypoglycaemia"
+    ],
     "administration": "Subcutaneous injection or IV infusion per protocol. Rotate injection sites.",
     "patient_education": "Teach injection technique, hypoglycaemia recognition, and storage.",
     "dosage_note": "Dose must be individualised. Verify against Uganda Clinical Guidelines and prescriber orders.",
     "reference": "Uganda Clinical Guidelines; WHO Diabetes Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ampicillin",
+    "generic_name": "Ampicillin",
+    "class": "Penicillin antibiotic",
+    "mechanism": "Inhibits bacterial cell wall synthesis.",
+    "indications": [
+      "Respiratory infections",
+      "UTI",
+      "Meningitis (selected)",
+      "Sepsis"
+    ],
+    "contraindications": [
+      "Penicillin allergy"
+    ],
+    "adverse_effects": [
+      "Rash",
+      "Diarrhoea",
+      "Anaphylaxis (rare)"
+    ],
+    "interactions": [
+      "Allopurinol (rash)",
+      "Methotrexate"
+    ],
+    "monitoring": [
+      "Allergic reactions",
+      "Clinical response"
+    ],
+    "administration": "Oral, IM, or IV per protocol.",
+    "patient_education": "Complete full course. Report rash or breathing difficulty.",
+    "dosage_note": "Verify against Uganda Clinical Guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "benzylpenicillin",
+    "generic_name": "Benzylpenicillin (Penicillin G)",
+    "class": "Penicillin antibiotic",
+    "mechanism": "Inhibits bacterial cell wall synthesis.",
+    "indications": [
+      "Severe infections",
+      "Meningitis",
+      "Syphilis"
+    ],
+    "contraindications": [
+      "Penicillin allergy"
+    ],
+    "adverse_effects": [
+      "Anaphylaxis",
+      "Rash",
+      "Injection site pain"
+    ],
+    "interactions": [
+      "Probenecid",
+      "Methotrexate"
+    ],
+    "monitoring": [
+      "Allergic reactions"
+    ],
+    "administration": "IV or IM per protocol.",
+    "patient_education": "Report rash or breathing difficulty.",
+    "dosage_note": "Verify against Uganda Clinical Guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "gentamicin",
+    "generic_name": "Gentamicin",
+    "class": "Aminoglycoside antibiotic",
+    "mechanism": "Inhibits bacterial protein synthesis.",
+    "indications": [
+      "Severe Gram-negative infections",
+      "Sepsis",
+      "Neonatal sepsis"
+    ],
+    "contraindications": [
+      "Myasthenia gravis",
+      "Severe renal impairment (relative)"
+    ],
+    "adverse_effects": [
+      "Nephrotoxicity",
+      "Ototoxicity"
+    ],
+    "interactions": [
+      "Loop diuretics",
+      "Other nephrotoxics"
+    ],
+    "monitoring": [
+      "Renal function",
+      "Hearing",
+      "Drug levels where available"
+    ],
+    "administration": "IV or IM per protocol.",
+    "patient_education": "Report hearing changes or reduced urine.",
+    "dosage_note": "Weight-based; verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "azithromycin",
+    "generic_name": "Azithromycin",
+    "class": "Macrolide antibiotic",
+    "mechanism": "Inhibits bacterial protein synthesis.",
+    "indications": [
+      "Respiratory infections",
+      "Trachoma",
+      "STIs"
+    ],
+    "contraindications": [
+      "Macrolide allergy"
+    ],
+    "adverse_effects": [
+      "Nausea",
+      "Diarrhoea",
+      "QT prolongation"
+    ],
+    "interactions": [
+      "QT-prolonging drugs",
+      "Warfarin"
+    ],
+    "monitoring": [
+      "Clinical response",
+      "ECG if at risk"
+    ],
+    "administration": "Oral or IV per prescription.",
+    "patient_education": "Complete course. Report palpitations.",
+    "dosage_note": "Verify against Uganda Clinical Guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ciprofloxacin",
+    "generic_name": "Ciprofloxacin",
+    "class": "Fluoroquinolone antibiotic",
+    "mechanism": "Inhibits bacterial DNA gyrase.",
+    "indications": [
+      "UTI",
+      "Typhoid",
+      "Bone/joint infections",
+      "Anthrax"
+    ],
+    "contraindications": [
+      "Children (relative)",
+      "Pregnancy (relative)",
+      "Tendon disorders"
+    ],
+    "adverse_effects": [
+      "Tendinitis",
+      "Nausea",
+      "QT prolongation",
+      "Photosensitivity"
+    ],
+    "interactions": [
+      "Antacids",
+      "Theophylline",
+      "Warfarin"
+    ],
+    "monitoring": [
+      "Tendon symptoms",
+      "Renal function"
+    ],
+    "administration": "Oral or IV per prescription.",
+    "patient_education": "Avoid sun exposure. Report tendon pain.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "doxycycline",
+    "generic_name": "Doxycycline",
+    "class": "Tetracycline antibiotic",
+    "mechanism": "Inhibits bacterial protein synthesis.",
+    "indications": [
+      "Cholera",
+      "Typhoid",
+      "Rickettsial infections",
+      "Acne",
+      "Malaria prophylaxis"
+    ],
+    "contraindications": [
+      "Pregnancy",
+      "Children under 8 (relative)"
+    ],
+    "adverse_effects": [
+      "Photosensitivity",
+      "Nausea",
+      "Oesophageal irritation"
+    ],
+    "interactions": [
+      "Antacids",
+      "Iron",
+      "Warfarin"
+    ],
+    "monitoring": [
+      "Clinical response"
+    ],
+    "administration": "Oral with water; avoid lying down immediately after.",
+    "patient_education": "Take with water. Avoid sun exposure.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "cotrimoxazole",
+    "generic_name": "Cotrimoxazole (Trimethoprim-Sulfamethoxazole)",
+    "class": "Sulfonamide antibiotic",
+    "mechanism": "Inhibits folate synthesis.",
+    "indications": [
+      "UTI",
+      "Respiratory infections",
+      "Pneumocystis pneumonia prophylaxis"
+    ],
+    "contraindications": [
+      "Sulfonamide allergy",
+      "Severe hepatic/renal impairment"
+    ],
+    "adverse_effects": [
+      "Rash",
+      "Nausea",
+      "Hyperkalaemia",
+      "Bone marrow suppression"
+    ],
+    "interactions": [
+      "Warfarin",
+      "Methotrexate",
+      "ACE inhibitors"
+    ],
+    "monitoring": [
+      "CBC",
+      "Renal function"
+    ],
+    "administration": "Oral or IV per prescription.",
+    "patient_education": "Report rash. Take with plenty of water.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "erythromycin",
+    "generic_name": "Erythromycin",
+    "class": "Macrolide antibiotic",
+    "mechanism": "Inhibits bacterial protein synthesis.",
+    "indications": [
+      "Respiratory infections",
+      "Whooping cough",
+      "Skin infections"
+    ],
+    "contraindications": [
+      "Macrolide allergy"
+    ],
+    "adverse_effects": [
+      "GI upset",
+      "QT prolongation"
+    ],
+    "interactions": [
+      "CYP3A4 inhibitors",
+      "Warfarin"
+    ],
+    "monitoring": [
+      "GI tolerance"
+    ],
+    "administration": "Oral or IV per prescription.",
+    "patient_education": "Take with food if GI upset.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "nitrofurantoin",
+    "generic_name": "Nitrofurantoin",
+    "class": "Urinary antibiotic",
+    "mechanism": "Damages bacterial DNA.",
+    "indications": [
+      "Uncomplicated lower UTI"
+    ],
+    "contraindications": [
+      "Renal impairment",
+      "Pregnancy near term"
+    ],
+    "adverse_effects": [
+      "Nausea",
+      "Brown urine",
+      "Pulmonary toxicity (long-term)"
+    ],
+    "interactions": [
+      "Antacids"
+    ],
+    "monitoring": [
+      "Urine output",
+      "Clinical response"
+    ],
+    "administration": "Oral with food.",
+    "patient_education": "May turn urine brown. Complete course.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "artesunate",
+    "generic_name": "Artesunate",
+    "class": "Artemisinin derivative",
+    "mechanism": "Rapidly reduces parasite biomass.",
+    "indications": [
+      "Severe malaria"
+    ],
+    "contraindications": [
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Delayed haemolysis",
+      "Reticulocytopenia",
+      "Hypotension (rare)"
+    ],
+    "interactions": [
+      "QT-prolonging drugs"
+    ],
+    "monitoring": [
+      "Clinical response",
+      "Hb after treatment"
+    ],
+    "administration": "IV or IM per protocol.",
+    "patient_education": "Complete treatment and follow-up.",
+    "dosage_note": "Verify against WHO/Uganda guidelines.",
+    "reference": "WHO Malaria Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "quinine",
+    "generic_name": "Quinine",
+    "class": "Antimalarial alkaloid",
+    "mechanism": "Disrupts parasite metabolism.",
+    "indications": [
+      "Severe malaria",
+      "Resistant malaria"
+    ],
+    "contraindications": [
+      "Blackwater fever history",
+      "QT prolongation"
+    ],
+    "adverse_effects": [
+      "Cinchonism",
+      "Hypoglycaemia",
+      "QT prolongation"
+    ],
+    "interactions": [
+      "QT-prolonging drugs",
+      "Digoxin"
+    ],
+    "monitoring": [
+      "Blood glucose",
+      "ECG",
+      "Hearing"
+    ],
+    "administration": "IV infusion or oral per protocol.",
+    "patient_education": "Report tinnitus, visual changes.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "WHO Malaria Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "mefloquine",
+    "generic_name": "Mefloquine",
+    "class": "Antimalarial",
+    "mechanism": "Interferes with parasite metabolism.",
+    "indications": [
+      "Malaria prophylaxis and treatment (selected)"
+    ],
+    "contraindications": [
+      "History of psychiatric disorders",
+      "Seizure disorders"
+    ],
+    "adverse_effects": [
+      "Dizziness",
+      "Psychiatric symptoms",
+      "Cardiac effects"
+    ],
+    "interactions": [
+      "QT-prolonging drugs",
+      "Warfarin"
+    ],
+    "monitoring": [
+      "Psychological symptoms"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Report mood changes or insomnia.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "WHO Malaria Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "isoniazid",
+    "generic_name": "Isoniazid (INH)",
+    "class": "Antituberculosis drug",
+    "mechanism": "Inhibits mycolic acid synthesis in M. tuberculosis.",
+    "indications": [
+      "Active TB",
+      "Latent TB prophylaxis"
+    ],
+    "contraindications": [
+      "Severe hepatic disease"
+    ],
+    "adverse_effects": [
+      "Peripheral neuropathy",
+      "Hepatotoxicity"
+    ],
+    "interactions": [
+      "Rifampicin",
+      "Alcohol"
+    ],
+    "monitoring": [
+      "Liver function",
+      "Symptoms of neuropathy"
+    ],
+    "administration": "Oral per DOTS protocol.",
+    "patient_education": "Take as prescribed. Report jaundice or numbness.",
+    "dosage_note": "Verify against WHO TB guidelines.",
+    "reference": "WHO TB Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "rifampicin",
+    "generic_name": "Rifampicin",
+    "class": "Antituberculosis drug",
+    "mechanism": "Inhibits bacterial RNA synthesis.",
+    "indications": [
+      "Active TB",
+      "Leprosy",
+      "Meningococcal prophylaxis"
+    ],
+    "contraindications": [
+      "Severe hepatic disease",
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Orange body fluids",
+      "Hepatotoxicity",
+      "Flu-like syndrome"
+    ],
+    "interactions": [
+      "Many drugs (CYP inducer) — check before use"
+    ],
+    "monitoring": [
+      "Liver function"
+    ],
+    "administration": "Oral per DOTS protocol.",
+    "patient_education": "Urine/tears may turn orange — normal.",
+    "dosage_note": "Verify against WHO TB guidelines.",
+    "reference": "WHO TB Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "pyrazinamide",
+    "generic_name": "Pyrazinamide",
+    "class": "Antituberculosis drug",
+    "mechanism": "Inhibits bacterial growth in acidic medium.",
+    "indications": [
+      "Active TB (intensive phase)"
+    ],
+    "contraindications": [
+      "Severe hepatic disease"
+    ],
+    "adverse_effects": [
+      "Hepatotoxicity",
+      "Hyperuricaemia",
+      "Rash"
+    ],
+    "interactions": [
+      "Other hepatotoxic drugs"
+    ],
+    "monitoring": [
+      "Liver function",
+      "Uric acid"
+    ],
+    "administration": "Oral per DOTS protocol.",
+    "patient_education": "Report jaundice, dark urine, joint pain.",
+    "dosage_note": "Verify against WHO TB guidelines.",
+    "reference": "WHO TB Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ethambutol",
+    "generic_name": "Ethambutol",
+    "class": "Antituberculosis drug",
+    "mechanism": "Inhibits bacterial cell wall synthesis.",
+    "indications": [
+      "Active TB"
+    ],
+    "contraindications": [
+      "Optic neuritis",
+      "Severe visual impairment"
+    ],
+    "adverse_effects": [
+      "Optic neuritis",
+      "Visual changes",
+      "Peripheral neuritis"
+    ],
+    "interactions": [
+      "Aluminium-containing antacids"
+    ],
+    "monitoring": [
+      "Vision (colour, acuity)"
+    ],
+    "administration": "Oral per DOTS protocol.",
+    "patient_education": "Report vision changes immediately.",
+    "dosage_note": "Verify against WHO TB guidelines.",
+    "reference": "WHO TB Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "amlodipine",
+    "generic_name": "Amlodipine",
+    "class": "Calcium channel blocker",
+    "mechanism": "Relaxes arterial smooth muscle, reducing BP.",
+    "indications": [
+      "Hypertension",
+      "Angina"
+    ],
+    "contraindications": [
+      "Severe aortic stenosis",
+      "Cardiogenic shock"
+    ],
+    "adverse_effects": [
+      "Ankle oedema",
+      "Flushing",
+      "Headache"
+    ],
+    "interactions": [
+      "Simvastatin",
+      "Grapefruit juice"
+    ],
+    "monitoring": [
+      "BP",
+      "Oedema"
+    ],
+    "administration": "Oral once daily per prescription.",
+    "patient_education": "Report swelling of ankles.",
+    "dosage_note": "Verify against Uganda Clinical Guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "atenolol",
+    "generic_name": "Atenolol",
+    "class": "Beta-blocker",
+    "mechanism": "Blocks beta-1 receptors, reducing heart rate and BP.",
+    "indications": [
+      "Hypertension",
+      "Angina",
+      "Post-MI"
+    ],
+    "contraindications": [
+      "Severe asthma",
+      "Heart block",
+      "Bradycardia"
+    ],
+    "adverse_effects": [
+      "Fatigue",
+      "Cold extremities",
+      "Bradycardia"
+    ],
+    "interactions": [
+      "Calcium channel blockers",
+      "Insulin"
+    ],
+    "monitoring": [
+      "Heart rate",
+      "BP"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Do not stop suddenly.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "enalapril",
+    "generic_name": "Enalapril",
+    "class": "ACE inhibitor",
+    "mechanism": "Blocks conversion of angiotensin I to angiotensin II.",
+    "indications": [
+      "Hypertension",
+      "Heart failure"
+    ],
+    "contraindications": [
+      "Pregnancy",
+      "Renal artery stenosis",
+      "Angioedema history"
+    ],
+    "adverse_effects": [
+      "Cough",
+      "Hyperkalaemia",
+      "Renal impairment"
+    ],
+    "interactions": [
+      "Potassium supplements",
+      "NSAIDs",
+      "Lithium"
+    ],
+    "monitoring": [
+      "BP",
+      "Renal function",
+      "Potassium"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Report persistent cough or swelling.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "losartan",
+    "generic_name": "Losartan",
+    "class": "Angiotensin receptor blocker",
+    "mechanism": "Blocks angiotensin II receptors.",
+    "indications": [
+      "Hypertension",
+      "Diabetic nephropathy"
+    ],
+    "contraindications": [
+      "Pregnancy"
+    ],
+    "adverse_effects": [
+      "Hyperkalaemia",
+      "Dizziness",
+      "Renal impairment"
+    ],
+    "interactions": [
+      "Potassium supplements",
+      "NSAIDs"
+    ],
+    "monitoring": [
+      "BP",
+      "Renal function",
+      "Potassium"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Report dizziness or swelling.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "nifedipine",
+    "generic_name": "Nifedipine",
+    "class": "Calcium channel blocker",
+    "mechanism": "Relaxes vascular smooth muscle.",
+    "indications": [
+      "Hypertension",
+      "Severe hypertension in pregnancy"
+    ],
+    "contraindications": [
+      "Cardiogenic shock",
+      "Severe aortic stenosis"
+    ],
+    "adverse_effects": [
+      "Headache",
+      "Flushing",
+      "Tachycardia"
+    ],
+    "interactions": [
+      "Grapefruit juice",
+      "Beta-blockers"
+    ],
+    "monitoring": [
+      "BP",
+      "Heart rate"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Report headache or palpitations.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "atorvastatin",
+    "generic_name": "Atorvastatin",
+    "class": "Statin",
+    "mechanism": "Inhibits HMG-CoA reductase, lowering cholesterol.",
+    "indications": [
+      "High cholesterol",
+      "Cardiovascular prevention"
+    ],
+    "contraindications": [
+      "Active liver disease",
+      "Pregnancy"
+    ],
+    "adverse_effects": [
+      "Muscle pain",
+      "Liver enzyme rise"
+    ],
+    "interactions": [
+      "Grapefruit",
+      "Fibrates",
+      "Cyclosporine"
+    ],
+    "monitoring": [
+      "Liver function",
+      "Muscle symptoms"
+    ],
+    "administration": "Oral at night per prescription.",
+    "patient_education": "Report unexplained muscle pain.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "digoxin",
+    "generic_name": "Digoxin",
+    "class": "Cardiac glycoside",
+    "mechanism": "Increases cardiac contractility, slows AV conduction.",
+    "indications": [
+      "Heart failure",
+      "Atrial fibrillation"
+    ],
+    "contraindications": [
+      "Ventricular tachycardia",
+      "Heart block"
+    ],
+    "adverse_effects": [
+      "Nausea",
+      "Visual changes (yellow-green vision)",
+      "Arrhythmia"
+    ],
+    "interactions": [
+      "Diuretics (hypokalaemia)",
+      "Amiodarone",
+      "Verapamil"
+    ],
+    "monitoring": [
+      "Heart rate",
+      "Digoxin level",
+      "Potassium"
+    ],
+    "administration": "Oral or IV per prescription.",
+    "patient_education": "Report nausea, visual changes, palpitations.",
+    "dosage_note": "Narrow therapeutic index — verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "warfarin",
+    "generic_name": "Warfarin",
+    "class": "Vitamin K antagonist",
+    "mechanism": "Inhibits vitamin K-dependent clotting factors.",
+    "indications": [
+      "DVT/PE",
+      "Atrial fibrillation",
+      "Mechanical valves"
+    ],
+    "contraindications": [
+      "Active bleeding",
+      "Pregnancy"
+    ],
+    "adverse_effects": [
+      "Bleeding",
+      "Skin necrosis (rare)"
+    ],
+    "interactions": [
+      "Many drugs — check before use"
+    ],
+    "monitoring": [
+      "INR",
+      "Bleeding signs"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Regular INR checks. Report bleeding.",
+    "dosage_note": "Narrow therapeutic index — verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "aspirin",
+    "generic_name": "Aspirin (Acetylsalicylic acid)",
+    "class": "Antiplatelet / NSAID",
+    "mechanism": "Inhibits platelet aggregation (low dose) and prostaglandins.",
+    "indications": [
+      "Cardiovascular prevention",
+      "Pain",
+      "Fever"
+    ],
+    "contraindications": [
+      "Active peptic ulcer",
+      "Children with viral illness (Reye's syndrome)",
+      "Bleeding disorders"
+    ],
+    "adverse_effects": [
+      "GI irritation",
+      "Bleeding",
+      "Tinnitus"
+    ],
+    "interactions": [
+      "Warfarin",
+      "NSAIDs",
+      "Methotrexate"
+    ],
+    "monitoring": [
+      "Bleeding signs",
+      "GI symptoms"
+    ],
+    "administration": "Oral; take with food.",
+    "patient_education": "Report black stools or stomach pain.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "clopidogrel",
+    "generic_name": "Clopidogrel",
+    "class": "Antiplatelet",
+    "mechanism": "Inhibits ADP-mediated platelet aggregation.",
+    "indications": [
+      "Acute coronary syndrome",
+      "Stroke prevention"
+    ],
+    "contraindications": [
+      "Active bleeding"
+    ],
+    "adverse_effects": [
+      "Bleeding",
+      "Rash"
+    ],
+    "interactions": [
+      "Omeprazole",
+      "Warfarin"
+    ],
+    "monitoring": [
+      "Bleeding signs"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Report unusual bleeding.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "metformin",
+    "generic_name": "Metformin",
+    "class": "Biguanide",
+    "mechanism": "Reduces hepatic glucose production and improves insulin sensitivity.",
+    "indications": [
+      "Type 2 diabetes"
+    ],
+    "contraindications": [
+      "Severe renal impairment",
+      "Metabolic acidosis"
+    ],
+    "adverse_effects": [
+      "GI upset",
+      "Vitamin B12 deficiency",
+      "Lactic acidosis (rare)"
+    ],
+    "interactions": [
+      "Contrast media",
+      "Alcohol"
+    ],
+    "monitoring": [
+      "Renal function",
+      "B12"
+    ],
+    "administration": "Oral with meals per prescription.",
+    "patient_education": "Take with food. Report persistent GI upset.",
+    "dosage_note": "Verify against Uganda Clinical Guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "glibenclamide",
+    "generic_name": "Glibenclamide",
+    "class": "Sulfonylurea",
+    "mechanism": "Stimulates insulin release from pancreas.",
+    "indications": [
+      "Type 2 diabetes"
+    ],
+    "contraindications": [
+      "Type 1 diabetes",
+      "Severe renal/hepatic impairment"
+    ],
+    "adverse_effects": [
+      "Hypoglycaemia",
+      "Weight gain"
+    ],
+    "interactions": [
+      "Beta-blockers",
+      "NSAIDs",
+      "Alcohol"
+    ],
+    "monitoring": [
+      "Blood glucose"
+    ],
+    "administration": "Oral before meals per prescription.",
+    "patient_education": "Recognise and treat hypoglycaemia.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "insulin-nph",
+    "generic_name": "Isophane Insulin (NPH)",
+    "class": "Intermediate-acting insulin",
+    "mechanism": "Promotes cellular glucose uptake; inhibits hepatic glucose production.",
+    "indications": [
+      "Type 1 diabetes",
+      "Type 2 diabetes when needed"
+    ],
+    "contraindications": [
+      "Hypoglycaemia"
+    ],
+    "adverse_effects": [
+      "Hypoglycaemia",
+      "Lipodystrophy"
+    ],
+    "interactions": [
+      "Beta-blockers mask hypoglycaemia"
+    ],
+    "monitoring": [
+      "Blood glucose"
+    ],
+    "administration": "Subcutaneous per prescription; rotate sites.",
+    "patient_education": "Storage and injection technique.",
+    "dosage_note": "Individualised — verify against prescription.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "beclometasone",
+    "generic_name": "Beclometasone (inhaled)",
+    "class": "Inhaled corticosteroid",
+    "mechanism": "Reduces airway inflammation.",
+    "indications": [
+      "Persistent asthma",
+      "COPD (selected)"
+    ],
+    "contraindications": [
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Oral thrush",
+      "Hoarseness"
+    ],
+    "interactions": [
+      "Few clinically significant"
+    ],
+    "monitoring": [
+      "Symptom control",
+      "Oral hygiene"
+    ],
+    "administration": "Inhaled; rinse mouth after use.",
+    "patient_education": "Rinse mouth after each use. Use daily.",
+    "dosage_note": "Verify against asthma guidelines.",
+    "reference": "WHO Asthma Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "prednisolone",
+    "generic_name": "Prednisolone",
+    "class": "Oral corticosteroid",
+    "mechanism": "Anti-inflammatory and immunosuppressive.",
+    "indications": [
+      "Severe asthma",
+      "Inflammatory conditions",
+      "Autoimmune disease"
+    ],
+    "contraindications": [
+      "Systemic infection without cover",
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Hyperglycaemia",
+      "Weight gain",
+      "Infection risk",
+      "Osteoporosis (long-term)"
+    ],
+    "interactions": [
+      "NSAIDs",
+      "Diabetes drugs",
+      "Live vaccines"
+    ],
+    "monitoring": [
+      "Glucose",
+      "Blood pressure",
+      "Infection signs"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Do not stop long courses suddenly.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ipratropium",
+    "generic_name": "Ipratropium bromide",
+    "class": "Anticholinergic bronchodilator",
+    "mechanism": "Blocks muscarinic receptors in airways.",
+    "indications": [
+      "Asthma",
+      "COPD"
+    ],
+    "contraindications": [
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Dry mouth",
+      "Cough"
+    ],
+    "interactions": [
+      "Few significant"
+    ],
+    "monitoring": [
+      "Respiratory response"
+    ],
+    "administration": "Inhaled per prescription.",
+    "patient_education": "Use as prescribed; rinse mouth.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "WHO Asthma Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ibuprofen",
+    "generic_name": "Ibuprofen",
+    "class": "NSAID",
+    "mechanism": "Inhibits prostaglandin synthesis.",
+    "indications": [
+      "Pain",
+      "Fever",
+      "Inflammation"
+    ],
+    "contraindications": [
+      "Peptic ulcer",
+      "Renal impairment",
+      "Third trimester pregnancy"
+    ],
+    "adverse_effects": [
+      "GI bleeding",
+      "Renal impairment",
+      "Hypertension"
+    ],
+    "interactions": [
+      "Anticoagulants",
+      "ACE inhibitors",
+      "Diuretics"
+    ],
+    "monitoring": [
+      "GI symptoms",
+      "Renal function"
+    ],
+    "administration": "Oral with food per prescription.",
+    "patient_education": "Take with food. Report stomach pain or black stools.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "diclofenac",
+    "generic_name": "Diclofenac",
+    "class": "NSAID",
+    "mechanism": "Inhibits prostaglandin synthesis.",
+    "indications": [
+      "Pain",
+      "Inflammation",
+      "Arthritis"
+    ],
+    "contraindications": [
+      "Peptic ulcer",
+      "Severe renal/hepatic impairment"
+    ],
+    "adverse_effects": [
+      "GI irritation",
+      "Cardiovascular risk"
+    ],
+    "interactions": [
+      "Anticoagulants",
+      "ACE inhibitors"
+    ],
+    "monitoring": [
+      "GI symptoms",
+      "BP"
+    ],
+    "administration": "Oral, IM, or topical per prescription.",
+    "patient_education": "Report GI pain or swelling.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "tramadol",
+    "generic_name": "Tramadol",
+    "class": "Opioid analgesic",
+    "mechanism": "Weak opioid agonist and monoamine reuptake inhibitor.",
+    "indications": [
+      "Moderate to severe pain"
+    ],
+    "contraindications": [
+      "Seizure disorders",
+      "Severe renal impairment"
+    ],
+    "adverse_effects": [
+      "Dizziness",
+      "Nausea",
+      "Seizures (high dose)"
+    ],
+    "interactions": [
+      "SSRIs",
+      "MAO inhibitors",
+      "CNS depressants"
+    ],
+    "monitoring": [
+      "Pain relief",
+      "Drowsiness"
+    ],
+    "administration": "Oral or IV per prescription.",
+    "patient_education": "Avoid driving. Report seizures or severe dizziness.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "morphine",
+    "generic_name": "Morphine",
+    "class": "Opioid analgesic",
+    "mechanism": "Binds opioid receptors, reducing pain perception.",
+    "indications": [
+      "Severe pain",
+      "Palliative care",
+      "Myocardial infarction pain"
+    ],
+    "contraindications": [
+      "Respiratory depression",
+      "Paralytic ileus"
+    ],
+    "adverse_effects": [
+      "Respiratory depression",
+      "Constipation",
+      "Dependence"
+    ],
+    "interactions": [
+      "CNS depressants",
+      "Alcohol"
+    ],
+    "monitoring": [
+      "Respiratory rate",
+      "Consciousness"
+    ],
+    "administration": "IV, IM, oral per prescription.",
+    "patient_education": "Report drowsiness, constipation.",
+    "dosage_note": "Controlled drug — verify against guidelines.",
+    "reference": "WHO Pain Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "omeprazole",
+    "generic_name": "Omeprazole",
+    "class": "Proton pump inhibitor",
+    "mechanism": "Reduces gastric acid secretion.",
+    "indications": [
+      "Peptic ulcer",
+      "GORD",
+      "Dyspepsia"
+    ],
+    "contraindications": [
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Headache",
+      "GI upset",
+      "B12 deficiency (long-term)"
+    ],
+    "interactions": [
+      "Clopidogrel",
+      "Ketoconazole"
+    ],
+    "monitoring": [
+      "Symptom relief"
+    ],
+    "administration": "Oral before meals per prescription.",
+    "patient_education": "Take 30 minutes before breakfast.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "metoclopramide",
+    "generic_name": "Metoclopramide",
+    "class": "Prokinetic / antiemetic",
+    "mechanism": "Blocks dopamine receptors; increases gastric motility.",
+    "indications": [
+      "Nausea",
+      "Vomiting"
+    ],
+    "contraindications": [
+      "GI obstruction",
+      "Parkinson's disease"
+    ],
+    "adverse_effects": [
+      "Extrapyramidal symptoms",
+      "Drowsiness"
+    ],
+    "interactions": [
+      "Antipsychotics",
+      "MAO inhibitors"
+    ],
+    "monitoring": [
+      "Neurological symptoms"
+    ],
+    "administration": "Oral or IV per prescription.",
+    "patient_education": "Report muscle stiffness or abnormal movements.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ondansetron",
+    "generic_name": "Ondansetron",
+    "class": "5-HT3 antagonist",
+    "mechanism": "Blocks serotonin receptors in vomiting centre.",
+    "indications": [
+      "Nausea and vomiting (post-op, chemo, gastroenteritis)"
+    ],
+    "contraindications": [
+      "QT prolongation",
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Headache",
+      "Constipation"
+    ],
+    "interactions": [
+      "QT-prolonging drugs"
+    ],
+    "monitoring": [
+      "ECG if at risk"
+    ],
+    "administration": "Oral or IV per prescription.",
+    "patient_education": "Report palpitations.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "loperamide",
+    "generic_name": "Loperamide",
+    "class": "Antimotility agent",
+    "mechanism": "Reduces gut motility.",
+    "indications": [
+      "Non-invasive diarrhoea"
+    ],
+    "contraindications": [
+      "Bloody diarrhoea",
+      "Children under 2",
+      "Severe colitis"
+    ],
+    "adverse_effects": [
+      "Constipation",
+      "Abdominal cramping"
+    ],
+    "interactions": [
+      "QT-prolonging drugs"
+    ],
+    "monitoring": [
+      "Diarrhoea resolution"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Do not use in bloody diarrhoea or high fever.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ors",
+    "generic_name": "Oral Rehydration Salts (ORS)",
+    "class": "Electrolyte replacement",
+    "mechanism": "Replaces lost fluids and electrolytes via sodium-glucose co-transport.",
+    "indications": [
+      "Dehydration",
+      "Diarrhoea",
+      "Vomiting"
+    ],
+    "contraindications": [
+      "Severe dehydration requiring IV",
+      "Intestinal obstruction"
+    ],
+    "adverse_effects": [
+      "Hypernatraemia if incorrectly prepared"
+    ],
+    "interactions": [
+      "None significant"
+    ],
+    "monitoring": [
+      "Hydration status",
+      "Urine output"
+    ],
+    "administration": "Oral, after dissolving sachet in clean water.",
+    "patient_education": "Use correct water volume. Give small frequent sips.",
+    "dosage_note": "Follow sachet instructions.",
+    "reference": "WHO IMCI",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "zinc",
+    "generic_name": "Zinc sulfate",
+    "class": "Micronutrient",
+    "mechanism": "Supports immune function and intestinal repair.",
+    "indications": [
+      "Acute diarrhoea in children"
+    ],
+    "contraindications": [
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Vomiting",
+      "Nausea"
+    ],
+    "interactions": [
+      "Antibiotics (separate doses)"
+    ],
+    "monitoring": [
+      "Diarrhoea duration"
+    ],
+    "administration": "Oral per IMCI.",
+    "patient_education": "Complete 10–14 days course.",
+    "dosage_note": "Weight/age-based per IMCI.",
+    "reference": "WHO IMCI",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "phenobarbital",
+    "generic_name": "Phenobarbital",
+    "class": "Barbiturate anticonvulsant",
+    "mechanism": "Enhances GABA activity.",
+    "indications": [
+      "Seizures",
+      "Neonatal seizures"
+    ],
+    "contraindications": [
+      "Severe respiratory depression",
+      "Porphyria"
+    ],
+    "adverse_effects": [
+      "Sedation",
+      "Dependence",
+      "Respiratory depression"
+    ],
+    "interactions": [
+      "CNS depressants",
+      "Warfarin"
+    ],
+    "monitoring": [
+      "Sedation",
+      "Respiratory rate"
+    ],
+    "administration": "IV, IM, or oral per prescription.",
+    "patient_education": "Do not stop suddenly.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "phenytoin",
+    "generic_name": "Phenytoin",
+    "class": "Anticonvulsant",
+    "mechanism": "Blocks voltage-gated sodium channels.",
+    "indications": [
+      "Seizures",
+      "Status epilepticus (after benzodiazepines)"
+    ],
+    "contraindications": [
+      "Heart block",
+      "Bradycardia"
+    ],
+    "adverse_effects": [
+      "Gingival hyperplasia",
+      "Ataxia",
+      "Hypersensitivity rash"
+    ],
+    "interactions": [
+      "Many drugs (narrow therapeutic index)"
+    ],
+    "monitoring": [
+      "Drug levels",
+      "Gums",
+      "BP during IV use"
+    ],
+    "administration": "Oral or slow IV per protocol.",
+    "patient_education": "Report rash, gum swelling.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "carbamazepine",
+    "generic_name": "Carbamazepine",
+    "class": "Anticonvulsant",
+    "mechanism": "Blocks voltage-gated sodium channels.",
+    "indications": [
+      "Epilepsy",
+      "Trigeminal neuralgia"
+    ],
+    "contraindications": [
+      "Heart block",
+      "Porphyria"
+    ],
+    "adverse_effects": [
+      "Hyponatraemia",
+      "Rash",
+      "Blood dyscrasias"
+    ],
+    "interactions": [
+      "Many drugs (CYP inducer)"
+    ],
+    "monitoring": [
+      "CBC",
+      "Sodium"
+    ],
+    "administration": "Oral with food per prescription.",
+    "patient_education": "Report rash or fever.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "haloperidol",
+    "generic_name": "Haloperidol",
+    "class": "Typical antipsychotic",
+    "mechanism": "Blocks dopamine D2 receptors.",
+    "indications": [
+      "Psychosis",
+      "Severe agitation",
+      "Schizophrenia"
+    ],
+    "contraindications": [
+      "Parkinson's disease",
+      "Severe depression"
+    ],
+    "adverse_effects": [
+      "Extrapyramidal symptoms",
+      "Tardive dyskinesia",
+      "QT prolongation"
+    ],
+    "interactions": [
+      "QT-prolonging drugs",
+      "Levodopa"
+    ],
+    "monitoring": [
+      "Neurological signs",
+      "ECG"
+    ],
+    "administration": "Oral or IM per prescription.",
+    "patient_education": "Report stiffness or abnormal movements.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "fluoxetine",
+    "generic_name": "Fluoxetine",
+    "class": "SSRI antidepressant",
+    "mechanism": "Inhibits serotonin reuptake.",
+    "indications": [
+      "Depression",
+      "OCD",
+      "Bulimia"
+    ],
+    "contraindications": [
+      "MAO inhibitor use",
+      "Severe renal impairment"
+    ],
+    "adverse_effects": [
+      "Nausea",
+      "Insomnia",
+      "Sexual dysfunction",
+      "Serotonin syndrome"
+    ],
+    "interactions": [
+      "MAO inhibitors",
+      "Tramadol",
+      "Warfarin"
+    ],
+    "monitoring": [
+      "Mood",
+      "Suicide risk early in treatment"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Takes weeks to work. Report worsening mood.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "WHO Mental Health Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "amitriptyline",
+    "generic_name": "Amitriptyline",
+    "class": "Tricyclic antidepressant",
+    "mechanism": "Inhibits serotonin and noradrenaline reuptake.",
+    "indications": [
+      "Depression",
+      "Neuropathic pain",
+      "Migraine prophylaxis"
+    ],
+    "contraindications": [
+      "Recent MI",
+      "Heart block"
+    ],
+    "adverse_effects": [
+      "Dry mouth",
+      "Sedation",
+      "Urinary retention"
+    ],
+    "interactions": [
+      "MAO inhibitors",
+      "QT-prolonging drugs"
+    ],
+    "monitoring": [
+      "Mood",
+      "ECG"
+    ],
+    "administration": "Oral at night per prescription.",
+    "patient_education": "Take at night. Report palpitations.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "magnesium-sulphate",
+    "generic_name": "Magnesium Sulphate",
+    "class": "Anticonvulsant / electrolyte",
+    "mechanism": "Reduces neuromuscular excitability.",
+    "indications": [
+      "Severe pre-eclampsia",
+      "Eclampsia",
+      "Severe asthma (adjunct)"
+    ],
+    "contraindications": [
+      "Myasthenia gravis",
+      "Heart block"
+    ],
+    "adverse_effects": [
+      "Flushing",
+      "Reduced reflexes",
+      "Respiratory depression (overdose)"
+    ],
+    "interactions": [
+      "CNS depressants",
+      "Calcium channel blockers"
+    ],
+    "monitoring": [
+      "Deep tendon reflexes",
+      "Respiratory rate",
+      "Urine output"
+    ],
+    "administration": "IV/IM per protocol.",
+    "patient_education": "N/A (emergency use).",
+    "dosage_note": "Verify against guidelines (Pritchard or Zuspan regimens).",
+    "reference": "WHO PPH & Pre-eclampsia Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "medroxyprogesterone",
+    "generic_name": "Medroxyprogesterone acetate (DMPA)",
+    "class": "Progestin contraceptive",
+    "mechanism": "Inhibits ovulation; thickens cervical mucus.",
+    "indications": [
+      "Contraception"
+    ],
+    "contraindications": [
+      "Breast cancer",
+      "Unexplained vaginal bleeding"
+    ],
+    "adverse_effects": [
+      "Irregular bleeding",
+      "Weight gain",
+      "Delayed return to fertility"
+    ],
+    "interactions": [
+      "Rifampicin (reduced efficacy)"
+    ],
+    "monitoring": [
+      "Bleeding patterns"
+    ],
+    "administration": "IM every 3 months per protocol.",
+    "patient_education": "Return for injection every 12–13 weeks.",
+    "dosage_note": "Verify against Uganda Family Planning Guidelines.",
+    "reference": "Uganda Family Planning Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "misoprostol",
+    "generic_name": "Misoprostol",
+    "class": "Prostaglandin analogue",
+    "mechanism": "Causes uterine contraction and cervical ripening.",
+    "indications": [
+      "Prevention/treatment of PPH",
+      "Induction of labour",
+      "Medical abortion (per law/protocol)"
+    ],
+    "contraindications": [
+      "Known allergy",
+      "Maternal near-miss from prior use (per protocol)"
+    ],
+    "adverse_effects": [
+      "Fever",
+      "Chills",
+      "Uterine hyperstimulation"
+    ],
+    "interactions": [
+      "Other uterotonics"
+    ],
+    "monitoring": [
+      "Uterine contractions",
+      "Fetal heart rate"
+    ],
+    "administration": "Oral, sublingual, rectal, or vaginal per protocol.",
+    "patient_education": "Explain purpose.",
+    "dosage_note": "Verify against WHO/Uganda guidelines.",
+    "reference": "WHO PPH Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ferrous-sulphate",
+    "generic_name": "Ferrous Sulphate",
+    "class": "Iron supplement",
+    "mechanism": "Replenishes iron stores for haemoglobin synthesis.",
+    "indications": [
+      "Iron deficiency anaemia",
+      "Pregnancy supplementation"
+    ],
+    "contraindications": [
+      "Haemochromatosis",
+      "Haemolytic anaemia"
+    ],
+    "adverse_effects": [
+      "Constipation",
+      "Black stools",
+      "Nausea"
+    ],
+    "interactions": [
+      "Antacids",
+      "Tetracyclines",
+      "Tea/coffee"
+    ],
+    "monitoring": [
+      "Hb",
+      "GI tolerance"
+    ],
+    "administration": "Oral with vitamin C; avoid tea/coffee.",
+    "patient_education": "Stools may turn black — normal.",
+    "dosage_note": "Verify against Uganda Clinical Guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "folic-acid",
+    "generic_name": "Folic Acid",
+    "class": "Vitamin B9",
+    "mechanism": "Needed for DNA synthesis and RBC formation.",
+    "indications": [
+      "Pregnancy supplementation",
+      "Megaloblastic anaemia"
+    ],
+    "contraindications": [
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Rare GI upset"
+    ],
+    "interactions": [
+      "Methotrexate"
+    ],
+    "monitoring": [
+      "Hb",
+      "Pregnancy outcome"
+    ],
+    "administration": "Oral per protocol.",
+    "patient_education": "Take daily during pregnancy.",
+    "dosage_note": "Verify against Uganda Clinical Guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "tetanus-toxoid",
+    "generic_name": "Tetanus Toxoid (TT)",
+    "class": "Vaccine",
+    "mechanism": "Stimulates immunity against tetanus toxin.",
+    "indications": [
+      "Pregnancy",
+      "Wound management",
+      "Routine immunisation"
+    ],
+    "contraindications": [
+      "Severe allergic reaction to previous dose"
+    ],
+    "adverse_effects": [
+      "Local pain",
+      "Mild fever"
+    ],
+    "interactions": [
+      "None significant"
+    ],
+    "monitoring": [
+      "Injection site"
+    ],
+    "administration": "IM per schedule.",
+    "patient_education": "Complete schedule.",
+    "dosage_note": "Per Uganda immunisation schedule.",
+    "reference": "Uganda National Immunisation Schedule",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "adrenaline",
+    "generic_name": "Adrenaline (Epinephrine)",
+    "class": "Sympathomimetic",
+    "mechanism": "Stimulates alpha and beta adrenergic receptors.",
+    "indications": [
+      "Anaphylaxis",
+      "Cardiac arrest",
+      "Severe asthma (IM)"
+    ],
+    "contraindications": [
+      "No absolute contraindication in life-threatening situations"
+    ],
+    "adverse_effects": [
+      "Tachycardia",
+      "Palpitations",
+      "Hypertension"
+    ],
+    "interactions": [
+      "Beta-blockers",
+      "Tricyclic antidepressants"
+    ],
+    "monitoring": [
+      "Heart rate",
+      "BP",
+      "Response"
+    ],
+    "administration": "IM in anaphylaxis; IV in cardiac arrest per protocol.",
+    "patient_education": "N/A (emergency).",
+    "dosage_note": "Verify against resuscitation guidelines.",
+    "reference": "WHO/ILCOR BLS Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "atropine",
+    "generic_name": "Atropine",
+    "class": "Anticholinergic",
+    "mechanism": "Blocks muscarinic receptors.",
+    "indications": [
+      "Bradycardia",
+      "Organophosphate poisoning",
+      "Pre-anaesthetic"
+    ],
+    "contraindications": [
+      "Narrow-angle glaucoma",
+      "Tachycardia"
+    ],
+    "adverse_effects": [
+      "Dry mouth",
+      "Tachycardia",
+      "Urinary retention"
+    ],
+    "interactions": [
+      "Anticholinergics"
+    ],
+    "monitoring": [
+      "Heart rate"
+    ],
+    "administration": "IV or IM per protocol.",
+    "patient_education": "N/A (emergency).",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ketamine",
+    "generic_name": "Ketamine",
+    "class": "Dissociative anaesthetic",
+    "mechanism": "NMDA receptor antagonist.",
+    "indications": [
+      "Procedural sedation",
+      "Anaesthesia"
+    ],
+    "contraindications": [
+      "Severe hypertension",
+      "Raised ICP (relative)"
+    ],
+    "adverse_effects": [
+      "Emergence reactions",
+      "Hallucinations",
+      "Hypertension"
+    ],
+    "interactions": [
+      "CNS depressants"
+    ],
+    "monitoring": [
+      "Consciousness",
+      "BP",
+      "Airway"
+    ],
+    "administration": "IV or IM per protocol by trained staff.",
+    "patient_education": "N/A (procedural).",
+    "dosage_note": "Verify against anaesthesia protocols.",
+    "reference": "WHO Anaesthesia Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "lidocaine",
+    "generic_name": "Lidocaine",
+    "class": "Local anaesthetic / antiarrhythmic",
+    "mechanism": "Blocks sodium channels in nerves and cardiac tissue.",
+    "indications": [
+      "Local anaesthesia",
+      "Ventricular arrhythmias"
+    ],
+    "contraindications": [
+      "Hypersensitivity",
+      "Severe heart block (antiarrhythmic use)"
+    ],
+    "adverse_effects": [
+      "Local numbness",
+      "CNS effects (systemic absorption)",
+      "Cardiac effects"
+    ],
+    "interactions": [
+      "Beta-blockers",
+      "Cimetidine"
+    ],
+    "monitoring": [
+      "CNS symptoms",
+      "Cardiac rhythm"
+    ],
+    "administration": "Topical, local infiltration, or IV per protocol.",
+    "patient_education": "Explain procedure.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "WHO Anaesthesia Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "hydrocortisone",
+    "generic_name": "Hydrocortisone",
+    "class": "Corticosteroid",
+    "mechanism": "Anti-inflammatory and immunosuppressive.",
+    "indications": [
+      "Adrenal insufficiency",
+      "Severe allergic reactions",
+      "Anaphylaxis (adjunct)"
+    ],
+    "contraindications": [
+      "Systemic infection without cover"
+    ],
+    "adverse_effects": [
+      "Hyperglycaemia",
+      "Fluid retention",
+      "Infection risk"
+    ],
+    "interactions": [
+      "NSAIDs",
+      "Diabetes drugs"
+    ],
+    "monitoring": [
+      "Glucose",
+      "BP",
+      "Infection signs"
+    ],
+    "administration": "IV or oral per prescription.",
+    "patient_education": "Do not stop long courses suddenly.",
+    "dosage_note": "Verify against guidelines.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "ranitidine",
+    "generic_name": "Ranitidine",
+    "class": "H2-receptor antagonist",
+    "mechanism": "Reduces gastric acid secretion.",
+    "indications": [
+      "Peptic ulcer",
+      "Dyspepsia"
+    ],
+    "contraindications": [
+      "Hypersensitivity"
+    ],
+    "adverse_effects": [
+      "Headache",
+      "Dizziness"
+    ],
+    "interactions": [
+      "Ketoconazole",
+      "Atazanavir"
+    ],
+    "monitoring": [
+      "Symptom relief"
+    ],
+    "administration": "Oral per prescription.",
+    "patient_education": "Take as prescribed.",
+    "dosage_note": "Note: some countries restrict ranitidine due to NDMA concerns; verify local policy. Consider omeprazole.",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "cefotaxime",
+    "generic_name": "Cefotaxime",
+    "class": "Third-generation cephalosporin",
+    "mechanism": "Inhibits bacterial cell wall synthesis.",
+    "indications": [
+      "Severe infections",
+      "Meningitis",
+      "Neonatal sepsis"
+    ],
+    "contraindications": [
+      "Cephalosporin allergy"
+    ],
+    "adverse_effects": [
+      "Rash",
+      "Diarrhoea",
+      "Injection site pain"
+    ],
+    "interactions": [
+      "Warfarin (increased INR)"
+    ],
+    "monitoring": [
+      "Renal function",
+      "Clinical response"
+    ],
+    "administration": "IV or IM per protocol.",
+    "patient_education": "Report rash.",
+    "dosage_note": "Verify against Uganda Clinical Guidelines.",
+    "reference": "Uganda Clinical Guidelines",
     "review_status": "needs-medical-review"
   }
 ]

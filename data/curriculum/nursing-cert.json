@@ -448,8 +448,10 @@
                 {
                   "name": "Surgical Nursing III",
                   "subtopics": [
-                    "ent-conditions",
-                    "eye-conditions"
+                    "surgery-3-1-part1",
+                    "surgery-3-1-part2",
+                    "surgery-3-1-part3",
+                    "surgery-3-1-part4"
                   ]
                 }
               ]

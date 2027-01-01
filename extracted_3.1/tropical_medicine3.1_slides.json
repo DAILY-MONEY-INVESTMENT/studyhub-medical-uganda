@@ -1,0 +1,1794 @@
+{
+  "1": [
+    "TROPICAL MEDICINE",
+    "BY BWAMBALE ANDREW"
+  ],
+  "2": [
+    "INTRODUCTION TO COMMUNICABLE DISEASES",
+    "Define the terms used in communicable diseases",
+    "A communicable disease is a disease that may be transmitted directly or indirectly from one person or an animal to another person.",
+    "A communicable disease is one due to a specific agent or its products which arises through the transmission of that agent or its products from a reservoir to a susceptible host, either through the agency of an intermediate host, vector or inanimate environment.",
+    "Communicable diseases occur at all ages but are most serious in childhood due to an increased intensity of exposure and poorly developed immunity."
+  ],
+  "3": [
+    "Terms used in tropical medicine",
+    "1.\tAgent: these are organisms responsible for causing a specific disease or condition.",
+    "2.\tA host: an individual harboring disease causing organisms or susceptible or prone to specific disease causing organism.",
+    "3.\tA case: is a person in a population or study group identified as having a particular disease, health disorder or condition under investigation.",
+    "4.\tA carrier:  a person harboring an infectious disease agent but does not have the signs and symptoms."
+  ],
+  "4": [
+    "A vector: an organism which carries a disease agent either mechanically (on its feet or other parts of its body) or within its body so that the agent is transmitted to the person being infected.",
+    "6.\tA reservoir: any individual animal or plant, soil or substance in which an infectious agent normally lives and multiplies and from which it can be transmitted to susceptible hosts.",
+    "7.\tEtiology: this is the study or science which deals with the cause of certain diseases.",
+    "8.\tNotifiable diseases: these are diseases that must be reported to higher health authorities ( keeping watch or surveillance)",
+    "9.\tOpportunistic infections: these are infections by which organisms take chance of weakened host immune system. e.g. Tuberculosis patients with HIV, cryptococcal meningitis in patients with HIV.",
+    "10\tEndemic: The constant presence of a disease or infectious agent with a given geographical area(population),e.g. malaria"
+  ],
+  "5": [
+    "Epidemic: The occurrence of an illness cases in a population in excess of the normally expected, e.g. cholera",
+    "12\tPandemic: these are diseases that spread in several countries and affect large number of people e.g. AIDS, COVID 19",
+    "13\tSporadic. These are diseases that break out occasionally and irregularly.",
+    "14\tIsolation: separation of a patient or a person from others for a specific reason due to communicable disease.",
+    "15\tQuarantine: this is a period of stopping certain group of people or animals with an infectious disease from accessing some places.",
+    "16\tPrevalence: this is the number of cases with a disease in a population within a specified period of time.",
+    "17\tIncidence: the number of new cases with a disease in a given population in a specific period of time."
+  ],
+  "6": [
+    "PATTERNS OF COMMUNICABLE DISEASES",
+    "Different diseases are common indifferent places at different times.",
+    "To understand why it is so, we need to consider the living organisms with disease (agent), the people (host) and its surrounding in which we live (the environment).",
+    "HOST",
+    "AGENT                    ENVIRONMENT"
+  ],
+  "7": [
+    "AGENT:",
+    "the agents need a favorable environment to grow and multiply and thus may be able to spread and infect another host. If not accessible to the environment, the agent will die.",
+    "HOST (PEOPLE):",
+    "Are affected by their environment. Hot and wet climate are good for mosquitoes and malaria but people can change this environment by draining swamps.",
+    "Host and infection",
+    "Most communicable diseases in Africa have people as the main host. After the animals, infections sometimes spread to humans. This is termed as zoonosis."
+  ],
+  "8": [
+    "Transmission cycle",
+    "This describes how an organism grows, multiply and spread. In some cases, humans may be the only host, in which case the infection spreads directly from person to person e.g. measles.",
+    "In other cases humans are the final host from whom the organism has no chance to pass further e.g. tetanus",
+    "The 3 parts of the transmission cycle include;",
+    "The source",
+    "method of transmission",
+    "susceptible host."
+  ],
+  "9": [
+    "DIRECT",
+    "INDIRECT",
+    "Direct from one reservoir to the new host through the skin, mucous membrane or sexual contact.",
+    "Sexually transmitted infections",
+    "Kissing",
+    "Contact with body lessions",
+    "Transplacental (during pregnancy)",
+    "suspended Air",
+    "Vector borne",
+    "Ingestion of contaminated water and food",
+    "Contact with animals and their products e.g. biting",
+    "Blood contact (injection, surgery, blood transfusion)",
+    "MODESOF TRANSMISSION"
+  ],
+  "10": [
+    "Management of communicable diseases",
+    "The proper management of communicable diseases involves putting in place measures to stop people getting diseases (prevention) and looking after those who become sick (case management including treatment).",
+    "This is the process based on the following principles:",
+    "Preventions: trying to stop people getting diseases",
+    "Treatment and cure: looking after people having disease.",
+    "In order to prevent communicable diseases, you must consider the interaction between the host, agent and environment."
+  ],
+  "11": [
+    "Attacking the source",
+    "Interrupting transmission",
+    "Protecting the host",
+    "Treatment",
+    "Immunization",
+    "Isolation",
+    "Chemoprophylaxis",
+    "Reservoir control",
+    "Notification",
+    "Environmental sanitation",
+    "Immunization",
+    "Personal hygiene",
+    "Behavior change",
+    "Vector control",
+    "Disinfection and sterilization",
+    "Immunization",
+    "Chemoprophylaxis",
+    "Personal protection",
+    "Better nutrition",
+    "Main methods of communicable disease control"
+  ],
+  "12": [
+    "Assignment: discuss method of communicable disease control."
+  ],
+  "13": [
+    "GENERAL NURSING CARE OF A PATIENT WITH A COMMUNICABLE DISEASE:",
+    "Admit the patient on ward with choice depending on condition and isolation.",
+    "Complete bed rest in acute illness until symptoms subside.",
+    "Put the patient in a comfortable position.",
+    "Use barrier nursing to limit the spread of infection to others.",
+    "Give nourishing diet with plenty of fluids to help dilute poisonous toxins and also excrete drugs.",
+    "Maintain personal and environmental hygiene by use of antiseptics and disinfectants on various secretions which are infectious.",
+    "Disease general and specific observations as per disease.",
+    "Investigations, treatment, physical treatment,",
+    "Health education to prevent the diseases."
+  ],
+  "14": [
+    "Principals of communicable diseases control",
+    "Keep balance against the agent, environment and the host by:",
+    "Interrupt the route of transmission",
+    "Protect the host",
+    "Attack the source of infection or reservoir"
+  ],
+  "15": [
+    "Attack the source of the infection or reservoir",
+    "Treat by use of drugs to kill agents that are available to spread to new hosts.",
+    "Treatment with clinical and sub clinical cases",
+    "Massive treatment",
+    "Isolations of cases with health people",
+    "Reservoir control especially for animals (mass immunity)",
+    "Notifications and reports on essential for keeping records on with number of new cases."
+  ],
+  "16": [
+    "Interrupting transmission",
+    "Environmental sanitation",
+    "Clean food and water",
+    "Proper disposal of refuse and excreta",
+    "Adequate housing to avoid over crowding",
+    "Personal hygiene and behavior change",
+    "Changing careless and unhealthy habits affected through health education.",
+    "Vector control by spraying",
+    "Disinfectant and sterilization to destroy microbes completely"
+  ],
+  "17": [
+    "Protect the host",
+    "Immunization to increase the host resistance by strengthening internal defense",
+    "Personal protection( barriers) and good nutrition",
+    "Application of community control measures of communicable diseases",
+    "Individuals and communities",
+    "Individuals and groups of people at community level are responsible for;",
+    "Completing immunization",
+    "Personal, household and food hygiene",
+    "Protective barriers, e.g. shoes, bed nets",
+    "Chemoprophylaxis-malaria",
+    "Avoiding unprotected sexual contacts",
+    "Protection of water supplies and boiling or filtering water",
+    "Building and using latrines",
+    "Rubbish collection and disposal"
+  ],
+  "18": [
+    "Vector control- clearing the surroundings, drainage",
+    "Avoiding bilharzial water",
+    "Eliminating rats and fleas",
+    "Roles of health centers in controlling diseases",
+    "Increasing immunization coverage",
+    "Reservoir control",
+    "Water protection",
+    "Inspection of food supply, market and shop.",
+    "Information, education and communication on health promotion and disease prevention.",
+    "Notifying disease"
+  ],
+  "19": [
+    "District region and central ministry roles in disease prevention",
+    "Mass immunization",
+    "Vector control scheme",
+    "Health legislation",
+    "Radio and mass media information",
+    "Research into control methods",
+    "Famine relief and refugee camps."
+  ],
+  "20": [
+    "Approach to control of communicable disease",
+    "An outbreak is the occurrence of a number of cases of a disease, known or suspected, that is large than expected for a given time and place. Even a single case may constitute an outbreak.",
+    "A decision to act rapidly to manage an outbreak depends on:",
+    "Severity of the disease",
+    "Risk of spread of the disease among the local population",
+    "Number of cases expected to occur",
+    "Risk of social and economic disruption",
+    "Danger of regional, national and international transmission",
+    "In case of an outbreak an investigation team must be established. The team must comprise of a clinician, laboratory technician, public health expert and nurses"
+  ],
+  "21": [
+    "Responsibilities of the investigation team",
+    "Verify the presence of the outbreak through communication with local people and medical staff and checking medical and laboratory records.",
+    "Confirm the nature of the disease through detailed examination of affected individuals.",
+    "Manage all cases according to standard treatment guidelines and  as close to the site of the outbreak as possible. Do not refer patients",
+    "Determine the extent of the outbreak, number of patients affected and specific population group affected",
+    "Determine the source and mode of transmission through examination of contacts and sources"
+  ],
+  "22": [
+    "Determine areas and persons at risk",
+    "Control epidemic by using appropriate strategies; cleaning and protecting water sources, improving sanitation, treating contacts, immunization and public health education.",
+    "Educate the community and train health workers to prevent future outbreaks and ensure a rapid and appropriate response in future",
+    "Keep searching (surveillance) for cases after the epidemic has been controlled in order to monitor the level of the disease in the population and detect a rise in the number of cases as early as possible. Surveillance may be active or passive. Active surveillance is a planned, frequent, in-depth search for cases of selected diseases in the community. Passive surveillance involves regular collection of statistics on incidence at all levels of the health services."
+  ],
+  "23": [
+    "MEASLES",
+    "Measles is an acute highly infectious viral disease caused by a virus called measles virus.",
+    "Measles is also referred to as Morbilli or Rubeola",
+    "Measles is a notifiable disease",
+    "An infant whose mother has immunity to measles, e.g. because of previous illness or vaccination receives antibodies transplacenta; these antibodies are protective for most of the first 6 to 12 months of life.",
+    "Lifelong immunity is developed following infection with measles"
+  ],
+  "24": [
+    "Epidemiology",
+    "Measles is spread by",
+    "small invisible droplets containing the virus particles from secretions of the respiratory tract of infected patients with measles",
+    "direct contact",
+    "Types of measles",
+    "Uncomplicated measles",
+    "Complicated measles"
+  ],
+  "25": [
+    "Risk factors for severe complicated measles",
+    "Young age",
+    "Malnutrition",
+    "Overcrowding",
+    "Immune deficiency",
+    "Vitamin A deficiency: Vitamin A deficiency affects the body's immune system and the cells which protect the lining of the lungs and gut.",
+    "The damage it causes results in an inability to control and prevent infections. Vitamin A deficiency is linked with a higher rate of measles complications and a higher death rate."
+  ],
+  "26": [
+    "Signs and symptoms of measles",
+    "Incubation period",
+    "The incubation period is between 7-14days",
+    "Measles is typically a 7- to 11-day illness (with a prodromal phase of 2–4 days followed by an eruptive phase of 5–8 days).",
+    "Window period vs incubation period"
+  ],
+  "27": [
+    "Clinical Findings (signs and symptoms)",
+    "The prodromal phase",
+    "Fever, sneezing, coughing, running nose, redness of the eyes, Koplik's spots and lymphopenia.",
+    "The conjunctivitis is commonly associated with photophobia.",
+    "Koplik's spots—pathogenomonic for measles—are small, bluish-white ulcerations on the buccal mucosa opposite the lower molars.",
+    "These spots contain giant cells and viral antigens and appear about 2 days before the rash.",
+    "Eruptive phase (rash)",
+    "The rash, which starts on the head and then spreads progressively to the chest, the trunk, and down the limbs, appears as light pink, discrete maculopapules that coalesce to form blotches, becoming brownish in 5–10 days"
+  ],
+  "28": [
+    "Uncomplicated",
+    "Well-nourished or slightly underweight child",
+    "Fever",
+    "Conjunctivitis",
+    "Rhinitis",
+    "Cough",
+    "Koplik’s spots appear before the onset of the rash on the oral mucosa opposite the 1st and 2nd upper molars. The spots resemble grains of white sand surrounded red areola",
+    "Skin rash: appears 3 to 5 days after onset of symptoms. It begins on the face in front and below the ears and on the side of the neck as irregular macules, mixed with papules. Within 24 hours to 48 hours lesions spread to the trunk and extremities(including the palm and soles)"
+  ],
+  "29": [],
+  "30": [],
+  "31": [],
+  "32": [
+    "Complicated measles",
+    "Very underweight",
+    "Malnutrition",
+    "Hyperpyrexia",
+    "Periorbital oedema",
+    "Conjunctivitis",
+    "Photophobia",
+    "A hacking cough (dry cough)"
+  ],
+  "33": [
+    "Extensive rash",
+    "Dyspnea",
+    "Nasal flaring",
+    "Rapid respiration",
+    "Hoarseness, barking cough and inspiratory stridor",
+    "Sour mouth causes inability to suck",
+    "Other complications include: diarrhea, vomiting, convulsions, dryness of the eyes, photophobia, hazy cornea, red eardrum and ear discharge",
+    "Persistent pneumonia"
+  ],
+  "34": [
+    "Complications",
+    "A typical measles syndrome",
+    "Pneumonia",
+    "Bacterial superinfection",
+    "Acute thrombocytopenic purpura",
+    "Encephalitis",
+    "Transient hepatitis",
+    "Subacute sclerosing panencephalitis",
+    "Blindness",
+    "Chronic lung disease like pneumonia",
+    "Malnutrition (marasmus or kwashiorkor) due to poor appetite and mouth ulcers.",
+    "Failure to thrive",
+    "Recurrent infections",
+    "Deafness"
+  ],
+  "35": [
+    "Investigations",
+    "History and physical exam",
+    "Serological testing for measles Ig M antibody",
+    "Viral detection via reverse transcriptase PCR"
+  ],
+  "36": [
+    "Management of different types of measles",
+    "Uncomplicated measles",
+    "Treat as outpatient",
+    "Ensure proper fluid intake to correct dehydration",
+    "Ensure proper nutritious diet to treat malnutrition",
+    "Apply tepid sponging to reduce high temperature",
+    "Give paracetamol to relieve pain",
+    "Give single dose of vitamin A",
+    "Advise extra meals -5 meals per day"
+  ],
+  "37": [
+    "Complicated measles",
+    "Admit to hospital",
+    "Give a balanced diet with proteins and carbohydrates",
+    "Watch for signs of pneumonia or laryngo-tracheo-bronchitis",
+    "If there is stomatitis, clean the mouth 4-6 hourly",
+    "Assess for dehydration and treat accordingly",
+    "Increase fluid intake: give oral fluids and iv fluids",
+    "Exclude malaria and meningitis in case of convulsions by taking investigations",
+    "Give vitamin A",
+    "Give vitamin A 200,000 IU 1st dose: At diagnosis, 2nd dose: the next day and 3rd dose: 2wks",
+    "Apply tetracycline eye ointment 1% every 12 hours for 5 days.",
+    "Give antibiotics for eye infection and cough",
+    "Treat otitis media"
+  ],
+  "38": [
+    "Prevention and control",
+    "Measles vaccination",
+    "Avoid contact between infected and uninfected persons",
+    "Regular supply of measles vaccine",
+    "Prevent and treat under nutrition",
+    "Children should be given vitamin A"
+  ],
+  "39": [],
+  "40": [
+    "MALARIA",
+    "Malaria is an acute febrile illness caused by protozoa of the genus plasmodium (malarial parasites).",
+    "Types of malarial parasites",
+    "There are 5 different species of plasmodia (malarial parasites), namely:",
+    "Plasmodium falciparum",
+    "Plasmodium malariae",
+    "Plasmodium vivax",
+    "Plasmodium ovale",
+    "Plasmodium knowlesi"
+  ],
+  "41": [
+    "Epidemiology",
+    "Malaria is transmitted from person to person through the bite of an infected female Anopheles mosquito which require human blood for development of its eggs.",
+    "Person to person transmission:",
+    "Vector required for transmission",
+    "The female Anopheles mosquito picks up parasites from the blood of an infected person",
+    "Injects them into the blood of another person"
+  ],
+  "42": [
+    "Life cycle of plasmodium"
+  ],
+  "43": [],
+  "44": [
+    "Life cycle of malaria",
+    "In humans",
+    "Sporozoites: From the mosquito salivary glands are injected into the host via the proboscis of the mosquito. The sporozoites rapidly migrate to the liver and are only in the circulation for 30minutes",
+    "The hepatic (liver)stage. The sporozoites are taken up by the kupffer cells of the liver and then passes through into the hepatocytes or liver cells. In the liver they develop into a hepatic schizont that develop a large number of merozoites, the parasitized liver cells rupture releasing thousands of merozoites into the general circulation. This takes 9-14 days.",
+    "Hypnozoites: In plasmodium ovale and plasmodium vivax some sporozoites entering the liver cells form sleeping (dormant) forms of the parasite called hyponozoites which can be reactivated months or years later."
+  ],
+  "45": [
+    "Erythrocytic or blood stage: the merozoites released from the liver invade individual red blood cells and then develop within the RBCs into blood schizonts (trophozoites), which form more merozoites.The parasitized red blood cells burst and release the merozoites giving rise to the features of clinical attack of malaria",
+    "Gematocytes: In the erythrocytes some merozoites differentiate into male and female gametes called gametocytes and can develop further only if they are ingested by the mosquito where they form sporozoites and complete the transmission cycle. These male and female gametocytes circulate for a few weeks and are taken up by the feeding mosquito"
+  ],
+  "46": [
+    "In the mosquito",
+    "Sexual replication: the male and female gametocytes develop into gametes and then fuse in the stomach of the mosquito to form a zygote. This develops into mobile ookinete which migrate through the wall of the stomach to form an oocyst.",
+    "Oocyst: this matures and releases sporozites",
+    "Sporozoites: these migrate to the salivary glands ready for delivery with the mosquito’s next meal"
+  ],
+  "47": [
+    "Signs and symptoms of malaria",
+    "Simple malaria",
+    "fever,",
+    "chills,",
+    "headache,",
+    "myalgia,",
+    "Arthritis.",
+    "Nausea, vomiting and abdominal discomfort",
+    "Drenching sweats",
+    "Enlargement of the spleen",
+    "Enlargement of the liver",
+    "Mild anemia"
+  ],
+  "48": [
+    "Complicated malaria",
+    "High fever of above 39.5",
+    "Cerebral malaria",
+    "Pulmonary edema (excess fluid in lungs)",
+    "Hyper parasitaemia",
+    "Severe anemia",
+    "Hypoglycemia",
+    "Renal failure",
+    "Black water fever (heamolysis, severe anaemia and passage of dark red to brown urine)."
+  ],
+  "49": [
+    "Lactic acidosis",
+    "Electrolyte imbalance",
+    "Coagulopathies like DIC",
+    "Severe vomiting and severe diarrhea",
+    "Heart failure (hyper dynamic cardiac failure)"
+  ],
+  "50": [
+    "GENERALMANAGEMENT",
+    "The following measures should be taken for all patients with clinically diagnosed or suspected severe malaria:",
+    "Rapid clinical assessment, with special attention to:",
+    "the general condition",
+    "level of consciousness",
+    "blood pressure",
+    "temperature",
+    "rate and depth of respiration",
+    "Pallor.",
+    "Assess neck stiffness",
+    "Admit the patient in a medical ward in a room near or next to the nurses’ station in a general medical ward for close monitoring.",
+    "However if indicated and available, admit the patient to an intensive care unit."
+  ],
+  "51": [
+    "Drugs (medical management)",
+    "Uncomplicated malaria",
+    "First line medicine",
+    "Artemether/lumefantrine (commonly 20/120mg)",
+    "First line alternative",
+    "Artesunate/amodiaquine",
+    "Second line",
+    "Dihydroartemisinin/piperaquine (commonly 40/320mg)"
+  ],
+  "52": [
+    "Complicated malaria/severe malaria",
+    "First line",
+    "IV artesunate",
+    "First line alternative",
+    "IV quinine 10mg/kg in dextrose 5%",
+    "Or artemether injection",
+    "Iv dextrose to correct hypoglycaemia"
+  ],
+  "53": [
+    "Benzodiazepine to treat seizures (intravenous diazepam, midazolam or lorazepam).",
+    "IV artesunate 2.4mg/kg (>20kg ) OR 3mg/kg (<20kg) body weight 0hrs, 12hrs, 24hrs",
+    "if the patient is unconscious ensure careful  fluid balance in severe malaria in order to avoid over- or under hydration.",
+    "Reduce high body temperature. Maintain a fluid balance chart.",
+    "Monitor the therapeutic response, both clinical and parasitological (blood films).",
+    "Monitor temperature (preferably rectal), respiratory rate and depth, pulse, blood pressure and level of consciousness regularly.",
+    "Control temp (> 39°C) by administering an antipyretic like iv paracetamol, injection diclofenac",
+    "Look for and manage any other complicating or associated infections."
+  ],
+  "54": [
+    "Patient monitoring",
+    "Record urine output, and observe for brown or black urine (haemoglobinuria) or",
+    "Oliguria, which may indicate acute kidney injury",
+    "Monitor the therapeutic response, both clinical and parasitological (blood films).",
+    "Monitor temperature (preferably rectal), respiratory rate and depth, pulse, blood pressure and level of consciousness regularly."
+  ],
+  "55": [
+    "NURSING CARE OF PATIENTS WITH SEVERE MALARIA",
+    "Meticulous nursing care can be life-saving, especially for unconscious patients.",
+    "Maintain a clear airway.",
+    "Nurse the patient in the lateral or semi-prone position to avoid aspiration of fluid.",
+    "If the patient is unconscious, insert a nasogastric tube and aspirate the stomach contents to minimize the risk for aspiration pneumonia.",
+    "Nb; Meticulous nursing means doing things carefully with great attention to details."
+  ],
+  "56": [
+    "Skin care",
+    "Turn the patient every 2hourly.",
+    "Do not allow the patient to lie in a wet bed by passing urinary catheter.",
+    "Maintain the fluid balance chart",
+    "Pay particular attention to pressure points. ."
+  ],
+  "57": [
+    "Complications of malaria",
+    "Cerebral malaria",
+    "Hypoglycemia,",
+    "Respiratory distress - it is a consequence of severe acidosis.",
+    "Black water fever - due to severe hemolysis, hemoglobinuria",
+    "Renal failure due to reduced renal perfusion.",
+    "Convulsions",
+    "Haemolytic anemia",
+    "Circulatory collapse",
+    "Dehydration"
+  ],
+  "58": [
+    "PREVENTION OF MALARIA",
+    "Give effective treatment and prophylaxis",
+    "Eliminate parasites from the human population by early diagnosis and effective treatment",
+    "Protect vulnerable groups with chemoprophylaxis",
+    "Give IPT to all pregnant women",
+    "Reduce human-mosquito contact",
+    "Use insecticide-treated materials (e.g. bed nets)",
+    "Destroy adult mosquitoes by indoor residual spraying of dwellings with insecticide or use of knock-down sprays",
+    "Screen houses",
+    "Carefully select house sites avoiding mosquito-infested areas",
+    "Wear clothes which cover the arms and legs and use repellent mosquito coils and creams/sprays on the skin when sitting outdoors at night"
+  ],
+  "59": [
+    "Control mosquito breeding sites",
+    "Eliminate collections of stagnant water where mosquitoes breed, e.g. in empty cans/ containers, potholes, old car tyres, plastic bags, and footprints by disposal, draining, or covering with soil or sand",
+    "Destroy mosquito larvae by dosing stagnant water bodies with larvicides or with biological methods (e.g. larvae eating fish)",
+    "Give public health education on the above measures"
+  ],
+  "60": [
+    "TRYPANOSOMIASIS (SLEEPING SICKNESS)",
+    "Trypanosomiasis is an infection caused by a protozoa of the genus Trypanosome, transmitted by the bite of a tsetse fly (Glossina fly) or triatomine bug. Trypanosomiasis is also known as sleeping sickness.",
+    "Infection in humans with a protozoa of the genus Trypanosome, transmitted by the bite of a tsete fly is called African Trypanosomiasis / African sleeping sickness.",
+    "Infection with Trypanosome cruzi causes American trypanosomiasis or chagas disease and is transmitted by Triatomine bug bite or, via ingestion of sugar cane or food contaminated with infected Triatomine bugs or their faeces(Infection by consumption of sugarcane is less common)",
+    "The two species of trypanosome responsible for infection of the African Trypanosomiasis include: Trypanosome brucei gambiense (Tgb) –(mostly in West and Central Africa) and",
+    "Trypanosome brucei rhodesiense(Tbr) which causes acute trypanosomiasis (mostly in the Central and Eastern region of Uganda)"
+  ],
+  "61": [],
+  "62": [],
+  "63": [
+    "Epidemiology (spread)",
+    "Humans are the main reservoir trypanosome. Trypanosomiasis is transmitted by the bite of an infected tsetse fly (glossina fly).",
+    "Prenatally from mother to the fetus",
+    "Through transfusion of infected blood",
+    "Sexual contact",
+    "Organ transplant",
+    "Accidental laboratory exposure",
+    "The reservoir for Trypanosoma brucei gambiense include: pigs, dogs, and antelope",
+    "The reservoir for Trypanosoma  brucei rhodesiense include: antelope and pigs"
+  ],
+  "64": [
+    "Signs and symptoms (in stages) of trypanosomiasis",
+    "Trypanosomiasis has 3 stages",
+    "1. Primary or chancre stage",
+    "2. Systemic illness or blood stage",
+    "3. Cerebral or sleeping sickness stage (after 300-500days in Tbr and 21-60days in Tbg)"
+  ],
+  "65": [
+    "Primary or chancre stage",
+    "Papule may develop at the site of the tsetse fly bite",
+    "This is called a Trypanosome chancre where the papule evolves into a dusky red, painful, indurated nodule. This chancre is common with Tbr and less common with Tbg.",
+    "Systemic illness or blood stage",
+    "The blood stage is characterized by the dissemination of the trypanosomes to blood, lymph and lymph nodes.",
+    "Intermittent fever",
+    "Skin rash, usually pruritic",
+    "Transient facial swelling",
+    "Hepatosplenomegaly",
+    "Anorexia",
+    "Lymphadenopathy",
+    "Winterbottom’s sign(enlarged lymph nodes in the posterior cervical triangle)-Tbg",
+    "Impotence and menstrual irregularities",
+    "Cardiac failure"
+  ],
+  "66": [
+    "Anthralgia",
+    "Malaise",
+    "Weakness",
+    "Fatigue",
+    "Pruritis",
+    "Headache",
+    "Intermittent fever",
+    "Weight loss"
+  ],
+  "67": [
+    "Cerebral or sleeping sickness stage",
+    "Persistent headache",
+    "Inability to concentrate",
+    "Personality change (progressive lassitude and indifference)",
+    "Day time somnolence",
+    "Tremor",
+    "Ataxia (impaired coordination)",
+    "Terminal coma",
+    "Convulsions",
+    "Hemiplegia (weakness or partial paralysis affecting one side of the body)",
+    "facial palsy (facial paralysis)",
+    "Delirium",
+    "Hallucinations"
+  ],
+  "68": [
+    "Emotional lability",
+    "Attention deficit",
+    "Aggression",
+    "Mania",
+    "Apathy (lack of interest, enthusiasm or concern)",
+    "Confusion",
+    "Speech disturbaces",
+    "Anaesthesia",
+    "Hyperaesthesia",
+    "Visual problems",
+    "Pruritis",
+    "Abnormal reflexes",
+    "Seizures"
+  ],
+  "69": [],
+  "70": [],
+  "71": [
+    "Investigations",
+    "The classic investigation for Tbg is by examining aspirate from the lymphnodes using a light microscope",
+    "Tbr concentrations are high in body fluids and can adequately be detected by carrying out tests on the following;",
+    "Blood: microscopy (slides for trypomastigotes)",
+    "CSF: trypomastigotes, lymphocyte count",
+    "Aspirate from chancre/lymph node/bone marrow aspirate: trypomastigotes.",
+    "Neurologicaal infection assessment; microscopic examination of CSF fluid on a wet preparation looking for motile trypomastigotes and WBC",
+    "NB; the flagellated stage of trypanosomes found in peripheral blood"
+  ],
+  "72": [
+    "Management of trypanosomiasis",
+    "Medical treatment",
+    "Early stage",
+    "Tablets",
+    "Suramin and pentamidine are effective against blood stream stages of both T. brucei",
+    "IV suramin",
+    "Test dose of 5mg/kg of body weight",
+    "Followed by 5 injections of 20mg/kg every 5 days interval",
+    "Day 0: 5mg/kg",
+    "Day 3: 20mg/kg",
+    "Day 8: 20 mg/kg",
+    "Day 13: 20mg/kg",
+    "Day 18: 20mg/kg",
+    "Day 23: 20mg/kg"
+  ],
+  "73": [
+    "Tbg",
+    "IM pentamidine 4mg/kg daily for 7 days",
+    "Give food one hour before to prevent hypoglycaemia",
+    "The patient should be in supine position during administration and 1 hour after to prevent hypotension.",
+    "Late stage (CNS involvement)",
+    "Tbr",
+    "IV melarsoprol 2.2mg/kg body weight daily for 10 days"
+  ],
+  "74": [
+    "Tbg",
+    "Age >12 up to 15 years",
+    "IV Eflornithine 100mg/kg 6 hourly for 14 days",
+    "Adults > 15 years",
+    "Nifurtimox/Elfornithine combination therapy",
+    "Nifurtimox: 5mg/kg every 8 hours orally for 10 days (15mg/kg/day)",
+    "Plus Eflornithine 200mg/kg 12 hourly for 7 days (400mg/kg/day)",
+    "Dilute eflornithine with distilled water administer the infusion slowly."
+  ],
+  "75": [
+    "In Relapses, give;",
+    "IV melarsoprol 2.2mg/kg once daily for 10 days",
+    "Prevention and control of trypanosomiasis",
+    "Prevention focuses on early detection, early treatment and vector control",
+    "Trapping of tsetse flies",
+    "Clearing of bushes around homes and paths",
+    "Early detection and treatment of cases",
+    "Turning bush land into agriculture land hence destroying the habitats of the tsetse flies"
+  ],
+  "76": [
+    "HELMINTHIC DISEASES (PARASITIC WORMS).",
+    "Define helminthic diseases:",
+    "Any macroparasitic disease in which a part of the body is infected by parasitic worms",
+    "Classification of helminthes",
+    "Nematodes (round or cylindrical elongated worms)",
+    "Cestodes (flat worms and segmented)",
+    "Trematodes (leaf like worms)"
+  ],
+  "77": [
+    "Classification of helminthic worms",
+    "NEMATODES (round worms or cylindrical and elongated bodies)",
+    "Classification of nematodes",
+    "Intestinal human nematodes, examples;",
+    "Ascaris lumbricoides (large round worms of humans)",
+    "Strongyloides stercoralis (thread worm)",
+    "Enterobius vermicularis (pinworm)",
+    "Trichuristrichuria (whip worm)",
+    "Ankylostoma duodenale (old world hookworm)",
+    "Necator americanus (hookworm)"
+  ],
+  "78": [
+    "Tissue dwelling human nematodes (filarial worms)",
+    "Filarial worms, examples;",
+    "Wechereria bancrofti (elephantiasis)",
+    "Brugia malayi",
+    "Loaloa",
+    "Onchocerca volvulus (river blindness)"
+  ],
+  "79": [
+    "CYSTODES (Flat and segmented)",
+    "Intestinal cystodes",
+    "Taenia saginata (beef tapeworm)",
+    "Taenia solium (pork tapeworm)",
+    "Diphyllobothrium latum (fish tapeworm)",
+    "Tissue dwelling cystodes",
+    "Taenia solium (Cysticercosis)",
+    "Echinococcus granulosus-dog tape worm (Hydatid disease)"
+  ],
+  "80": [
+    "TREMATODES OR FLUKES (leaf like or cylindrical)",
+    "Blood flukes",
+    "Schistosoma mansoni",
+    "Schistosoma haematobium",
+    "Schistosoma Japonicum",
+    "Schistosoma mekongi",
+    "Schistosoma intercalatum"
+  ],
+  "81": [
+    "ONCHOCERCIASIS (RIVER BLINDNESS)",
+    "Onchocerciasis is a chronic disease caused by onchocerca volvulus, a filarial nematode worm",
+    "Onchocerciasis is also known as river blindness."
+  ],
+  "82": [
+    "Epidemiology",
+    "Onchocerciasis is transmitted by a small black fly called simulium damnosum. The fly lays eggs in fast-running rivers or turbulent areas of a river. When the river does not flow fast, the water does not contain enough oxygen to enable the eggs to develop into larvae. The average flying distance of the fly is about 40 KM (maximum 150km). The disease is therefore likely to be present in the neighborhood of fast running mountain rivers.",
+    "The vector for onchocerciasis is the female simulium fly. The fly takes up microfilariae when it sucks blood from an infected person. The microfilariae develop into infectious larvae which are passed on to a new host when the fly bites again. The simulium fly attacks people outdoors during the day but not in bright sunlight. Most bites occurs around sunrise or sunset, or cloudy days and in the shade."
+  ],
+  "83": [
+    "Signs and symptoms",
+    "Skin nodules",
+    "Dermatitis: itchy papules and macules",
+    "River blindness: caused by the presence of microfilariae in the cornea and the anterior chamber of the eye.",
+    "Management",
+    "High index of suspicion is necessary",
+    "Onchocerciasis should be considered in persons:",
+    "from endemic areas or",
+    "Expatriate visitors presenting with itching, with or without a rash."
+  ],
+  "84": [
+    "Diagnosis can be done in 4 different ways",
+    "Skin snips after sunshine to show microfilariae in fresh preparations",
+    "Blood",
+    "Eosinophilia at the blood slide",
+    "increased WBC",
+    "Excision of nodules for adult worms",
+    "Slit-lamp eye examination for microfilariae in the anterior chamber of eye",
+    "Case management",
+    "Doxycycline 100mg twice daily for 6 weeks followed by ivermectin 150micrograms/kg single dose"
+  ],
+  "85": [
+    "Prevention and control",
+    "Vector control",
+    "Mass distribution/treatment  by Ivermectin 150micrograms/kg once or twice yearly for 10-15 years",
+    "Complications",
+    "Cataract",
+    "Glaucoma (damage of the optic nerve resulting from various eye conditions)",
+    "River blindness"
+  ],
+  "86": [
+    "SCHISTOSOMIASIS (BILHARZIA)",
+    "Schistosomiasis is a tropical parasitic disease caused by trematode helminths of the genus Schistosoma which infect the large bowel or urinary bladder, depending on the species.",
+    "The main disease causing species are:",
+    "Schistosoma haematobium",
+    "Schistosoma mansoni",
+    "Schistosoma japonicum",
+    "Schistosoma mekongi",
+    "Schistosoma intercalatum",
+    "Infection rates are higher in children than in adults because of their playing habbits"
+  ],
+  "87": [
+    "Epidemiology",
+    "Common in tropical and subtropical areas especially where there is poverty and lack of access to safe drinking water 90% being in Africa. Water becomes contaminated by urine or feaces from an infected person.",
+    "Infection occurs when larval forms of parasite penetrate the skin during contact with infested water.",
+    "Larval forms are released by freshwater snails",
+    "Once in the body, larvae develop into adult schistosomes",
+    "Adult worms live in the intestinal walls or bladder walls where the females release eggs.",
+    "Some of the eggs are passed out in feaces or urine to continue with the parasitic lifecycle.",
+    "Others  become trapped in body tissues, causing immune reactions and progressive damage to organs"
+  ],
+  "88": [
+    "Risk Factors",
+    "Poverty",
+    "Fishing and agriculture",
+    "Women doing domestic chores using infested water eg washing can also develop female genital schistosomiasis",
+    "Congested communities with inadequate hygiene",
+    "Tourists",
+    "Note; urogenital schistosomiasis is a risk factor for HIV especially in women"
+  ],
+  "89": [
+    "Life cycle of schistosomiasis"
+  ],
+  "90": [
+    "Lifecycle summary",
+    "Passing out of urine or feaces into water containing eggs",
+    "Eggs hatch into miracidia (immature larvae) in water",
+    "Miracidia penetrate fresh water snail",
+    "In the snail, the miracidia develop into sporocystes",
+    "Sporocysts develop into cercariae and are released from the snail to swim in water",
+    "Cercariae penetrate the skin when a person is in contact with infected water",
+    "In human, the cercarieae develop into schistosomula and travel to the liver to mature into paired adult worms",
+    "Adult worms travel to the intestinal walls or bladder where they lay eggs that are passed out in feaces or urine to infect the water to continue the cycle"
+  ],
+  "91": [
+    "Signs and symptoms (in stages) of schistosomiasis",
+    "Schistosomiasis as a disease has several stages: invasion, maturation, established infection and late stage",
+    "Invasion",
+    "In invasion stage the cercariae penetrate the skin. This causes",
+    "Dermatitis",
+    "itching papules",
+    "local edema",
+    "The cercariae enter the circulation and reach the liver via the right side of the heart and the lungs."
+  ],
+  "92": [
+    "Maturation",
+    "The Schistosoma mature in the liver",
+    "This stage is associated with the katayama syndrome which includes",
+    "fever",
+    "eosinophilia",
+    "abdominal pain",
+    "transient generalized urticaria",
+    "Hepatomegally",
+    "Accumulation of fluid in the peritoneal cavity",
+    "Hypertension of abdominal blood vessels",
+    "After maturation, the adult worms descend the portal vein and Schistosoma mansoni migrate to the mesenteric veins in the intestinal wall",
+    "Schistosoma haematobium finds its way to the urinary bladder venous plexus"
+  ],
+  "93": [
+    "Established infection",
+    "Established infection is the stage of egg production. To continue the life cycle the eggs have to reach the lumen of the bladder or bowel.",
+    "Eggs are produced by the female worm. Eggs that remain in the tissues cause an inflammatory reaction and the formation of granulomas. The inflammatory reactions cause the early signs and symptoms of schistosomiasis i.e.",
+    "In Schistosoma manson infection there is colitis with bloody diarrhea and cramps",
+    "In Schistosoma haematobium infection there is Terminal haematuria",
+    "Dysuria"
+  ],
+  "94": [
+    "Due to urogenital schistosomiasis, women can develop;",
+    "genital lesions",
+    "Vaginal bleeding",
+    "Dysperenia",
+    "Vulva nodules",
+    "While men can develop irreversible damage to the prostate, seminal vesicles and other organs"
+  ],
+  "95": [
+    "Late stage",
+    "Fibrosis and calcification occurs where there are many eggs in the tissues",
+    "Around the bladder fibrosis result in:",
+    "Hydro-ureters and hydronephrosis (due to obstruction and dilatation of the ureters) leading to kidney failure",
+    "Pyelonephritis",
+    "Calcification of the bladder",
+    "Cancer of the bladder",
+    "In the liver fibrosis is periportal, resulting in portal hypertension which leads to;",
+    "Splenomegaly",
+    "Anemia",
+    "Oesophageal varices and often massive bleeding",
+    "In the lungs fibrosis result in pulmonary hypertension which leads to",
+    "Congestive cardiac failure(CCF)"
+  ],
+  "96": [
+    "Management of schistosomiasis",
+    "Investigations",
+    "History of staying in an endemic area (exposure to water bodies)",
+    "Urine examination for schistosoma haematobium ova",
+    "Stool examination for Schistosoma mansoni ova",
+    "Rectal snip for schistosma mansoni",
+    "Medical treatment",
+    "Praziquantel 60mg/kg in two divided doses"
+  ],
+  "97": [
+    "Prevention and control of schistosomiasis",
+    "Avoid urinating or defecating in or near water",
+    "Avoid washing or stepping in contaminated water",
+    "Effective treatment of cases",
+    "Clear bushes around water body landing sites to deprive snails food and resting places",
+    "Draining or filling water bodies",
+    "Supply of piped water to reduce human contact with snails",
+    "Mass treatment of risky population"
+  ],
+  "98": [],
+  "99": [],
+  "100": [],
+  "101": [],
+  "102": [],
+  "103": [],
+  "104": [
+    "ELEPHANTIASIS",
+    "It is also called lymphatic filariasis or bancroftian filariasis",
+    "The disease is caused by the filarial worm called wuchereria bancrofti, a nematode worm and mainly affects the lymphatic system.",
+    "Other causes include Brugia Malayi and Brugia Timori",
+    "Epidemiology (spread)",
+    "The disease is transmitted by mosquitoes, the culex mosquito in urban and anopheles in rural areas.",
+    "When the mosquito carrying microfilarial larvae bites a new host, it deposits larvae into the subcutaneous tissues of the host. The larvae find their way into the lymph vessels where they take a year to mature. The adult worm is about 4-8cm long and 0.2mm thick.",
+    "The mature female worms give birth to live microfilariae. These microfilariae have nocturnal periodicity which means they are scarce in the peripheral blood by day and increase at night. This corresponds to the period when the vector mosquitoes suck blood from the infected hosts. The microfilariae undergo several changes in the mosquito. After 10 days, the mosquito is able to transmit the infection to other humans when it bites them."
+  ],
+  "105": [
+    "Signs and symptoms (in phases) of elephantiasis",
+    "Acute phase",
+    "It is due to hypersensitivity reaction;",
+    "Fever",
+    "Eosinophilia",
+    "Lymphadenopathy",
+    "Lymphangitis (inflammation of the lymphatic channels as a result of infection at a site distal to the channel).",
+    "Blood smear is negative"
+  ],
+  "106": [
+    "Life cycle of elephantiasis"
+  ],
+  "107": [
+    "During a blood meal, an infected mosquito introduces third stage larvae into the body",
+    "Third stage larvae develops into male and female adult worms in the lymphatic system",
+    "Adults produce microfilariae that have a nocturnal periodicity. They move to the peripheral blood in the cardiovascular system at night and leave during day time.",
+    "A mosquito ingests microfilariae at night as it takes a blood meal",
+    "Once in the mosquito, microfilariae lose their sheath and shift to the midgut of the mosquito and subsequently move to thoracic muscles of the mosquito.",
+    "The microfilariae develop into the first stage larvae and subsequently third stage infective larvae.",
+    "The third stage larvae migrate to the proboscis of the mosquito and can infect another human when the mosquito takes a blood meal."
+  ],
+  "108": [
+    "Subacute phase",
+    "The subacute phase sets in after a year, The worms will have matured and microfilariae will appear in the peripheral blood",
+    "Reaction to adult worms cause",
+    "Fever",
+    "Lymphadenitis",
+    "Funiculitis (recurrent inflammation of the spermatic cord sooner or later result in formation of a hydrocele)",
+    "Epididymitis",
+    "Hydrocele",
+    "Microfilariae causes;",
+    "Hypereosinophilia",
+    "Asthma like attacks",
+    "Fever",
+    "Blood smear is positive"
+  ],
+  "109": [
+    "Chronic phase",
+    "After many years of repeated attacks, lymph glands and lymph vessels become obstructed, as a result lymphedema develops and is seen in the legs or scrotum (elephantiasis), may also involve the vulva, breasts or arms",
+    "Lymphedema",
+    "Elephantiasis",
+    "Chyluria (presence of milky fluid in urine). The milky fluid is called chyle.",
+    "Hydrocele",
+    "Blood smear is negative"
+  ],
+  "110": [
+    "Management of elephantiasis",
+    "Investigations",
+    "Blood slide for microfilaria (collect specimen between 9pm and 3am)",
+    "Supportive treatment",
+    "Acute attack",
+    "Bed rest",
+    "Limb elevation",
+    "Analgesics",
+    "Cooling",
+    "Hydration"
+  ],
+  "111": [
+    "Chronic care",
+    "Bandage during the day",
+    "Elevation of the limb during rest",
+    "Analgesics",
+    "Surgery (hydrocelectomy)"
+  ],
+  "112": [
+    "Medical treatment",
+    "Doxycycline 100mg 12 hourly for 4-6 weeks (do not administer anti-parasitic treatment during an acute attack)",
+    "Albendazole 400mg start",
+    "Diethyl carbamazine 2-3mg/kg tds",
+    "Invermectin 200mcg/kg start"
+  ],
+  "113": [
+    "Prevention and control of elephantiasis",
+    "Use of treated mosquito nets",
+    "Patient education",
+    "Reduce human reservoir by mass campaign. Preventive chemoprophylaxis/large scale treatment (ivermectin 150-200mcg/kg plus albendazole 400mg single dose annually to all population at risk for 4-6 years",
+    "The culex mosquito often breed in septic tanks and pit latrines in urban areas. Therefore septic tanks and pit latrines have to be treated with lervicides",
+    "Reducing exposure to infection by screening houses, closing eaves and using mosquito bed nets"
+  ],
+  "114": [],
+  "115": [],
+  "116": [
+    "DRACUNCULIASIS (GUINEA WORM INFESTATION)",
+    "Dracunculiasis a disease caused by a worm, dracunculus medinensis",
+    "It is also called Guinea worm or dracontiasis",
+    "Cause",
+    "Dracunculus medinensis"
+  ],
+  "117": [
+    "Epidemiology (spread) of dracunculosis",
+    "In Uganda the disease is mostly found in villages in the north of the country",
+    "Humans become infected by drinking water containing cyclops (water flea or small crustacean) infected with larvae guinea worm (Dracunculus medinensis). The dracunculus medinensis larvae get into the connective tissue and slowly develop. After mating the male dies and the female, about a metre long, moves to the surface of the body and discharges new larvae (usually through the ulcer on the leg)which enters the water and infect the cyclops again. After 2-3 weeks, the larvae which developed in the cyclops are infective."
+  ],
+  "118": [
+    "Signs and symptoms of dracunculosis",
+    "Adult worm may be felt beneath the skin",
+    "Local redness, tenderness and blister (usually on the foot) at a point where the worm comes out of the skin to discharge larvae into the water.",
+    "There may be fever, nausea, vomiting, diarrhea, dyspnea, generalized urticaria, and eosinophilia before vesicle formation",
+    "Complications include: cellulitis, septicaemia, aseptic or pyogenic arthritis, tetanus.",
+    "Management of dracunculosis",
+    "Investigations",
+    "Recognition of the adult worm under the skin",
+    "x-rays may show calcified worms"
+  ],
+  "119": [
+    "Treatment",
+    "There is no known drug treatment for guinea worm",
+    "All patients",
+    "Facilitate removal of the worm, slowly and carefully by rolling the worm onto a small stick over a period of days.",
+    "Dress the wound to prevent the worm passing ova into the water",
+    "Give analgesics for as long as necessary",
+    "If ulceration and secondary infection,",
+    "Give Amoxicillin 500mg every 8 hours for 5 days"
+  ],
+  "120": [
+    "Prevention and control of dracunculosis",
+    "Filter or boil drinking water",
+    "Infected person should avoid all contact with sources of drinking water"
+  ],
+  "121": [
+    "TYPHOID FEVER (ENTERIC FEVER)",
+    "Typhoid fever is a systemic bacterial infectious disease characterized by high continuous fever, malaise and abdominal symptoms.",
+    "Cause",
+    "Salmonella typhi and salmonella paratyphi A and B",
+    "Mode of transmission",
+    "Transmission is by faecal-oral route. (Ingestion of food and water contaminated by infected faeces or occasionally infected urine)."
+  ],
+  "122": [
+    "Pathogenesis",
+    "It starts with Ingestion of food or drink contaminated by Salmonella typhi or paratyphi",
+    "Salmonella typhi invades the body through the intestinal mucosa of the terminal ileum",
+    "It attaches to the microvilli and crosses the mucosal barrier to enter the mesenteric lymphoid system. It then passes into the blood stream leading to primary bacteraemia",
+    "This primary bacteraemia is asymptomatic and blood cultures are usually negative",
+    "Salmonella typhi organisms are shed back into the blood stream causing secondary bacteraemia which coincides with onset of symptoms and marks end of incubation period",
+    "The organism produces inflammatory response in the deeper mucosal layers and underlying lymphoid tissues.",
+    "There is hyperplasia of the Peyer’s patches and subsequent necrosis and sloughing of overlying epithelium with ulceration",
+    "These ulcers can cause serious but non-fatal bleeding",
+    "The mesenteric lymph nodes, liver and spleen are hyperaemic and generally reveal areas of focal necrosis as well"
+  ],
+  "123": [
+    "Signs and symptoms",
+    "Incubation period 10-20 days, may range from 3 to 30 days.",
+    "Course of untreated typhoid fever can be divided into 4 stages each lasting about one week, i.e. 1st week, 2nd week, 3rd week and 4th week)",
+    "First week",
+    "There are nonspecific symptoms: malaise, headache, rising remitting fever with mild cough, constipation or mild diarrhoea, vomiting and abdominal pain."
+  ],
+  "124": [
+    "Second week",
+    "High fever as high as 40ºc. The characteristic feature of the fever in the first two weeks is the step-ladder type of rise ( peaks in afternoon abating in evening)",
+    "Bradycardia",
+    "Patient is apathetic",
+    "Delirium is frequent",
+    "Rose spots appear on lower chest and abdomen",
+    "Abdomen is distended and painful in the right lower quadrant",
+    "Pea soup diarrhea can occur in this stage",
+    "The spleen and liver are enlarged and tender",
+    "Widal reaction is strongly positive with  anti O and anti H antibodies",
+    "Blood cultures are sometimes still positive"
+  ],
+  "125": [
+    "Third week",
+    "There are a number of complications that occurs",
+    "Persistent high temperature",
+    "Intestinal haemorrhage due to bleeding in congested Peyer’s patches - not fatal",
+    "Intestinal perforation in distal ileum - frequently fatal (septicaemia, peritonitis)",
+    "Metastatic abscesses, cholecystitis, toxic myocarditis, endocarditis and osteitis (increased rate of bone regeneration and degeneration).",
+    "Profuse pea soup diarrheoa",
+    "By the end of the third week the fever has started reducing.",
+    "This carries on to the fourth and final week"
+  ],
+  "126": [
+    "Fourth week",
+    "If the patient survives, fever, mental state and abdominal distension gradually improve.",
+    "Intestinal haemorrhage, perforation and peritonitis",
+    "High anti O titres usually indicate active disease",
+    "High anti H titres usually indicate past infection"
+  ],
+  "127": [
+    "Differential Diagnosis",
+    "Malaria",
+    "Septicaemia",
+    "Urinary Tract Inection",
+    "Pneumonia",
+    "Tuberculosis",
+    "Brucelosis",
+    "Meningococcal infections",
+    "Measles",
+    "Other viral infections",
+    "Fever associated with HIV infection"
+  ],
+  "128": [
+    "INVESTIGATIONS",
+    "Blood culture",
+    "Stool culture",
+    "Rapid antibody test (e.g. Tubex, typhidot)-not very sensitive or specific, possibly useful in epidemics.",
+    "Widal agglutination reaction –neither sensitive nor specific"
+  ],
+  "129": [
+    "Treatment",
+    "Ciprofloxacin 500-750mg every 12 hours for 10-14 days",
+    "Other antibiotics",
+    "Chloramphenicol 500mg every 6hours for 10 days",
+    "In severe resistant form or pregnancy",
+    "Ceftriaxone 1gm IV every 12 hours for 10-14 days",
+    "Azithromycin 1gm start then 500mg od for 6days",
+    "Cefuroxime 500mg bd for 7-10days"
+  ],
+  "130": [
+    "Alternative in pregnancy",
+    "Amoxicillin 1gm every 8hours for 10-14 days",
+    "Chronic carriers (treat for 4-6 weeks)",
+    "Ciprofloxacin 500-750mg every 12 hours"
+  ],
+  "131": [
+    "Nursing care",
+    "Isolated with strict barrier nursing",
+    "Adequate bed rest and attention to hydration is important to ensure fluid and electrolyte balance",
+    "Antipyretic therapy should be provided when required",
+    "Close follow-up is important to detect complications and failure to respond to therapy",
+    "Tepid sponging",
+    "Feeding the patient",
+    "Changing of bed linen",
+    "Use of bedpan",
+    "Mouth care",
+    "Observe for signs of GI bleeding, gut perforation"
+  ],
+  "132": [
+    "Take vital signs TPR",
+    "Monitor fluid input and output in 24hours",
+    "Measure body weight each day and at the same time",
+    "Monitor the status of hydration and increase fluid input",
+    "Give client little but often frequent feeds",
+    "Daily needs of the client-food, drink, change clothes, oral care, hair, genetalia and nails",
+    "Supportive; oral or intravenous hydration, use of antipyretic, appropriate nutrition, blood transfusion.",
+    "It is advisable to use disposable eating utensils, urinals and bedpans",
+    "Excreta should be disinfected before disposal",
+    "The nurse should put on gloves and gowns when attending to the patient."
+  ],
+  "133": [
+    "RELAPSE AND CARRIER",
+    "Despite adequate therapy 2%-4% of all children treated for typhoid may have a relapse",
+    "Individuals who excrete S. typhi for ≥3months are regarded as chronic carriers",
+    "PREVENTION",
+    "Early detection, isolation, treatment and reporting",
+    "Proper faecal disposal",
+    "Use of safe clean water for drinking",
+    "Personal hygiene especially hand washing",
+    "Good food hygiene"
+  ],
+  "134": [
+    "BACILLARY DYSENTERY (SHIGELLOSIS)",
+    "Bacillary dysentery is an acute diarrheal disease involving the large and small intestine characterized by bloody stools, fever, vomiting and abdominal cramps. It is also known as shigellosis",
+    "Cause",
+    "Bacillary dysentery is caused by non-motile Gram –negative bacilli of shigella bacillus. The species of shigella that are responsible for outbreaks include shigella sonneii, shigella dysenteriae, shigella flexneri, shigella boydii."
+  ],
+  "135": [
+    "Mode of transmission",
+    "Faeccal-oral route:",
+    "Incubation period; 12hrs to 4 day but it is usually 1-7 days.",
+    "ingestion of contaminated food or water with the faeces containing the shigella. The shigella multiply in in food. The food may be contaminated directly by flies or unwashed hands or indirectly through dishes which are not washed properly.",
+    "Children form the main reservoir of the infection because they often defecate in and around houses.",
+    "Humans are the only reservoir for the infection. Following infection, some people may remain asymptomatic carriers for up to 3months."
+  ],
+  "136": [
+    "Predisposing factors",
+    "Poor disposal of stool",
+    "Inadequate supply of safe water,",
+    "Increased fly population",
+    "Seasonal changes",
+    "Poor nutrition",
+    "Group housing",
+    "Travels to areas with poor sanitation",
+    "Homosexuality-oral anal contact"
+  ],
+  "137": [
+    "MANAGEMENT",
+    "Investigations",
+    "Stool or a rectal swab",
+    "Stool microscopy shows numerous white blood cells (leucocytes) and many red blood cells (erythrocytes)",
+    "Stool for culture and sensitivity",
+    "Treatment",
+    "Correct any dehydration",
+    "Ciprofloxacin 1gm single dose",
+    "Child >3 months: azithromycin10-20mg/kg od for 3 days",
+    "In case of sepsis, toxaemia, severe disease",
+    "Ceftriaxone IV 1gm daily or bd till able to take oral, then switch to oral ciprofloxacin 500mg every 12 hours to complete 7 days.",
+    "Azithromycin 500mg od for 3-6 days"
+  ],
+  "138": [
+    "Nursing care",
+    "Isolation and strict barrier nursing",
+    "Observe infection control measures when attending to the patient: isolation, strict barrier nursing, using protective gears, disinfecting excreta before disposal,",
+    "Attend to feeding and changing of clothes",
+    "Diet:- in acute stage a fluid diet is given, but as soon as the stools become more solid, additions to the diet are quickly made in form of soft, bland, low residue foods",
+    "In severe cases, dehydration may be treated with intravenous fluids."
+  ],
+  "139": [
+    "Complications",
+    "Dehydration",
+    "Seizures",
+    "Rectal prolapse",
+    "Heamolytic anaemia",
+    "Thrombocytopenia (low platelet count)",
+    "Toxic megacolon (paralysis of the colon)",
+    "Reactive arthritis",
+    "Bacteraemia"
+  ],
+  "140": [
+    "Prevention",
+    "Proper faecal disposal",
+    "Use of safe clean water for drinking",
+    "Personal hygiene especially hand washing",
+    "Good food hygiene",
+    "Assignment: Read about amoebic dysentery"
+  ],
+  "141": [
+    "CHOLERA",
+    "Cholera is an acute (intestinal) enteric infection characterized by sudden onset of profuse watery stools, vomiting, rapid dehydration and circulatory collapse. It is a notifiable disease",
+    "Cause",
+    "Cholera is caused by a bacterium called Vibrio cholerae.",
+    "Vibrio cholerae is gram negative aerobic comma shaped bacillus, a gram negative, curved motile organism. There are two serotypes of vibro cholera i.e. the O1 and O139."
+  ],
+  "142": [
+    "Predisposing factors/Risk factors",
+    "Insufficient access to safe water",
+    "Poor sanitation,",
+    "Low socio-economic status",
+    "Population density",
+    "Poor sanitation",
+    "Low  immunity",
+    "Age",
+    "Poor health infrastructure",
+    "Climate"
+  ],
+  "143": [
+    "Mode of Transmission",
+    "Cholera is spread by the faecal-oral route:",
+    "Ingestion of water (contaminated with faeces or vomitus of patients, or to lesser extent to faeces of carriers).",
+    "Ingestion of food contaminated by dirty water, faeces, soiled hands or flies.",
+    "Use of soiled articles (e.g. utensils, clothes and bed linen) but to lesser extent",
+    "Pathogenesis",
+    "Incubation period:  1-3 days or ranges from a few hours to 5 days.",
+    "The cholera bacillus secretes exotoxin which binds to the surface of the intestinal cells. The intestine secret isotonic fluid containing sodium, chlorine, bicarbonate and water. Up to one liter can be secreted in an hour in severe cases. The effects of the toxins lasts 3-4 days"
+  ],
+  "144": [
+    "Signs and symptoms",
+    "Abrupt severe profuse, painless watery diarrhea (rice-water stools with a fishy smell).",
+    "Excessive vomiting",
+    "Fever",
+    "Dehydration-cold body, dry skin and inelastic, sunken eyes, low blood pressure and un-recordable, the pulse is rapid and thready, oliguria and  circulatory collapse, decreased consciousness",
+    "Shock due to hypovolemia and hypoglycemia",
+    "Cholera has been nicknamed the \"blue death\" due to a patient's skin turning a bluish-gray from extreme loss of fluids.",
+    "Death is attributable to:",
+    "Hypovolemic shock (due to abnormally low volume of circulating fluid (plasma) in the body)",
+    "Metabolic acidosis (pH shifts toward acid side due to loss of bicarbonate buffering capacity)"
+  ],
+  "145": [
+    "Diagnosis/investigations",
+    "History and physical exam",
+    "Microscopy of stool; Vibrio-shaped cells with darting motility",
+    "Culture for isolation of v. Cholerae",
+    "Serologic test  for antibodies"
+  ],
+  "146": [
+    "Management",
+    "Up to 90% of patients with cholera only require prompt oral rehydration.",
+    "Only severely dehydrated patients need IV fluids and antimicrobials",
+    "Give oral (ORS) or IV fluids like Ringer’s lactate according to degree of dehydration",
+    "Give glucose IV for hypoglycemia",
+    "Give maintenance fluid at least 200ml per kg in 24 hours",
+    "Doxycycline 300mg single dose",
+    "Or ciprofloxacin 1g single dose or tetracycline 500mg every six hours for 3 days"
+  ],
+  "147": [
+    "Child under 12 years:",
+    "Erythromycin 25-50mg/kg every 6 hours for 3 days",
+    "Or doxycycline 2mg/kg single dose (if > 8 years old)",
+    "Or ciprofloxacin 20mg/kg single dose",
+    "Child above 12 years:",
+    "Doxycycline 2mg/kg single dose",
+    "Or ciprofloxacin 20mg/kg twelve hourly for 3 days",
+    "Caution",
+    "Doxycycline, ciprofloxacin: Contraindicated in pregnancy",
+    "Use instead erythromycin 500mg every 6 hours for 3 days"
+  ],
+  "148": [
+    "Nursing care",
+    "Isolation",
+    "Stool and vomitus is disinfected before disposal",
+    "Equipment is disinfected",
+    "The patient is admitted on a cholera bed-a bed with a central hole through which continuous stool can pass into the bucket and be measured.",
+    "If you suspect cholera outbreak in the catchment area of your health facility, do the following",
+    "Secure a room where suspected clients will be isolated"
+  ],
+  "149": [
+    "Notify the DHO office",
+    "Observe infection control measures",
+    "Take stool specimens for culture",
+    "Prepare large amount of ORS and iv fluids",
+    "Have cholera beds prepared",
+    "Health educate the community"
+  ],
+  "150": [
+    "Prevention",
+    "Educate the public about",
+    "Personal and food hygiene, e.g. washing hands before eating",
+    "Using and drinking clean safe water",
+    "Proper human faeces disposal",
+    "Prompt isolation, treatment, and reporting of cases",
+    "Vaccination"
+  ],
+  "151": [
+    "BRUCELLOSIS",
+    "It is known as undulant fever (due to remittent features of its fever) or malta fever (discovered in Malta by a Scottish physician, David Bruce in 1887), Abortus fever.",
+    "Brucellosis is a zoonotic disease transmitted to humans from infected animals.",
+    "Causative organisms are",
+    "Brucella arbotus from cattle",
+    "Brucella melitensis from goats",
+    "Brucella suis from pigs",
+    "Brucella canis from dogs"
+  ],
+  "152": [
+    "Epidemiology",
+    "Brucellosis is transmitted mainly through",
+    "ingestion of untreated milk or milk products, raw meat or bone marrow",
+    "close contact with tissue, blood, urine, vaginal discharge, aborted fetuses",
+    "inhalation",
+    "Brucellosis is an occupational health hazard of farmers, veterinarians, abattoir workers, butchers and vendors of contaminated roasted meat (muchomo). It is common in males than females.",
+    "Incubation period is 2-4 weeks, but it can be from 1 to 8 weeks"
+  ],
+  "153": [
+    "Signs and symptoms",
+    "Intermittent fever (fluctuating fevers)",
+    "Aches and pains (mainly affects the neck)",
+    "Orchitis (inflammation of the testis)",
+    "Vertebra osteomyelitis",
+    "Malaise",
+    "Myalgia",
+    "Fever",
+    "Sweats",
+    "Anorexia",
+    "Fatigue",
+    "Joint pains",
+    "Hepato-spleenomegally",
+    "Anthritis",
+    "Endocarditis and other neurological symptoms"
+  ],
+  "154": [
+    "Investigations",
+    "Culture: isolation of the infectious agent from blood, bone marrow and other tissue",
+    "Serology: antibody against brucellosis",
+    "Blood: complement fixation test/agglutination test."
+  ],
+  "155": [
+    "Management",
+    "Drugs",
+    "Doxycycline 100mg every 12 hours for 6 weeks",
+    "Plus gentamycin 5-7mg/kg IV daily for 2 weeks",
+    "Ciprofloxacin 500mg bd for 14days+doxy",
+    "Rifampicin 300-600mg od for 6weeks+doxy",
+    "Cotrimoxazole 960mg bd for 14days+doxy",
+    "Prevention",
+    "Public health education on;",
+    "Drinking boiled or pasteurized milk",
+    "Careful handling of pigs, goats, dogs and cattle if a person has wounds and cuts",
+    "Provide veterinary services for domestic animals",
+    "Immunization of animals"
+  ],
+  "156": [],
+  "157": [
+    "MUMPS (parotitis)",
+    "Mumps is an acute systemic viral disease characterized by fever and painful swelling of the salivary glands, usually the parotid and sometimes the sublingual or submaxillary.",
+    "Causes:",
+    "A paramyxovirus called mumps virus"
+  ],
+  "158": [
+    "Epidemiology",
+    "Transmission is by",
+    "droplet ie coughing, sneezing and talking or direct contact with saliva of an infected person",
+    "indirect contact through freshly infected articles (inanimate objects)"
+  ],
+  "159": [
+    "Signs and symptoms",
+    "Uncomplicated mumps",
+    "Incubation period 12 to 24 days",
+    "Headache",
+    "Anorexia",
+    "Malaise",
+    "fever",
+    "difficult in swallowing",
+    "swelling and tenderness of the salivary glands"
+  ],
+  "160": [
+    "Complications include",
+    "Orchitis: swelling and severe pain of the testis, usually one sided",
+    "Oophoritis (ovary inflammation): severe lower abdominal pain, vomiting",
+    "Prostatitis: un explained fever, dysuria",
+    "Mastitis (mammary gland inflammation): pain and swelling (can occur in both sexes)",
+    "Pancreatitis: severe upper abdominal pain, vomiting and fever.",
+    "Meningitis: headache, fever, vomiting and neck rigidity (common, prognosis is excellent and subsides in a few days).",
+    "Encephalitis: severe headache, fever, vomiting, cranial nerve palsies, convulsions, drowsiness and coma."
+  ],
+  "161": [
+    "Diagnosis",
+    "Clinical evaluation",
+    "Viral detection via reverse transcriptase –PCR",
+    "Viral culture"
+  ],
+  "162": [
+    "Management",
+    "No specific treatment is available",
+    "Treatment is supportive",
+    "Isolation of the patient on 5th day of onset of symptoms",
+    "Bed rest",
+    "Proper fluid intake",
+    "Soft diet reduces pain caused by chewing",
+    "Patient with orchitis can be given analgesics, a scrotal support and bed rest or use of ice parks often relieves pain.",
+    "Boost the patients immunity by feeding them on nutritious meals",
+    "Tepid sponging the patien",
+    "Applying warm or cold compress",
+    "Adequate rehydration of the patient",
+    "Salty water gargle for sore throat",
+    "Ice packs for swollen testicles",
+    "Avoid acidic food like citrus"
+  ],
+  "163": [
+    "Prevention",
+    "Vaccination with live mumps virus vaccine (MMR)",
+    "Isolation of patients",
+    "Proper hand washing habits",
+    "Avoid sharing utensils"
+  ],
+  "164": [],
+  "165": [
+    "CHICKEN POX",
+    "It is also known as varicella",
+    "Chicken pox is a contagious viral infection characterized by fever followed by a typical skin rash.",
+    "An attack of chicken pox usually confers lifelong immunity.",
+    "Causes",
+    "Chicken pox is caused by Varicella Zoster virus (VZV)"
+  ],
+  "166": [
+    "Epidemiology",
+    "It is spread by",
+    "droplets from the respiratory system (coughing or sneezing)",
+    "direct contact with the virus, e.g. via skin lesions, hand shake or hugs",
+    "The disease leaves immunity against chicken pox, the virus stays within the body and may reappear as herpes zoster when the immunity of the person is weakened, e.g. in AIDS, diabetes, old age and leukemia",
+    "The patient is contagious from 2 days before the onset of the rush until all lesions have crusted.",
+    "Saliva (kissing)",
+    "Touching contaminated items",
+    "transplacentally"
+  ],
+  "167": [
+    "Signs and symptoms",
+    "Incubation period 13-21 days",
+    "Prodromal symptoms",
+    "Low fever, headache and malaise occurring 2-3 days before the eruption",
+    "Eruptive phase",
+    "Macules, papules, vesicles, pustules and crusts. The most characteristic lesion is a vesicle looking like a drop of water on the skin.",
+    "The rash begins on the trunk and spreads on the face and the extremities",
+    "Maculopapular rash –vesicular, appears on the trunk, face, armpits, scalp and sometimes extremities. Distribution is seldom on the palms and soles",
+    "Vesicles are oval and superficial",
+    "Groups of new pocks will appear over many days",
+    "Pustules may form, by usually the vesicles collapse and dry after 3-4 days, leaving no scars"
+  ],
+  "168": [
+    "Diagnosis/Investigations",
+    "Clinical evaluation",
+    "PCR for viral DNA",
+    "Immunofluorescent detection of viral antigen in lesions or culture",
+    "Serological tests, detection of IgM antibodies to varicella-zoster virus."
+  ],
+  "169": [
+    "Management",
+    "Supportive",
+    "Relieve itching with:",
+    "Calamine lotion every 12 hours",
+    "Cool wet compress to provide relief",
+    "Anti histamines like Chlorpheniramine 4mg every 12 hours",
+    "Prevent secondary bacterial infection by regular bathe, keep under cloth and hands clean and their nails short",
+    "Paracetamol 10mg/kg every 8 hours",
+    "Oral Acyclovir 800mg every 6 hours for 7 days"
+  ],
+  "170": [
+    "Prevention",
+    "Patient should not return to school or work until the final lesions have crusted.",
+    "Isolation of infected patients",
+    "Avoid contact between infected persons and immune suppressed persons",
+    "Vaccination with live attenuated varicella vaccine.",
+    "Complications",
+    "Secondary bacterial infection",
+    "Pneumonia",
+    "Myocarditis, hepatitis, haemorrhage",
+    "Septicaemia",
+    "fulminating haemorrhagic varicella",
+    "Meningo-encephalitis"
+  ],
+  "171": [
+    "EBOLA",
+    "Definition",
+    "Ebola haemorrhagic fever is an acute severe and often fatal heamohagic viral disease that affects both humans and nonhuman primates (monkeys, gorillas and chimpanzees).",
+    "Cause",
+    "Ebola virus"
+  ],
+  "172": [
+    "Epidemiology",
+    "The exact origin, location and natural habitat (known as a natural reservoir) of Ebola virus remains unknown",
+    "Most index cases involve exposure to nonhuman primates in sub-Saharan Africa",
+    "Ebola outbreaks have been linked to consumption of meat from wild animals in infected areas (bush meat) or soup made of bats. Or after handling tissue from infected animals.",
+    "Ebola virus is highly contagious. Human to human transmission occurs via the skin and mucous membrane, contact with body fluids (saliva, blood, vomit, urine, stool, sweat, breast milk, semen) of an infected symptomatic person or rarely a nonhuman primate",
+    "Semen can transmit Ebola virus infection for up to 7 months in contrast to other body fluids."
+  ],
+  "173": [
+    "Person to person transmission via direct contact with infected body fluids and tissues.",
+    "Nosocomial infections are usually from contaminated needles and syringes and direct contact with infected individuals",
+    "Ebola virus seems to enter the host through mucosal surfaces, breaks and abrasions in the skin",
+    "Also by parenteral  introduction"
+  ],
+  "174": [
+    "Types of Ebola",
+    "Four of the five have caused disease in humans;",
+    "Ebola- Zaire",
+    "Ebola –Sudan",
+    "Ebola- Ivory coast",
+    "Ebola- Bundibugyo",
+    "Ebola Reston has not caused disease in humans but has caused disease in nonhuman primates (present in Asia)"
+  ],
+  "175": [
+    "Signs and symptoms",
+    "The incubation period of EHF (Ebola hemorrhagic fevers) ranges from 2 to 21 days.",
+    "The onset of illness is abrupt",
+    "Early signs",
+    "Sudden fever",
+    "Weakness",
+    "Headache",
+    "Muscle pains",
+    "Loss of appetite",
+    "Conjunctivitis"
+  ],
+  "176": [
+    "Late signs",
+    "Diarrhea (watery or bloody)",
+    "Vomiting",
+    "Bleeding (petechiae, ecchymoses, and frank bleeding around the puncture sites and mucous membranes",
+    "A maculo papular rash",
+    "A rash, red eyes, hiccups",
+    "NB",
+    "Petechiae-brown purple spots due to bleeding under the skin",
+    "Echymosis-Discolouration of the skin resulting from bleeding underneath the skin caused by bruising"
+  ],
+  "177": [
+    "Echymosis"
+  ],
+  "178": [
+    "Peteciae"
+  ],
+  "179": [
+    "Investigations",
+    "Send blood sample to referral laboratory (UVRI Entebbe) for specific testing",
+    "Blood tests",
+    "CBC",
+    "Liver function tests",
+    "Urine",
+    "Urinalysis",
+    "Diagnostic test",
+    "RT-PCR (reverse transcriptase polymerase chain reaction)  and viral antibody detection using  ELISA (enzyme-linked immunosorbent assay).",
+    "Detection of virions with electron microscopy of infected tissue (liver) or blood"
+  ],
+  "180": [
+    "Management",
+    "Triage patients and Isolate all suspected and confirmed cases",
+    "Use of barrier nursing procedures such as protective clothing and respirators",
+    "Sterilize all equipment after use",
+    "There is no standard antiviral treatment for EHF.",
+    "Ebola is a notifiable disease",
+    "Patients receive supportive therapy this consists of",
+    "balancing the patient’s fluids and electrolytes",
+    "maintaining their oxygen status and blood pressure and",
+    "treating any complicating infections",
+    "minimize invasive procedures"
+  ],
+  "181": [
+    "Prevention and control",
+    "Sensitization of the public on personal protection such as washing hands with disinfectants like JIK after handling a patient or suspected case",
+    "Contact identification, contact listing and contact follow up",
+    "Avoid washing and touching the dead body",
+    "No gathering at funerals",
+    "The dead should be buried promptly by a designated burial team",
+    "All corpses as a result of Ebola should only be handled and buried by authorized personnel like health workers having protective wear.",
+    "Report all suspected cases of the disease",
+    "Wear protective gear such as masks, gloves, gowns and goggles when handling a suspected  case, confirmed case or a corpse",
+    "“Immunization”"
+  ],
+  "182": [
+    "YELLOW FEVER",
+    "Yellow fever is an acute hemorrhagic fever caused by the yellow fever virus, of a genus flavivirus.",
+    "Cause",
+    "Yellow fever RNA virus",
+    "Mode of transmission",
+    "Yellow fever is transmitted through the bite of an infected female Aedes and hemagogus mosquitos. Infection is introduced to humans through infected mosquitoes or monkeys invading human settlements. In towns it is spread between humans by mosquitoes which breed efficiently in small collections of water."
+  ],
+  "183": [
+    "Risk factors",
+    "Resident in endemic areas",
+    "Hunters and settlers around game parks",
+    "Epidemiology",
+    "Yellow fever is a tropical disease and zoonosis of the forest monkeys. The disease is transmitted among them by mosquitoes living in the treetops. Humans are infected when bitten by these mosquitoes in the forest. Humans may be bitten outside the forest by mosquitoes which have acquired the disease from monkeys."
+  ],
+  "184": [
+    "Pathogenesis",
+    "The yellow fever virus is introduced into the human body by a bite of an infected female Aedes or hemagogus mosquitos. The virus replicates in the lymph-nodes and large organs such as the liver and the kidneys. The virus replicates rapidly and destroys the normal structure with malfunction of the organs involved.",
+    "Signs and symptoms",
+    "Incubation period 3-6 days"
+  ],
+  "185": [
+    "First stage",
+    "Fever, chills, headache, backache, muscle pain (Myalgia), nausea, vomiting, fatigue.(may resolve within 3-4 days)",
+    "Second or toxic stage",
+    "Brief remission of signs and symptoms (1-2 days)",
+    "Vomiting, abdominal pain, diarrhea, dehydration",
+    "High fever",
+    "Bleeding tendencies-epistaxis, bleeding from gums, haemetemesis, and melaena",
+    "Liver damage: Jaundice and liver failure",
+    "Kidney damage: nephritis-albuminuria, anuria, kidney failure",
+    "In severe cases shock, coma and convulsions"
+  ],
+  "186": [
+    "Management",
+    "Laboratory investigations",
+    "Liver function tests",
+    "Serum Specific viral IgM and neutralizing antibodies",
+    "Viral detection in stool",
+    "PCR-which detects RNA early phase",
+    "ELISA-detection of antibodies"
+  ],
+  "187": [
+    "Nursing interventions",
+    "Refer all cases to regional referral hospital",
+    "Notify the district health team",
+    "No specific therapy exists for yellow fever",
+    "Isolate the patient",
+    "Supportive care include:",
+    "Oxygen  therapy",
+    "IV fluids",
+    "Replacing clotting factors with vitamin K",
+    "Antipyretic for fever",
+    "Blood transfusion"
+  ],
+  "188": [
+    "Control measures",
+    "Elimination of mosquito breeding sites",
+    "Use of mosquito repellants.",
+    "Wearing clothes that fully cover one’s body",
+    "Spraying using insecticides",
+    "Use of mosquito nets",
+    "Avoid certain medications like aspirin that facilitate bleeding",
+    "Immunization against yellow fever",
+    "Epidemic preparedness e.g. prompt detection and treatment."
+  ],
+  "189": [
+    "RABIES",
+    "Rabies is an acute viral infection of warm blooded wild and domestic mammals transmitted to human by saliva of infected animals through bites, scratch or licks on broken skin or mucus membranes.",
+    "Cause",
+    "Rabies is caused by the rabies virus of the family Rhabdo virus. An RNA virus."
+  ],
+  "190": [
+    "Mode of transmission",
+    "Rabies is transmitted to human by the bite of an infected (rabid) animal usually the dog or cat. The saliva left behind in the wound contains the virus which finds its way to the brain via the nerves.",
+    "Human to human transmission has been documented only through infected corneal and solid organ grafts from unsuspected rabies-infected donors.",
+    "The main animal reservoirs of the disease are wild animals such as, cats, wolves, jackals, skunks, mongooses, raccoons, hyenas, vampire bats and fruit –and insect-eating bats. These animals usually don not live in close contact with humans, but they may infect domestic animals such as dogs and cats. Cattle, horses and donkeys may also be infected."
+  ],
+  "191": [
+    "Risk factors",
+    "Bites from infected animals",
+    "Exposure to urine or other secretions of infected animals",
+    "Organ transplant from infected donors",
+    "People at risk include international travelers, animals controllers, spelunkers (cave explorers), laboratory workers with injuries on the head and neck region",
+    "Exploring caves where bats live or camping without taking precautions to keep wild animals away from the campsite."
+  ],
+  "192": [
+    "Pathogenesis",
+    "The virus gains entry by any of the mentioned means of transmission into the body and migrate to the peripheral nerve since the agent is highly neurotropic"
+  ],
+  "193": [],
+  "194": [
+    "Signs and symptoms",
+    "The incubation period ranges from 20-90 days (it can be shorter in severe exposure due multiple bites, bites on the face or neck) or longer, greater than 1 year in a few cases. (depending on the size of the bite, distance of the wound from the brain, type of the wound-abrasion, small wound, wound with extensive damage) and dose of the virus.",
+    "The virus spread from the wound along a nerve axons to reach the CNS causing encephalitis and resulting in death.",
+    "Itching or paraesthesia (abnormal sensation) around the site of exposure",
+    "Malaise,",
+    "Fever",
+    "Rabies is characterized by symptoms of either furious or paralytic rabies"
+  ],
+  "195": [
+    "Furious rabies (more common presentation)",
+    "Headache, fever, confusion, extreme anxiety, violent behavior, seizures and hallucinations and hydrophobia (fear of water) characterized by involuntary spasms of the main and accessory muscles of respiration brought on by attempts to drink water or even the sight or sound of water and aerophobia (fear to a draft of air).",
+    "Other symptoms include hyper salivation, lacrimation (excessive flow of tears), and fluctuating blood pressure and temperature"
+  ],
+  "196": [
+    "Paralytic or dumb rabies",
+    "Progressive ascending paralysis accompanied by pain, fasciculation (involuntary contractions or twitching of groups (fasciculi) of muscle fibre).",
+    "Mild sensory disturbances progressing to paraplegia, sphincter involvement, and fetal paralysis of bulbar and respiratory muscles.",
+    "Management",
+    "There is no cure. In case of suspected exposure, take all the appropriate steps to prevent the infection."
+  ],
+  "197": [
+    "Diagnosis",
+    "Rabies diagnosis is made by:",
+    "After obtaining positive history of exposure",
+    "Clinical signs and symptoms",
+    "Laboratory tests",
+    "The history would include:",
+    "Animal exposure and contact as well as its health",
+    "Any foreign travels",
+    "Fever, cough, sore throat, numbness at bitten area.",
+    "Any previous violent spasms and headaches"
+  ],
+  "198": [
+    "Typical neurological signs are looked for, checking whether there is",
+    "Hyperactivity",
+    "Pain",
+    "Irregular heartbeat",
+    "Diplopia",
+    "Increased salivation"
+  ],
+  "199": [
+    "Laboratory investigations",
+    "Blood: CBC, serology for antibodies to rabies",
+    "CSF analysis for antibodies to rabies virus",
+    "Saliva and skin biopsy-PCR for the viral RNA presence",
+    "Carry out biopsy i.e. pathology to observe Negri bodies (intracytoplasmic inclusion bodies found in the brain and central nervous system cells of rabies victims)",
+    "Direct fluorescence Antibody (dFA), is the gold standard for diagnosis"
+  ],
+  "200": [
+    "Admit the case",
+    "Palliative and supportive care",
+    "Give first aid",
+    "Clean the wound: Wash out the wound with plenty of water, soap thoroughly",
+    "Rinse again with plenty of clean water",
+    "Apply disinfectant such as 40-70% alcohol or 0.01 povidone iodine.",
+    "Do not stitch the wound to avoid inoculation of the organisms to skeletal muscles, but apply a swab and a slight compression bandage to stop the bleeding"
+  ],
+  "201": [
+    "Give tetanus prophylaxis",
+    "Give prophylactic antibiotics",
+    "Observe strict hygienic precautions –avoid contact with patient’s body fluids or secretions and use personal protective equipment (caution-the patient may bite)",
+    "Counsel caregivers on rabies and consequences",
+    "If the exposure was due to licks or minor bites a vaccine is given and the animal is observed for 5-10 days. If the animal remains healthy or brain examination by immunofluorescence microscopy is negative for negri bodies the vaccine is discontinued",
+    "Major bites or attacks by wild animals should be followed by administration of vaccine and anti-rabies immunoglobulin."
+  ],
+  "202": [
+    "Prevention",
+    "Pre-exposure prophylaxis (most effective, almost 100%)",
+    "Offer rabies vaccine to persons at high risk of exposure such as laboratory staff working with rabies virus, veterinarians, animal handlers, zoologists/wildlife officers",
+    "Schedule of anti-rabies dosing in pre-exposure prophylaxis:",
+    "Intramuscular regimen",
+    "Day 0: One dose IM or ID",
+    "Day 7: One dose IM or ID",
+    "Day 28: One dose IM or ID"
+  ],
+  "203": [
+    "Post exposure prophylaxis-previously vaccinated",
+    "Give rabies vaccine to all patients unvaccinated against rabies together with local treatment",
+    "Dosing schedule",
+    "Intramuscular regimen",
+    "Day 0: one dose (0.5ml) in right arm +one dose in left arm",
+    "Day 7: One dose",
+    "Day 21: One dose"
+  ],
+  "204": [
+    "Post-exposure immunization in previously vaccinated",
+    "Intradermal regimen",
+    "Day 0: one dose of 0.1 ml in each arm (deltoid)",
+    "Day 3: one dose of 0.1ml in each arm",
+    "Day 7: one dose of 0.1 ml in each arm",
+    "Day 28: one dose of 0.1 ml in each arm"
+  ],
+  "205": [
+    "In persons known to have previously received full pre or post exposure rabies vaccination within the last 3 years",
+    "Intramuscular",
+    "Day 0: one booster dose IM",
+    "Day 3: One booster dose IM",
+    "Intradermal",
+    "Day 0: One booster dose ID",
+    "Day 3: One booster dose ID"
+  ],
+  "206": [
+    "Passive immunization with rabies immunoglobulin (RIG). Give in all high risk rabies cases irrespective of the time between exposure and start of treatment but within 7 days of first vaccine.",
+    "Health education about regular immunization of dogs and cats every three years and killing of stray dogs. Routine pre-exposure immunization of people at risk of catching the disease with rabies vaccine",
+    "Control of dog population",
+    "Sterilization of dogs."
+  ],
+  "207": [
+    "How to handle a case of animal bite",
+    "Give first aid",
+    "Wash out the with plenty of water, soap and a brush",
+    "Rinse again with plenty of water",
+    "Apply disinfectant",
+    "Do not stitch the wound, but apply a swab and a slight compression bandage to stop the bleeding",
+    "Give tetanus prophylaxis",
+    "Take thorough history and decide on rabies immunization if;"
+  ],
+  "208": [
+    "Known animal becomes ill and dies",
+    "Animal unknown and disappears",
+    "Animal looked rabid",
+    "Dead animal brought",
+    "Observe biting animal for 10 days if available",
+    "If the animal is available and looks healthy, write down the name and address of the patient and ask the patient to come back for a check-up after 10 days.",
+    "The animal must be observed for 10 days. If it remains healthy during this period, there is no danger of rabies. If on the other hand, the animal shows signs of rabies, trace the patient immediately and refer with a proper referral letter to the hospital for immunization."
+  ],
+  "209": [
+    "If the animal has disappeared: refer the person for immunization",
+    "If the animal looks rabid and has been caught, lock it up carefully; inform the regional or district health office of your suspicion of rabies and refer the patient for immunization",
+    "If the dead animal is brought to your dispensary, bury it carefully",
+    "Assignment: Read about procedure of PEP for rabies"
+  ]
+}

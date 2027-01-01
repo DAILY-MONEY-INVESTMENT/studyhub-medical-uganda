@@ -438,35 +438,11 @@
                 {
                   "name": "Tropical Diseases",
                   "subtopics": [
-                    "communicable-diseases",
-                    "disease-transmission",
-                    "epidemiology",
-                    "gastroenteritis",
-                    "measles",
-                    "malaria",
-                    "tuberculosis",
-                    "leprosy",
-                    "trypanosomiasis",
-                    "helminthic-diseases",
-                    "onchocerciasis",
-                    "schistosomiasis",
-                    "elephantiasis",
-                    "dracunculosis",
-                    "typhoid",
-                    "dysentery",
-                    "cholera",
-                    "brucellosis",
-                    "ebola",
-                    "yellow-fever",
-                    "mumps",
-                    "chicken-pox",
-                    "rabies",
-                    "haemorrhagic-fevers",
-                    "sars",
-                    "anthrax",
-                    "hepatitis",
-                    "scabies",
-                    "tetanus"
+                    "tropical-3-1-part1",
+                    "tropical-3-1-part2",
+                    "tropical-3-1-part3",
+                    "tropical-3-1-part4",
+                    "tropical-3-1-part5"
                   ]
                 },
                 {
@@ -489,6 +465,13 @@
                     "family-planning",
                     "guidance-counselling"
                   ]
+                },
+                {
+                  "name": "Guidance & Counselling — Official Notes",
+                  "subtopics": [
+                    "counselling-3-1-part1",
+                    "counselling-3-1-part2"
+                  ]
                 }
               ]
             },
@@ -497,10 +480,17 @@
               "title": "Health Service Management and Entrepreneurship",
               "sections": [
                 {
-                  "name": "Management",
+                  "name": "Health Service Management — Official Notes",
                   "subtopics": [
-                    "health-service-management",
-                    "entrepreneurship"
+                    "hsm-3-1-part1",
+                    "hsm-3-1-part2"
+                  ]
+                },
+                {
+                  "name": "Entrepreneurship — Official Notes",
+                  "subtopics": [
+                    "entrepreneurship-3-1-part1",
+                    "entrepreneurship-3-1-part2"
                   ]
                 }
               ]

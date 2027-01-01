@@ -3396,5 +3396,2665 @@
     "learning_objective": "State fracture first aid.",
     "reference": "WHO Basic Emergency Care",
     "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q171",
+    "category": "tropical-medicine",
+    "subject": "vector-borne",
+    "topic": "malaria",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which Plasmodium species causes the most severe malaria in Uganda?",
+    "options": [
+      "P. vivax",
+      "P. falciparum",
+      "P. malariae",
+      "P. ovale"
+    ],
+    "correct_answer": 1,
+    "explanation": "P. falciparum causes most severe malaria and deaths in Uganda.",
+    "learning_objective": "Identify most dangerous malaria species",
+    "reference": "WHO Malaria Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q172",
+    "category": "tropical-medicine",
+    "subject": "vector-borne",
+    "topic": "malaria",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which mosquito transmits malaria?",
+    "options": [
+      "Culex",
+      "Aedes",
+      "Female Anopheles",
+      "Mansonia"
+    ],
+    "correct_answer": 2,
+    "explanation": "Female Anopheles mosquito transmits malaria.",
+    "learning_objective": "Identify malaria vector",
+    "reference": "WHO Malaria Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q173",
+    "category": "tropical-medicine",
+    "subject": "vector-borne",
+    "topic": "malaria",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the first-line treatment for uncomplicated malaria in Uganda?",
+    "options": [
+      "Quinine",
+      "Artemisinin-based combination therapy (ACT)",
+      "Chloroquine",
+      "Primaquine"
+    ],
+    "correct_answer": 1,
+    "explanation": "ACT is first-line for uncomplicated P. falciparum malaria per Uganda Clinical Guidelines.",
+    "learning_objective": "Know first-line malaria treatment",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q174",
+    "category": "tropical-medicine",
+    "subject": "vector-borne",
+    "topic": "malaria",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign indicates severe malaria needing urgent parenteral treatment?",
+    "options": [
+      "Mild headache",
+      "Occasional vomiting",
+      "Convulsions or altered consciousness",
+      "Low fever"
+    ],
+    "correct_answer": 2,
+    "explanation": "Convulsions, coma, severe anaemia, respiratory distress indicate severe malaria.",
+    "learning_objective": "Recognise severe malaria danger signs",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q175",
+    "category": "tropical-medicine",
+    "subject": "bacterial",
+    "topic": "typhoid",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the gold standard diagnostic test for typhoid fever?",
+    "options": [
+      "Widal test",
+      "Blood culture",
+      "Stool microscopy",
+      "Urinalysis"
+    ],
+    "correct_answer": 1,
+    "explanation": "Blood culture is the gold standard; Widal has limited reliability.",
+    "learning_objective": "Identify typhoid diagnostic test",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q176",
+    "category": "tropical-medicine",
+    "subject": "bacterial",
+    "topic": "cholera",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the classic stool appearance in cholera?",
+    "options": [
+      "Bloody mucoid stool",
+      "Rice-water stool",
+      "Clay-coloured stool",
+      "Black tarry stool"
+    ],
+    "correct_answer": 1,
+    "explanation": "Profuse rice-water stool is classic for cholera.",
+    "learning_objective": "Recognise cholera clinical feature",
+    "reference": "WHO Cholera Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q177",
+    "category": "tropical-medicine",
+    "subject": "bacterial",
+    "topic": "cholera",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the main cause of death in cholera?",
+    "options": [
+      "Sepsis",
+      "Severe dehydration and shock",
+      "Liver failure",
+      "Respiratory failure"
+    ],
+    "correct_answer": 1,
+    "explanation": "Rapid fluid loss causes severe dehydration, shock and death if not replaced.",
+    "learning_objective": "Understand cholera pathophysiology",
+    "reference": "WHO Cholera Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q178",
+    "category": "tropical-medicine",
+    "subject": "viral",
+    "topic": "measles",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which vitamin is given in measles to reduce complications?",
+    "options": [
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "correct_answer": 1,
+    "explanation": "Vitamin A supplementation reduces measles morbidity and mortality.",
+    "learning_objective": "Know measles supportive treatment",
+    "reference": "WHO Measles Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q179",
+    "category": "tropical-medicine",
+    "subject": "viral",
+    "topic": "ebola",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "How is Ebola virus transmitted?",
+    "options": [
+      "Mosquito bites",
+      "Airborne droplets only",
+      "Direct contact with infected body fluids",
+      "Contaminated food only"
+    ],
+    "correct_answer": 2,
+    "explanation": "Ebola spreads through direct contact with blood or body fluids of infected persons.",
+    "learning_objective": "State Ebola transmission route",
+    "reference": "WHO Ebola Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q180",
+    "category": "tropical-medicine",
+    "subject": "parasitic",
+    "topic": "schistosomiasis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the drug of choice for schistosomiasis?",
+    "options": [
+      "Ivermectin",
+      "Praziquantel",
+      "Albendazole",
+      "Metronidazole"
+    ],
+    "correct_answer": 1,
+    "explanation": "Praziquantel is the drug of choice for schistosomiasis.",
+    "learning_objective": "Know schistosomiasis treatment",
+    "reference": "WHO NTD Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q181",
+    "category": "tropical-medicine",
+    "subject": "parasitic",
+    "topic": "onchocerciasis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which vector transmits onchocerciasis (river blindness)?",
+    "options": [
+      "Tsetse fly",
+      "Blackfly",
+      "Aedes mosquito",
+      "Sandfly"
+    ],
+    "correct_answer": 1,
+    "explanation": "Blackflies (Simulium) transmit onchocerciasis.",
+    "learning_objective": "Identify onchocerciasis vector",
+    "reference": "WHO NTD Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q182",
+    "category": "tropical-medicine",
+    "subject": "parasitic",
+    "topic": "trypanosomiasis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which vector transmits trypanosomiasis (sleeping sickness)?",
+    "options": [
+      "Tsetse fly",
+      "Blackfly",
+      "Anopheles",
+      "Flea"
+    ],
+    "correct_answer": 0,
+    "explanation": "Tsetse flies transmit Trypanosoma brucei.",
+    "learning_objective": "Identify sleeping sickness vector",
+    "reference": "WHO NTD Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q183",
+    "category": "tropical-medicine",
+    "subject": "bacterial",
+    "topic": "leprosy",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the treatment for leprosy?",
+    "options": [
+      "Single-dose penicillin",
+      "Multidrug therapy (MDT)",
+      "Only surgical debridement",
+      "No treatment available"
+    ],
+    "correct_answer": 1,
+    "explanation": "Multidrug therapy with dapsone, rifampicin and clofazimine is standard.",
+    "learning_objective": "Know leprosy treatment",
+    "reference": "WHO Leprosy Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q184",
+    "category": "tropical-medicine",
+    "subject": "viral",
+    "topic": "rabies",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the immediate first aid for an animal bite to prevent rabies?",
+    "options": [
+      "Apply oil",
+      "Wash wound with soap and running water for 15 min",
+      "Cover tightly without washing",
+      "Apply hot compress only"
+    ],
+    "correct_answer": 1,
+    "explanation": "Immediate thorough wound washing with soap and water reduces rabies virus load.",
+    "learning_objective": "State rabies post-exposure first aid",
+    "reference": "WHO Rabies Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q185",
+    "category": "tropical-medicine",
+    "subject": "bacterial",
+    "topic": "tetanus",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the characteristic presentation of tetanus?",
+    "options": [
+      "Flaccid paralysis",
+      "Trismus and muscle spasms",
+      "High fever with rash",
+      "Diarrhoea only"
+    ],
+    "correct_answer": 1,
+    "explanation": "Trismus (lockjaw) and painful muscle spasms are classic.",
+    "learning_objective": "Recognise tetanus presentation",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q186",
+    "category": "tropical-medicine",
+    "subject": "viral",
+    "topic": "yellow-fever",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "How is yellow fever prevented?",
+    "options": [
+      "Antibiotics",
+      "Vaccination and mosquito control",
+      "Antifungal drugs",
+      "Avoid sunlight"
+    ],
+    "correct_answer": 1,
+    "explanation": "Yellow fever vaccine plus vector control prevents transmission.",
+    "learning_objective": "State yellow fever prevention",
+    "reference": "WHO Yellow Fever Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q187",
+    "category": "tropical-medicine",
+    "subject": "viral",
+    "topic": "hepatitis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which hepatitis viruses are transmitted via faecal-oral route?",
+    "options": [
+      "B and C",
+      "A and E",
+      "C and D",
+      "B and D"
+    ],
+    "correct_answer": 1,
+    "explanation": "Hepatitis A and E are spread by faecal-oral route.",
+    "learning_objective": "Differentiate hepatitis transmission routes",
+    "reference": "WHO Hepatitis Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q188",
+    "category": "tropical-medicine",
+    "subject": "parasitic",
+    "topic": "amoebiasis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which drug is used for invasive amoebiasis?",
+    "options": [
+      "Albendazole",
+      "Metronidazole",
+      "Ivermectin",
+      "Penicillin"
+    ],
+    "correct_answer": 1,
+    "explanation": "Metronidazole is standard treatment for amoebiasis.",
+    "learning_objective": "Know amoebiasis treatment",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q189",
+    "category": "tropical-medicine",
+    "subject": "parasitic",
+    "topic": "helminths",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which drug is used for routine deworming of children in Uganda?",
+    "options": [
+      "Amoxicillin",
+      "Albendazole or mebendazole",
+      "Paracetamol",
+      "ORS"
+    ],
+    "correct_answer": 1,
+    "explanation": "Albendazole/mebendazole are standard deworming agents.",
+    "learning_objective": "State deworming drug",
+    "reference": "Uganda National Deworming Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q190",
+    "category": "tropical-medicine",
+    "subject": "bacterial",
+    "topic": "brucellosis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "How is brucellosis transmitted?",
+    "options": [
+      "Mosquito bites",
+      "Unpasteurised milk or contact with infected animals",
+      "Airborne droplets",
+      "Sexual contact"
+    ],
+    "correct_answer": 1,
+    "explanation": "Brucellosis spreads through unpasteurised dairy or direct animal contact.",
+    "learning_objective": "State brucellosis transmission",
+    "reference": "WHO Brucellosis Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q191",
+    "category": "obgyn",
+    "subject": "antenatal-care",
+    "topic": "reproductive-health",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "How many ANC visits does WHO recommend?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correct_answer": 2,
+    "explanation": "WHO recommends at least 8 ANC contacts.",
+    "learning_objective": "Know WHO ANC schedule",
+    "reference": "WHO ANC Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q192",
+    "category": "obgyn",
+    "subject": "family-planning",
+    "topic": "contraception",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which of the following is a barrier method of contraception?",
+    "options": [
+      "Oral pills",
+      "Condoms",
+      "IUD",
+      "Implants"
+    ],
+    "correct_answer": 1,
+    "explanation": "Condoms are a barrier method preventing sperm entry.",
+    "learning_objective": "Identify barrier contraceptive",
+    "reference": "Uganda Family Planning Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q193",
+    "category": "obgyn",
+    "subject": "family-planning",
+    "topic": "contraception",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "How often is DMPA (Depo-Provera) injectable given?",
+    "options": [
+      "Weekly",
+      "Monthly",
+      "Every 3 months",
+      "Yearly"
+    ],
+    "correct_answer": 2,
+    "explanation": "Medroxyprogesterone acetate is injected every 12–13 weeks.",
+    "learning_objective": "Know DMPA schedule",
+    "reference": "Uganda Family Planning Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q194",
+    "category": "obgyn",
+    "subject": "family-planning",
+    "topic": "contraception",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which contraceptive is long-acting reversible?",
+    "options": [
+      "Condoms",
+      "Implant",
+      "DMPA injection",
+      "Diaphragm"
+    ],
+    "correct_answer": 1,
+    "explanation": "Implants provide reversible contraception for 3–5 years.",
+    "learning_objective": "Know long-acting reversible contraceptives",
+    "reference": "Uganda FP Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q195",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "safe-motherhood",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What are the pillars of safe motherhood?",
+    "options": [
+      "Only antenatal care",
+      "Family planning, antenatal, safe delivery, postnatal, post-abortion",
+      "Only hospital delivery",
+      "Only immunisation"
+    ],
+    "correct_answer": 1,
+    "explanation": "Safe motherhood includes FP, ANC, safe delivery, PNC, post-abortion care, STI/HIV care.",
+    "learning_objective": "State pillars of safe motherhood",
+    "reference": "WHO Safe Motherhood",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q196",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "postpartum-haemorrhage",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is the commonest cause of PPH?",
+    "options": [
+      "Retained placenta",
+      "Uterine atony",
+      "Coagulopathy",
+      "Genital trauma"
+    ],
+    "correct_answer": 1,
+    "explanation": "Uterine atony is the most common cause of PPH.",
+    "learning_objective": "Know commonest PPH cause",
+    "reference": "WHO PPH Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q197",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "postpartum-haemorrhage",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which drug is first-line uterotonic for PPH prevention?",
+    "options": [
+      "Oxytocin",
+      "Ergometrine",
+      "Misoprostol",
+      "Diazepam"
+    ],
+    "correct_answer": 0,
+    "explanation": "Oxytocin is the preferred first-line uterotonic.",
+    "learning_objective": "Identify first-line uterotonic",
+    "reference": "WHO PPH Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q198",
+    "category": "obgyn",
+    "subject": "antenatal-care",
+    "topic": "danger-signs-pregnancy",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which is a danger sign in pregnancy?",
+    "options": [
+      "Mild backache",
+      "Vaginal bleeding",
+      "Occasional tiredness",
+      "Mild ankle swelling"
+    ],
+    "correct_answer": 1,
+    "explanation": "Bleeding, severe headache, blurred vision, convulsions indicate danger.",
+    "learning_objective": "List danger signs in pregnancy",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q199",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "preeclampsia-eclampsia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which drug prevents and treats convulsions in eclampsia?",
+    "options": [
+      "Diazepam",
+      "Magnesium sulphate",
+      "Phenytoin",
+      "Oxytocin"
+    ],
+    "correct_answer": 1,
+    "explanation": "Magnesium sulphate is drug of choice for seizure prevention/treatment in eclampsia.",
+    "learning_objective": "Know eclampsia drug",
+    "reference": "WHO Pre-eclampsia Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q200",
+    "category": "obgyn",
+    "subject": "obstetric-emergencies",
+    "topic": "preeclampsia-eclampsia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "After how many weeks does pre-eclampsia typically appear?",
+    "options": [
+      "Before 12 weeks",
+      "After 20 weeks",
+      "Before 20 weeks",
+      "Only during labour"
+    ],
+    "correct_answer": 1,
+    "explanation": "Pre-eclampsia typically appears after 20 weeks of gestation.",
+    "learning_objective": "Know timing of pre-eclampsia",
+    "reference": "WHO Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q201",
+    "category": "obgyn",
+    "subject": "postnatal-care",
+    "topic": "breastfeeding",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "How long should exclusive breastfeeding continue?",
+    "options": [
+      "2 months",
+      "4 months",
+      "6 months",
+      "12 months"
+    ],
+    "correct_answer": 2,
+    "explanation": "Exclusive breastfeeding is recommended for 6 months.",
+    "learning_objective": "State exclusive breastfeeding duration",
+    "reference": "WHO Breastfeeding Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q202",
+    "category": "obgyn",
+    "subject": "postnatal-care",
+    "topic": "postnatal-visits",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "When should the first PNC visit occur?",
+    "options": [
+      "Within 24 hours",
+      "After 7 days",
+      "After 2 weeks",
+      "After 6 weeks"
+    ],
+    "correct_answer": 0,
+    "explanation": "First PNC visit should be within 24 hours of delivery.",
+    "learning_objective": "Know first PNC timing",
+    "reference": "WHO PNC Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q203",
+    "category": "midwifery",
+    "subject": "normal-labour",
+    "topic": "stages-of-labour",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Second stage of labour ends with:",
+    "options": [
+      "Full dilatation",
+      "Delivery of baby",
+      "Delivery of placenta",
+      "Onset of contractions"
+    ],
+    "correct_answer": 1,
+    "explanation": "Second stage ends with birth of the baby.",
+    "learning_objective": "Define second stage of labour",
+    "reference": "Midwifery textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q204",
+    "category": "midwifery",
+    "subject": "normal-labour",
+    "topic": "stages-of-labour",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Third stage of labour ends with:",
+    "options": [
+      "Full dilatation",
+      "Delivery of baby",
+      "Delivery of placenta",
+      "Rupture of membranes"
+    ],
+    "correct_answer": 2,
+    "explanation": "Third stage ends with delivery of placenta and membranes.",
+    "learning_objective": "Define third stage of labour",
+    "reference": "Midwifery textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q205",
+    "category": "midwifery",
+    "subject": "normal-labour",
+    "topic": "partograph",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "The alert line on the partograph represents:",
+    "options": [
+      "0.5 cm/hr",
+      "1 cm/hr",
+      "2 cm/hr",
+      "3 cm/hr"
+    ],
+    "correct_answer": 1,
+    "explanation": "The alert line indicates cervical dilatation of 1 cm per hour.",
+    "learning_objective": "Interpret partograph alert line",
+    "reference": "WHO Partograph Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q206",
+    "category": "obgyn",
+    "subject": "gynae",
+    "topic": "abortion",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a complication of unsafe abortion?",
+    "options": [
+      "Improved fertility",
+      "Sepsis and haemorrhage",
+      "Normal delivery",
+      "Menopause"
+    ],
+    "correct_answer": 1,
+    "explanation": "Unsafe abortion causes sepsis, haemorrhage, uterine injury, death.",
+    "learning_objective": "Identify unsafe abortion complications",
+    "reference": "WHO Abortion Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q207",
+    "category": "obgyn",
+    "subject": "gynae",
+    "topic": "ectopic-pregnancy",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the classic triad of ectopic pregnancy?",
+    "options": [
+      "Fever, cough, dyspnoea",
+      "Amenorrhoea, abdominal pain, vaginal bleeding",
+      "Headache, vomiting, photophobia",
+      "Dysuria, frequency, urgency"
+    ],
+    "correct_answer": 1,
+    "explanation": "Amenorrhoea, abdominal pain and vaginal bleeding suggest ectopic pregnancy.",
+    "learning_objective": "Recognise ectopic pregnancy triad",
+    "reference": "WHO/WHO Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q208",
+    "category": "obgyn",
+    "subject": "gynae",
+    "topic": "pelvic-inflammatory-disease",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which organism commonly causes PID?",
+    "options": [
+      "Neisseria gonorrhoeae and Chlamydia trachomatis",
+      "Plasmodium falciparum",
+      "Mycobacterium tuberculosis only",
+      "Candida only"
+    ],
+    "correct_answer": 0,
+    "explanation": "PID is commonly caused by gonorrhoea and chlamydia.",
+    "learning_objective": "Identify common PID organisms",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q209",
+    "category": "obgyn",
+    "subject": "gynae",
+    "topic": "infertility",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which factor is a cause of secondary infertility?",
+    "options": [
+      "Congenital absence of uterus",
+      "Previous PID or unsafe abortion",
+      "Normal puberty",
+      "Healthy diet"
+    ],
+    "correct_answer": 1,
+    "explanation": "Previous PID, unsafe abortion, puerperal sepsis can cause secondary infertility.",
+    "learning_objective": "Identify causes of secondary infertility",
+    "reference": "WHO Infertility Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q210",
+    "category": "obgyn",
+    "subject": "gynae",
+    "topic": "fistula",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "A vesicovaginal fistula (VVF) causes:",
+    "options": [
+      "Continuous urine leakage through the vagina",
+      "Severe chest pain",
+      "Jaundice",
+      "Hearing loss"
+    ],
+    "correct_answer": 0,
+    "explanation": "VVF allows continuous involuntary urine leakage through the vagina.",
+    "learning_objective": "Define VVF",
+    "reference": "WHO Obstetric Fistula Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q211",
+    "category": "mental-health",
+    "subject": "disorders",
+    "topic": "depression",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which is a core symptom of depression?",
+    "options": [
+      "Elation",
+      "Persistent low mood and loss of interest",
+      "Flight of ideas",
+      "Hyperactivity"
+    ],
+    "correct_answer": 1,
+    "explanation": "Persistent low mood and anhedonia are core features of depression.",
+    "learning_objective": "Identify core depression symptoms",
+    "reference": "WHO Mental Health Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q212",
+    "category": "mental-health",
+    "subject": "disorders",
+    "topic": "depression",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the most serious complication of untreated depression?",
+    "options": [
+      "Obesity",
+      "Suicide",
+      "Hypertension",
+      "Diabetes"
+    ],
+    "correct_answer": 1,
+    "explanation": "Suicide is the most serious complication; always assess risk.",
+    "learning_objective": "Recognise suicide risk in depression",
+    "reference": "WHO Mental Health Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q213",
+    "category": "mental-health",
+    "subject": "disorders",
+    "topic": "mania",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which feature is typical of mania?",
+    "options": [
+      "Low energy and sadness",
+      "Grandiosity and pressure of speech",
+      "Social withdrawal",
+      "Hopelessness"
+    ],
+    "correct_answer": 1,
+    "explanation": "Mania presents with grandiosity, pressured speech, hyperactivity, reduced sleep.",
+    "learning_objective": "Recognise manic features",
+    "reference": "Mental Health Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q214",
+    "category": "mental-health",
+    "subject": "disorders",
+    "topic": "anxiety",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a symptom of panic attack?",
+    "options": [
+      "Feeling calm",
+      "Palpitations, sweating, fear of dying",
+      "Deep sleep",
+      "Normal breathing"
+    ],
+    "correct_answer": 1,
+    "explanation": "Panic attack involves palpitations, sweating, trembling, fear of dying.",
+    "learning_objective": "Recognise panic attack signs",
+    "reference": "Mental Health Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q215",
+    "category": "mental-health",
+    "subject": "disorders",
+    "topic": "ptsd",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which symptom is characteristic of PTSD?",
+    "options": [
+      "Flashbacks and avoidance of trauma reminders",
+      "Grandiosity",
+      "Pressured speech",
+      "Anorexia"
+    ],
+    "correct_answer": 0,
+    "explanation": "Flashbacks, avoidance, hyperarousal are key PTSD symptoms.",
+    "learning_objective": "Identify PTSD features",
+    "reference": "WHO Mental Health Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q216",
+    "category": "mental-health",
+    "subject": "disorders",
+    "topic": "schizophrenia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a positive symptom of schizophrenia?",
+    "options": [
+      "Apathy",
+      "Hallucinations and delusions",
+      "Social withdrawal",
+      "Flat affect"
+    ],
+    "correct_answer": 1,
+    "explanation": "Hallucinations and delusions are positive symptoms; apathy is negative.",
+    "learning_objective": "Differentiate positive vs negative symptoms",
+    "reference": "Mental Health Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q217",
+    "category": "mental-health",
+    "subject": "disorders",
+    "topic": "schizophrenia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which antipsychotic is commonly used in Uganda?",
+    "options": [
+      "Paracetamol",
+      "Haloperidol or chlorpromazine",
+      "Amoxicillin",
+      "Ibuprofen"
+    ],
+    "correct_answer": 1,
+    "explanation": "Haloperidol and chlorpromazine are commonly used typical antipsychotics.",
+    "learning_objective": "Know common antipsychotics",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q218",
+    "category": "mental-health",
+    "subject": "substance",
+    "topic": "substance-abuse",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a feature of alcohol dependence?",
+    "options": [
+      "Controlled drinking",
+      "Withdrawal symptoms and tolerance",
+      "Normal liver function",
+      "No craving"
+    ],
+    "correct_answer": 1,
+    "explanation": "Tolerance, withdrawal, craving, loss of control indicate dependence.",
+    "learning_objective": "Recognise alcohol dependence",
+    "reference": "WHO Substance Abuse Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q219",
+    "category": "mental-health",
+    "subject": "substance",
+    "topic": "delirium-tremens",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "When does delirium tremens typically occur?",
+    "options": [
+      "Within 2–3 days after alcohol withdrawal",
+      "After 1 year of abstinence",
+      "During first drink",
+      "Only in children"
+    ],
+    "correct_answer": 0,
+    "explanation": "Delirium tremens begins 2–3 days after withdrawal.",
+    "learning_objective": "Know timing of delirium tremens",
+    "reference": "Mental Health Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q220",
+    "category": "mental-health",
+    "subject": "epilepsy",
+    "topic": "epilepsy",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which drug is used for status epilepticus first-line?",
+    "options": [
+      "Diazepam IV",
+      "Paracetamol",
+      "Metronidazole",
+      "Amlodipine"
+    ],
+    "correct_answer": 0,
+    "explanation": "IV benzodiazepines (diazepam) are first-line for status epilepticus.",
+    "learning_objective": "Know first-line status epilepticus drug",
+    "reference": "Uganda Clinical Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q221",
+    "category": "mental-health",
+    "subject": "child-abuse",
+    "topic": "child-abuse",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a sign of physical child abuse?",
+    "options": [
+      "Unexplained bruises in different healing stages",
+      "Good school performance",
+      "Normal growth",
+      "Happy mood"
+    ],
+    "correct_answer": 0,
+    "explanation": "Unexplained bruises, burns, fractures in different stages suggest abuse.",
+    "learning_objective": "Recognise physical child abuse",
+    "reference": "WHO Child Abuse Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q222",
+    "category": "mental-health",
+    "subject": "disorders",
+    "topic": "eating-disorders",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a feature of anorexia nervosa?",
+    "options": [
+      "Binge eating without weight loss",
+      "Low body weight with fear of gaining weight",
+      "Normal body image",
+      "Excessive appetite"
+    ],
+    "correct_answer": 1,
+    "explanation": "Anorexia has low body weight, fear of weight gain, distorted body image.",
+    "learning_objective": "Recognise anorexia nervosa",
+    "reference": "Mental Health Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q223",
+    "category": "mental-health",
+    "subject": "disorders",
+    "topic": "eating-disorders",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is a feature of bulimia nervosa?",
+    "options": [
+      "Binge eating followed by purging",
+      "Severe weight loss only",
+      "No concern about weight",
+      "Only overeating"
+    ],
+    "correct_answer": 0,
+    "explanation": "Bulimia involves recurrent binge eating followed by compensatory purging.",
+    "learning_objective": "Recognise bulimia nervosa",
+    "reference": "Mental Health Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q224",
+    "category": "mental-health",
+    "subject": "emergencies",
+    "topic": "suicide",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which factor increases suicide risk?",
+    "options": [
+      "Strong social support",
+      "History of depression or previous attempt",
+      "Good coping skills",
+      "Normal sleep"
+    ],
+    "correct_answer": 1,
+    "explanation": "Depression, previous attempt, hopelessness increase suicide risk.",
+    "learning_objective": "Identify suicide risk factors",
+    "reference": "WHO Suicide Prevention Guidelines",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q225",
+    "category": "mental-health",
+    "subject": "emergencies",
+    "topic": "aggression",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the first priority in managing an aggressive patient?",
+    "options": [
+      "Ensure safety of patient and staff",
+      "Immediate discharge",
+      "Ignore the patient",
+      "Restrain without assessment"
+    ],
+    "correct_answer": 0,
+    "explanation": "Safety of patient, staff and others is the first priority.",
+    "learning_objective": "State management priority in aggression",
+    "reference": "Mental Health Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q226",
+    "category": "community-health",
+    "subject": "management",
+    "topic": "health-service-management",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What is health service management?",
+    "options": [
+      "Only treating patients",
+      "Planning, organising, leading and controlling health resources",
+      "Only buying drugs",
+      "Only cleaning wards"
+    ],
+    "correct_answer": 1,
+    "explanation": "Health service management is planning, organising, leading and controlling resources.",
+    "learning_objective": "Define health service management",
+    "reference": "Management Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q227",
+    "category": "community-health",
+    "subject": "management",
+    "topic": "leadership",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which leadership style involves shared decision-making?",
+    "options": [
+      "Autocratic",
+      "Democratic",
+      "Laissez-faire",
+      "Chaotic"
+    ],
+    "correct_answer": 1,
+    "explanation": "Democratic leadership encourages team participation.",
+    "learning_objective": "Identify leadership styles",
+    "reference": "Management Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q228",
+    "category": "community-health",
+    "subject": "management",
+    "topic": "delegation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is delegation in nursing management?",
+    "options": [
+      "Doing all tasks yourself",
+      "Assigning tasks to competent staff while retaining accountability",
+      "Ignoring staff",
+      "Refusing responsibilities"
+    ],
+    "correct_answer": 1,
+    "explanation": "Delegation transfers tasks to competent staff while the nurse remains accountable.",
+    "learning_objective": "Define delegation",
+    "reference": "Management Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q229",
+    "category": "community-health",
+    "subject": "management",
+    "topic": "conflict-resolution",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a constructive way to resolve workplace conflict?",
+    "options": [
+      "Ignoring the conflict",
+      "Open communication and negotiation",
+      "Shouting",
+      "Blame game"
+    ],
+    "correct_answer": 1,
+    "explanation": "Open communication, negotiation and mediation resolve conflict.",
+    "learning_objective": "State conflict resolution methods",
+    "reference": "Management Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q230",
+    "category": "community-health",
+    "subject": "management",
+    "topic": "customer-care",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What does customer care in health service delivery mean?",
+    "options": [
+      "Treating patients rudely",
+      "Respecting patients and meeting their needs",
+      "Ignoring patient concerns",
+      "Only treating rich patients"
+    ],
+    "correct_answer": 1,
+    "explanation": "Customer care means respecting patients and responding to needs.",
+    "learning_objective": "Define customer care in healthcare",
+    "reference": "Management Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q231",
+    "category": "community-health",
+    "subject": "management",
+    "topic": "public-relations",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is a goal of public relations in health service delivery?",
+    "options": [
+      "Hiding information from public",
+      "Maintaining good image and trust with community",
+      "Creating conflict",
+      "Ignoring feedback"
+    ],
+    "correct_answer": 1,
+    "explanation": "Public relations builds trust and good image with the community.",
+    "learning_objective": "State goal of public relations",
+    "reference": "Management Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q232",
+    "category": "community-health",
+    "subject": "entrepreneurship",
+    "topic": "entrepreneurship",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What is entrepreneurship?",
+    "options": [
+      "Working without pay",
+      "Identifying opportunities and creating value through innovation",
+      "Only buying goods",
+      "Refusing risk"
+    ],
+    "correct_answer": 1,
+    "explanation": "Entrepreneurship is identifying opportunities and creating value through innovation.",
+    "learning_objective": "Define entrepreneurship",
+    "reference": "Entrepreneurship Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q233",
+    "category": "community-health",
+    "subject": "entrepreneurship",
+    "topic": "business-plan",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is a business plan?",
+    "options": [
+      "A casual idea",
+      "A written document outlining business goals and strategies",
+      "A receipt",
+      "A patient record"
+    ],
+    "correct_answer": 1,
+    "explanation": "A business plan is a written document outlining goals, market and strategies.",
+    "learning_objective": "Define business plan",
+    "reference": "Entrepreneurship Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q234",
+    "category": "community-health",
+    "subject": "entrepreneurship",
+    "topic": "marketing",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is marketing of health services?",
+    "options": [
+      "Forcing people to buy",
+      "Promoting and delivering health services to meet needs",
+      "Hiding services",
+      "Ignoring clients"
+    ],
+    "correct_answer": 1,
+    "explanation": "Marketing involves promoting services to meet community health needs.",
+    "learning_objective": "Define health service marketing",
+    "reference": "Entrepreneurship Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q235",
+    "category": "community-health",
+    "subject": "entrepreneurship",
+    "topic": "business-sustainability",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What supports business sustainability?",
+    "options": [
+      "Wasting resources",
+      "Proper record keeping and financial management",
+      "Ignoring customers",
+      "No planning"
+    ],
+    "correct_answer": 1,
+    "explanation": "Good records, financial management and customer focus support sustainability.",
+    "learning_objective": "Identify factors for business sustainability",
+    "reference": "Entrepreneurship Textbooks",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q236",
+    "category": "internal-medicine",
+    "subject": "digestive",
+    "topic": "gastritis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which organism is the commonest cause of chronic gastritis?",
+    "options": [
+      "E. coli",
+      "Helicobacter pylori",
+      "Salmonella",
+      "Candida"
+    ],
+    "correct_answer": 1,
+    "explanation": "Helicobacter pylori is the commonest cause of chronic gastritis.",
+    "learning_objective": "Identify common cause of chronic gastritis",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q237",
+    "category": "internal-medicine",
+    "subject": "digestive",
+    "topic": "peptic-ulcer",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which type of peptic ulcer pain typically improves with food?",
+    "options": [
+      "Gastric ulcer",
+      "Duodenal ulcer",
+      "Oesophageal ulcer",
+      "Mouth ulcer"
+    ],
+    "correct_answer": 1,
+    "explanation": "Duodenal ulcer pain often improves with food; gastric ulcer pain worsens with food.",
+    "learning_objective": "Differentiate gastric vs duodenal ulcer pain",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q238",
+    "category": "internal-medicine",
+    "subject": "digestive",
+    "topic": "jaundice",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which type of jaundice is due to bile duct obstruction?",
+    "options": [
+      "Pre-hepatic",
+      "Hepatic",
+      "Post-hepatic (obstructive)",
+      "Neonatal physiological"
+    ],
+    "correct_answer": 2,
+    "explanation": "Post-hepatic jaundice results from bile duct obstruction (stones, tumour).",
+    "learning_objective": "Classify types of jaundice",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q239",
+    "category": "internal-medicine",
+    "subject": "digestive",
+    "topic": "hepatitis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which hepatitis is transmitted by the faecal-oral route?",
+    "options": [
+      "Hepatitis B",
+      "Hepatitis C",
+      "Hepatitis A",
+      "Hepatitis D"
+    ],
+    "correct_answer": 2,
+    "explanation": "Hepatitis A spreads via faecal-oral route; B and C via blood/sexual.",
+    "learning_objective": "Differentiate hepatitis transmission",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q240",
+    "category": "internal-medicine",
+    "subject": "digestive",
+    "topic": "liver-cirrhosis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a common complication of liver cirrhosis?",
+    "options": [
+      "Ascites and portal hypertension",
+      "Improved liver function",
+      "Normal clotting",
+      "Polycythaemia"
+    ],
+    "correct_answer": 0,
+    "explanation": "Ascites and portal hypertension are major complications of cirrhosis.",
+    "learning_objective": "State complications of cirrhosis",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q241",
+    "category": "internal-medicine",
+    "subject": "renal",
+    "topic": "cystitis",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which symptom is typical of cystitis?",
+    "options": [
+      "Dysuria, frequency and urgency",
+      "Chest pain",
+      "Haemoptysis",
+      "Headache only"
+    ],
+    "correct_answer": 0,
+    "explanation": "Dysuria, frequency and urgency are typical of cystitis.",
+    "learning_objective": "Recognise cystitis symptoms",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q242",
+    "category": "internal-medicine",
+    "subject": "renal",
+    "topic": "pyelonephritis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign suggests pyelonephritis?",
+    "options": [
+      "Costovertebral angle (CVA) tenderness and fever",
+      "Normal urination",
+      "No pain",
+      "Cough only"
+    ],
+    "correct_answer": 0,
+    "explanation": "CVA tenderness and fever are classic for pyelonephritis.",
+    "learning_objective": "Recognise pyelonephritis signs",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q243",
+    "category": "internal-medicine",
+    "subject": "renal",
+    "topic": "glomerulonephritis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Acute post-streptococcal glomerulonephritis typically follows:",
+    "options": [
+      "Throat or skin infection with streptococci",
+      "Malaria",
+      "Typhoid",
+      "Measles"
+    ],
+    "correct_answer": 0,
+    "explanation": "APSGN follows streptococcal throat or skin infection.",
+    "learning_objective": "State cause of acute glomerulonephritis",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q244",
+    "category": "internal-medicine",
+    "subject": "renal",
+    "topic": "nephrotic-syndrome",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which feature defines nephrotic syndrome?",
+    "options": [
+      "Heavy proteinuria (≥3.5 g/day) and oedema",
+      "Haematuria only",
+      "Normal urine",
+      "Polyuria only"
+    ],
+    "correct_answer": 0,
+    "explanation": "Nephrotic syndrome has heavy proteinuria, hypoalbuminaemia and oedema.",
+    "learning_objective": "Define nephrotic syndrome",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q245",
+    "category": "internal-medicine",
+    "subject": "renal",
+    "topic": "renal-failure",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which type of renal failure is caused by urinary tract obstruction?",
+    "options": [
+      "Prerenal",
+      "Intrinsic",
+      "Postrenal",
+      "Chronic only"
+    ],
+    "correct_answer": 2,
+    "explanation": "Postrenal failure results from obstruction (stones, tumours, prostate).",
+    "learning_objective": "Classify renal failure",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q246",
+    "category": "internal-medicine",
+    "subject": "nervous",
+    "topic": "meningitis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a classic sign of meningitis?",
+    "options": [
+      "Neck stiffness and fever",
+      "Haemoptysis",
+      "Dysuria",
+      "Ascites"
+    ],
+    "correct_answer": 0,
+    "explanation": "Neck stiffness (meningismus), fever, headache, photophobia suggest meningitis.",
+    "learning_objective": "Recognise meningitis signs",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q247",
+    "category": "internal-medicine",
+    "subject": "nervous",
+    "topic": "stroke",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a warning sign of stroke?",
+    "options": [
+      "Sudden weakness of one side of the body",
+      "Gradual weight gain",
+      "Chronic cough",
+      "Constipation"
+    ],
+    "correct_answer": 0,
+    "explanation": "Sudden weakness, facial droop, speech difficulty suggest stroke (FAST).",
+    "learning_objective": "Recognise stroke signs",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q248",
+    "category": "internal-medicine",
+    "subject": "nervous",
+    "topic": "poliomyelitis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "How is poliomyelitis prevented?",
+    "options": [
+      "Oral polio vaccine",
+      "Antibiotics",
+      "Antimalarials",
+      "Surgery"
+    ],
+    "correct_answer": 0,
+    "explanation": "Polio is prevented by vaccination (OPV/IPV).",
+    "learning_objective": "State polio prevention",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q249",
+    "category": "internal-medicine",
+    "subject": "endocrine",
+    "topic": "diabetes-mellitus",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which symptom is typical of diabetes mellitus?",
+    "options": [
+      "Polyuria, polydipsia, polyphagia",
+      "Haemoptysis",
+      "Jaundice",
+      "Dysuria only"
+    ],
+    "correct_answer": 0,
+    "explanation": "Polyuria, polydipsia, polyphagia and weight loss are typical.",
+    "learning_objective": "Recognise diabetes symptoms",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q250",
+    "category": "internal-medicine",
+    "subject": "endocrine",
+    "topic": "dka",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign is typical of diabetic ketoacidosis?",
+    "options": [
+      "Deep rapid breathing (Kussmaul) and fruity breath",
+      "Bradycardia and dry skin",
+      "Hypertension only",
+      "Normal glucose"
+    ],
+    "correct_answer": 0,
+    "explanation": "Kussmaul breathing, fruity breath, dehydration, hyperglycaemia suggest DKA.",
+    "learning_objective": "Recognise DKA signs",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q251",
+    "category": "internal-medicine",
+    "subject": "endocrine",
+    "topic": "thyrotoxicosis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which feature is typical of thyrotoxicosis?",
+    "options": [
+      "Weight gain and cold intolerance",
+      "Weight loss, tremor, heat intolerance, tachycardia",
+      "Bradycardia and lethargy",
+      "Hypothermia"
+    ],
+    "correct_answer": 1,
+    "explanation": "Thyrotoxicosis causes weight loss, tremor, heat intolerance, tachycardia.",
+    "learning_objective": "Recognise thyrotoxicosis features",
+    "reference": "Medical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q252",
+    "category": "surgery",
+    "subject": "general",
+    "topic": "tetanus",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the characteristic sign of tetanus?",
+    "options": [
+      "Trismus and risus sardonicus",
+      "Ascites",
+      "Haemoptysis",
+      "Dysuria"
+    ],
+    "correct_answer": 0,
+    "explanation": "Trismus (lockjaw), risus sardonicus and muscle spasms characterise tetanus.",
+    "learning_objective": "Recognise tetanus signs",
+    "reference": "Surgical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q253",
+    "category": "surgery",
+    "subject": "general",
+    "topic": "gangrene",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is gangrene?",
+    "options": [
+      "Death of body tissue due to lack of blood supply",
+      "Infection of blood only",
+      "Liver failure",
+      "Bone fracture"
+    ],
+    "correct_answer": 0,
+    "explanation": "Gangrene is tissue death from ischaemia or infection.",
+    "learning_objective": "Define gangrene",
+    "reference": "Surgical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q254",
+    "category": "surgery",
+    "subject": "general",
+    "topic": "haemorrhage",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What is the first aid for external haemorrhage?",
+    "options": [
+      "Apply direct pressure",
+      "Give oral fluids",
+      "Leave wound open",
+      "Apply ice only"
+    ],
+    "correct_answer": 0,
+    "explanation": "Direct pressure is the first-line measure to control external bleeding.",
+    "learning_objective": "State first aid for haemorrhage",
+    "reference": "Surgical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q255",
+    "category": "surgery",
+    "subject": "general",
+    "topic": "burns",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the first aid for a burn?",
+    "options": [
+      "Apply butter",
+      "Cool with running water for 20 minutes",
+      "Apply ice",
+      "Cover with oil"
+    ],
+    "correct_answer": 1,
+    "explanation": "Cooling with clean running water for 20 minutes is recommended.",
+    "learning_objective": "State burn first aid",
+    "reference": "Surgical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q256",
+    "category": "surgery",
+    "subject": "general",
+    "topic": "fractures",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is a compound (open) fracture?",
+    "options": [
+      "Bone broken with skin intact",
+      "Bone broken with wound communicating to skin surface",
+      "Greenstick fracture",
+      "Hairline fracture"
+    ],
+    "correct_answer": 1,
+    "explanation": "Open fracture has a wound communicating with the fracture site.",
+    "learning_objective": "Define compound fracture",
+    "reference": "Surgical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q257",
+    "category": "surgery",
+    "subject": "general",
+    "topic": "fractures",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a complication of fractures?",
+    "options": [
+      "Fat embolism",
+      "Normal healing",
+      "Improved mobility",
+      "No pain"
+    ],
+    "correct_answer": 0,
+    "explanation": "Fat embolism, infection, malunion, compartment syndrome are complications.",
+    "learning_objective": "State fracture complications",
+    "reference": "Surgical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q258",
+    "category": "surgery",
+    "subject": "general",
+    "topic": "tumours",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which tumour type arises from epithelial tissue?",
+    "options": [
+      "Sarcoma",
+      "Carcinoma",
+      "Lymphoma",
+      "Leukaemia"
+    ],
+    "correct_answer": 1,
+    "explanation": "Carcinomas arise from epithelial tissue; sarcomas from connective tissue.",
+    "learning_objective": "Differentiate carcinoma vs sarcoma",
+    "reference": "Surgical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q259",
+    "category": "surgery",
+    "subject": "general",
+    "topic": "shock",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign indicates surgical shock?",
+    "options": [
+      "Tachycardia and hypotension",
+      "Bradycardia and hypertension",
+      "Normal BP and pulse",
+      "Warm dry skin"
+    ],
+    "correct_answer": 0,
+    "explanation": "Tachycardia, hypotension, cold clammy skin indicate shock.",
+    "learning_objective": "Recognise surgical shock",
+    "reference": "Surgical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q260",
+    "category": "surgery",
+    "subject": "general",
+    "topic": "wounds",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which phase of wound healing involves granulation tissue formation?",
+    "options": [
+      "Haemostasis",
+      "Inflammation",
+      "Proliferation",
+      "Remodelling"
+    ],
+    "correct_answer": 2,
+    "explanation": "Proliferation phase forms granulation tissue and new capillaries.",
+    "learning_objective": "Identify wound healing phases",
+    "reference": "Surgical Nursing 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q261",
+    "category": "paediatrics",
+    "subject": "respiratory",
+    "topic": "rds",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the main cause of respiratory distress syndrome in newborns?",
+    "options": [
+      "Surfactant deficiency",
+      "Excess surfactant",
+      "Asthma",
+      "Pneumonia only"
+    ],
+    "correct_answer": 0,
+    "explanation": "RDS in newborns is due to surfactant deficiency, especially in preterm babies.",
+    "learning_objective": "State cause of neonatal RDS",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q262",
+    "category": "paediatrics",
+    "subject": "respiratory",
+    "topic": "apnea",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Apnea of prematurity is best defined as:",
+    "options": [
+      "Pause in breathing ≥20 seconds or with bradycardia/cyanosis",
+      "Normal breathing",
+      "Fast breathing only",
+      "Cough"
+    ],
+    "correct_answer": 0,
+    "explanation": "Apnea of prematurity = pause ≥20 seconds or shorter with bradycardia/cyanosis.",
+    "learning_objective": "Define apnea of prematurity",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q263",
+    "category": "paediatrics",
+    "subject": "git",
+    "topic": "intussusception",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the classic sign of intussusception?",
+    "options": [
+      "Red currant jelly stool and colicky pain",
+      "Haemoptysis",
+      "Jaundice",
+      "Dysuria"
+    ],
+    "correct_answer": 0,
+    "explanation": "Colicky pain, vomiting, red currant jelly stool suggest intussusception.",
+    "learning_objective": "Recognise intussusception",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q264",
+    "category": "paediatrics",
+    "subject": "git",
+    "topic": "diarrhoea",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What is the first-line treatment for some dehydration in a child?",
+    "options": [
+      "IV fluids",
+      "ORS and zinc",
+      "Antibiotics only",
+      "Anti-diarrhoeals"
+    ],
+    "correct_answer": 1,
+    "explanation": "ORS plus zinc is standard for some dehydration per IMCI.",
+    "learning_objective": "Know IMCI dehydration treatment",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q265",
+    "category": "paediatrics",
+    "subject": "cardiovascular",
+    "topic": "rhd",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the cause of rheumatic heart disease?",
+    "options": [
+      "Complication of untreated streptococcal throat infection",
+      "Malaria",
+      "Typhoid",
+      "Measles"
+    ],
+    "correct_answer": 0,
+    "explanation": "RHD results from untreated group A streptococcal infection.",
+    "learning_objective": "State cause of RHD",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q266",
+    "category": "paediatrics",
+    "subject": "cardiovascular",
+    "topic": "sickle-cell",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a common complication of sickle cell disease in children?",
+    "options": [
+      "Painful vaso-occlusive crisis and anaemia",
+      "Hypertension only",
+      "Diabetes",
+      "Asthma"
+    ],
+    "correct_answer": 0,
+    "explanation": "Vaso-occlusive crises, anaemia, infections, stroke are common in SCD.",
+    "learning_objective": "Recognise SCD complications",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q267",
+    "category": "paediatrics",
+    "subject": "cns",
+    "topic": "hie",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is hypoxic-ischaemic encephalopathy (HIE)?",
+    "options": [
+      "Brain injury due to lack of oxygen/blood at birth",
+      "Liver failure",
+      "Heart failure",
+      "Kidney stones"
+    ],
+    "correct_answer": 0,
+    "explanation": "HIE is brain injury from perinatal hypoxia-ischaemia.",
+    "learning_objective": "Define HIE",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q268",
+    "category": "paediatrics",
+    "subject": "genitourinary",
+    "topic": "glomerulonephritis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign suggests acute glomerulonephritis in a child?",
+    "options": [
+      "Haematuria and periorbital oedema",
+      "Polyuria only",
+      "Haemoptysis",
+      "Jaundice"
+    ],
+    "correct_answer": 0,
+    "explanation": "Haematuria, oedema, hypertension suggest acute glomerulonephritis.",
+    "learning_objective": "Recognise acute glomerulonephritis",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q269",
+    "category": "paediatrics",
+    "subject": "bones",
+    "topic": "osteomyelitis",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is osteomyelitis?",
+    "options": [
+      "Infection of bone",
+      "Inflammation of joints",
+      "Muscle tear",
+      "Skin rash"
+    ],
+    "correct_answer": 0,
+    "explanation": "Osteomyelitis is bone infection, often from open fracture or blood spread.",
+    "learning_objective": "Define osteomyelitis",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q270",
+    "category": "paediatrics",
+    "subject": "eye",
+    "topic": "conjunctivitis",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What is the common sign of conjunctivitis in children?",
+    "options": [
+      "Red eye with discharge",
+      "Hearing loss",
+      "Cough",
+      "Abdominal pain"
+    ],
+    "correct_answer": 0,
+    "explanation": "Conjunctivitis presents with red eye and discharge.",
+    "learning_objective": "Recognise conjunctivitis",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q271",
+    "category": "paediatrics",
+    "subject": "ear",
+    "topic": "otitis-media",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is a common sign of acute otitis media in a child?",
+    "options": [
+      "Ear pain and pulling at the ear",
+      "Dysuria",
+      "Haemoptysis",
+      "Jaundice"
+    ],
+    "correct_answer": 0,
+    "explanation": "Ear pain, fever, tugging at the ear suggest acute otitis media.",
+    "learning_objective": "Recognise otitis media",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q272",
+    "category": "paediatrics",
+    "subject": "ear",
+    "topic": "hearing-loss",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the commonest type of hearing loss in children?",
+    "options": [
+      "Conductive hearing loss",
+      "Sensorineural only",
+      "Cortical",
+      "Mixed only"
+    ],
+    "correct_answer": 0,
+    "explanation": "Conductive hearing loss is the commonest and is usually acquired (e.g., otitis media).",
+    "learning_objective": "Differentiate hearing loss types",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q273",
+    "category": "paediatrics",
+    "subject": "nutrition",
+    "topic": "malnutrition",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a sign of severe acute malnutrition?",
+    "options": [
+      "Mid-upper arm circumference (MUAC) <11.5 cm",
+      "Normal MUAC",
+      "Weight gain",
+      "Good appetite"
+    ],
+    "correct_answer": 0,
+    "explanation": "MUAC <11.5 cm and bilateral oedema indicate severe acute malnutrition.",
+    "learning_objective": "Identify severe acute malnutrition",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q274",
+    "category": "paediatrics",
+    "subject": "respiratory",
+    "topic": "pneumonia",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which sign in a child indicates severe pneumonia per IMCI?",
+    "options": [
+      "Chest indrawing",
+      "Mild cough",
+      "Runny nose",
+      "Sneezing"
+    ],
+    "correct_answer": 0,
+    "explanation": "Chest indrawing, stridor, general danger signs indicate severe pneumonia.",
+    "learning_objective": "Apply IMCI pneumonia classification",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q275",
+    "category": "paediatrics",
+    "subject": "emergencies",
+    "topic": "burns",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "In a child with burns, what is the priority?",
+    "options": [
+      "Assess airway and breathing",
+      "Give food",
+      "Apply butter",
+      "Ignore airway"
+    ],
+    "correct_answer": 0,
+    "explanation": "ABC assessment is priority; airway in facial/smoke injury.",
+    "learning_objective": "Prioritise paediatric burn care",
+    "reference": "Paediatrics 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q276",
+    "category": "pharmacology",
+    "subject": "antibiotics",
+    "topic": "cephalosporins",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Cephalosporins are contraindicated in:",
+    "options": [
+      "Penicillin/cephalosporin allergy",
+      "Malaria",
+      "Anaemia",
+      "Asthma"
+    ],
+    "correct_answer": 0,
+    "explanation": "Hypersensitivity to penicillins or cephalosporins is a contraindication.",
+    "learning_objective": "Know cephalosporin contraindications",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q277",
+    "category": "pharmacology",
+    "subject": "antibiotics",
+    "topic": "gentamicin",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which major toxicity is associated with gentamicin?",
+    "options": [
+      "Nephrotoxicity and ototoxicity",
+      "Hepatotoxicity only",
+      "Skin pigmentation",
+      "Weight gain"
+    ],
+    "correct_answer": 0,
+    "explanation": "Gentamicin can cause nephrotoxicity and ototoxicity; monitor renal function and hearing.",
+    "learning_objective": "Know gentamicin adverse effects",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q278",
+    "category": "pharmacology",
+    "subject": "antibiotics",
+    "topic": "metronidazole",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Which adverse effect is associated with metronidazole?",
+    "options": [
+      "Disulfiram-like reaction with alcohol",
+      "Hair loss",
+      "Blue urine only",
+      "Weight gain"
+    ],
+    "correct_answer": 0,
+    "explanation": "Alcohol causes disulfiram-like reaction with metronidazole.",
+    "learning_objective": "Know metronidazole precautions",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q279",
+    "category": "pharmacology",
+    "subject": "antimalarials",
+    "topic": "artemether-lumefantrine",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which antimalarial combination is first-line for uncomplicated malaria in Uganda?",
+    "options": [
+      "Chloroquine + primaquine",
+      "Artemether-lumefantrine (ACT)",
+      "Quinine alone",
+      "Sulfadoxine alone"
+    ],
+    "correct_answer": 1,
+    "explanation": "Artemether-lumefantrine is first-line ACT in Uganda.",
+    "learning_objective": "Know first-line ACT",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q280",
+    "category": "pharmacology",
+    "subject": "antimalarials",
+    "topic": "artesunate",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which drug is first-line for severe malaria?",
+    "options": [
+      "Parenteral artesunate",
+      "Oral chloroquine",
+      "Topical artemether",
+      "Ivermectin"
+    ],
+    "correct_answer": 0,
+    "explanation": "Parenteral artesunate is first-line for severe malaria.",
+    "learning_objective": "Know severe malaria treatment",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q281",
+    "category": "pharmacology",
+    "subject": "anti-tb",
+    "topic": "isoniazid",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which adverse effect is associated with isoniazid?",
+    "options": [
+      "Peripheral neuropathy and hepatotoxicity",
+      "Nephrotoxicity only",
+      "Ototoxicity",
+      "Weight gain"
+    ],
+    "correct_answer": 0,
+    "explanation": "Isoniazid causes peripheral neuropathy and hepatotoxicity; give pyridoxine.",
+    "learning_objective": "Know isoniazid side effects",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q282",
+    "category": "pharmacology",
+    "subject": "anti-tb",
+    "topic": "rifampicin",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which body fluid colour change is expected with rifampicin?",
+    "options": [
+      "Urine, sweat and tears turn orange",
+      "Turn blue",
+      "Turn green",
+      "Turn pink"
+    ],
+    "correct_answer": 0,
+    "explanation": "Rifampicin turns urine, sweat and tears orange-red; counsel patient.",
+    "learning_objective": "Know rifampicin counselling point",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q283",
+    "category": "pharmacology",
+    "subject": "cardio",
+    "topic": "digoxin",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which electrolyte imbalance increases digoxin toxicity?",
+    "options": [
+      "Hypokalaemia",
+      "Hyperkalaemia",
+      "Hypernatraemia",
+      "Hypercalcaemia only"
+    ],
+    "correct_answer": 0,
+    "explanation": "Hypokalaemia increases digoxin toxicity risk.",
+    "learning_objective": "Know digoxin-toxicity risk factor",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q284",
+    "category": "pharmacology",
+    "subject": "cardio",
+    "topic": "furosemide",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which adverse effect is common with furosemide?",
+    "options": [
+      "Hypokalaemia",
+      "Hyperkalaemia",
+      "Weight gain",
+      "Hypertension"
+    ],
+    "correct_answer": 0,
+    "explanation": "Furosemide causes hypokalaemia; monitor potassium.",
+    "learning_objective": "Know loop diuretic side effect",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q285",
+    "category": "pharmacology",
+    "subject": "cardio",
+    "topic": "atenolol",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which condition is a contraindication for beta blockers?",
+    "options": [
+      "Severe asthma and heart block",
+      "Hypertension",
+      "Angina",
+      "Tachycardia"
+    ],
+    "correct_answer": 0,
+    "explanation": "Beta blockers are contraindicated in severe asthma and heart block.",
+    "learning_objective": "Know beta-blocker contraindications",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q286",
+    "category": "pharmacology",
+    "subject": "cardio",
+    "topic": "enalapril",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which side effect is characteristic of ACE inhibitors?",
+    "options": [
+      "Persistent dry cough",
+      "Hair loss",
+      "Constipation",
+      "Blue urine"
+    ],
+    "correct_answer": 0,
+    "explanation": "ACE inhibitors cause persistent dry cough and risk angioedema/hyperkalaemia.",
+    "learning_objective": "Know ACE inhibitor side effect",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q287",
+    "category": "pharmacology",
+    "subject": "endocrine",
+    "topic": "metformin",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "When should metformin be avoided?",
+    "options": [
+      "Severe renal impairment and metabolic acidosis",
+      "Type 2 diabetes",
+      "Obesity",
+      "Normal renal function"
+    ],
+    "correct_answer": 0,
+    "explanation": "Metformin is avoided in severe renal impairment and metabolic acidosis.",
+    "learning_objective": "Know metformin contraindications",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q288",
+    "category": "pharmacology",
+    "subject": "endocrine",
+    "topic": "insulin",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a major adverse effect of insulin?",
+    "options": [
+      "Hypoglycaemia",
+      "Hyperglycaemia",
+      "Weight loss",
+      "Hypertension"
+    ],
+    "correct_answer": 0,
+    "explanation": "Hypoglycaemia is the main acute risk of insulin therapy.",
+    "learning_objective": "Know insulin adverse effect",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q289",
+    "category": "pharmacology",
+    "subject": "cns",
+    "topic": "diazepam",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a major risk of IV diazepam?",
+    "options": [
+      "Respiratory depression",
+      "Hyperactivity",
+      "Weight gain",
+      "Constipation"
+    ],
+    "correct_answer": 0,
+    "explanation": "Respiratory depression can occur; have resuscitation equipment ready.",
+    "learning_objective": "Know diazepam risk",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q290",
+    "category": "pharmacology",
+    "subject": "cns",
+    "topic": "haloperidol",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which side effect is associated with typical antipsychotics like haloperidol?",
+    "options": [
+      "Extrapyramidal symptoms",
+      "Improved mood only",
+      "Weight loss",
+      "No side effects"
+    ],
+    "correct_answer": 0,
+    "explanation": "Extrapyramidal symptoms (tremor, rigidity, dystonia) are common with typical antipsychotics.",
+    "learning_objective": "Know antipsychotic side effects",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q291",
+    "category": "pharmacology",
+    "subject": "cns",
+    "topic": "amitriptyline",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which side effect is common with amitriptyline?",
+    "options": [
+      "Dry mouth, sedation and urinary retention",
+      "Diarrhoea",
+      "Hair loss",
+      "High fever only"
+    ],
+    "correct_answer": 0,
+    "explanation": "Tricyclics cause dry mouth, sedation, urinary retention, blurred vision.",
+    "learning_objective": "Know tricyclic side effects",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q292",
+    "category": "pharmacology",
+    "subject": "gi",
+    "topic": "omeprazole",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is the mechanism of omeprazole?",
+    "options": [
+      "Proton pump inhibitor reducing gastric acid",
+      "Antibiotic",
+      "Antihistamine",
+      "Anticoagulant"
+    ],
+    "correct_answer": 0,
+    "explanation": "Omeprazole inhibits the proton pump, reducing gastric acid secretion.",
+    "learning_objective": "Know omeprazole mechanism",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q293",
+    "category": "pharmacology",
+    "subject": "gi",
+    "topic": "ondansetron",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Ondansetron is used to treat:",
+    "options": [
+      "Nausea and vomiting",
+      "Bacterial infection",
+      "Hypertension",
+      "Anaemia"
+    ],
+    "correct_answer": 0,
+    "explanation": "Ondansetron is a 5-HT3 antagonist antiemetic.",
+    "learning_objective": "Know ondansetron use",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q294",
+    "category": "pharmacology",
+    "subject": "respiratory",
+    "topic": "salbutamol",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which side effect is common with salbutamol?",
+    "options": [
+      "Tremor and tachycardia",
+      "Bradycardia",
+      "Hypertension only",
+      "Constipation"
+    ],
+    "correct_answer": 0,
+    "explanation": "Salbutamol can cause tremor, tachycardia, palpitations.",
+    "learning_objective": "Know salbutamol side effects",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q295",
+    "category": "pharmacology",
+    "subject": "vaccines",
+    "topic": "tetanus-toxoid",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "Tetanus toxoid is given to:",
+    "options": [
+      "Pregnant women and wound patients to prevent tetanus",
+      "Treat malaria",
+      "Cure tuberculosis",
+      "Prevent diabetes"
+    ],
+    "correct_answer": 0,
+    "explanation": "Tetanus toxoid prevents tetanus in pregnancy and wound care.",
+    "learning_objective": "Know tetanus toxoid use",
+    "reference": "Pharmacology 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q296",
+    "category": "mental-health",
+    "subject": "counselling",
+    "topic": "guidance",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What is counselling?",
+    "options": [
+      "A helping relationship enabling informed decisions",
+      "Giving commands",
+      "Punishing clients",
+      "Ignoring feelings"
+    ],
+    "correct_answer": 0,
+    "explanation": "Counselling is a helping relationship enabling people to make informed decisions.",
+    "learning_objective": "Define counselling",
+    "reference": "Counselling 3.1",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q297",
+    "category": "mental-health",
+    "subject": "counselling",
+    "topic": "skills",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a core counselling skill?",
+    "options": [
+      "Active listening and empathy",
+      "Interrupting",
+      "Judging",
+      "Ignoring client"
+    ],
+    "correct_answer": 0,
+    "explanation": "Active listening, empathy, questioning and summarising are core skills.",
+    "learning_objective": "List counselling skills",
+    "reference": "Counselling 3.1",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q298",
+    "category": "mental-health",
+    "subject": "counselling",
+    "topic": "ethics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What is an ethical principle in counselling?",
+    "options": [
+      "Confidentiality",
+      "Gossiping",
+      "Breaking trust",
+      "Judging client"
+    ],
+    "correct_answer": 0,
+    "explanation": "Confidentiality, respect, non-judgement and competence are ethical principles.",
+    "learning_objective": "State ethical principles in counselling",
+    "reference": "Counselling 3.1",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q299",
+    "category": "community-health",
+    "subject": "occupational",
+    "topic": "hazards",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which is a biological occupational hazard?",
+    "options": [
+      "Noise",
+      "Bloodborne pathogens",
+      "Poor lighting",
+      "Repetitive movement"
+    ],
+    "correct_answer": 1,
+    "explanation": "Biological hazards include bloodborne pathogens, bacteria, viruses.",
+    "learning_objective": "Classify occupational hazards",
+    "reference": "Occupational Health 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q300",
+    "category": "community-health",
+    "subject": "occupational",
+    "topic": "ppe",
+    "difficulty": "easy",
+    "type": "mcq",
+    "question": "What is the purpose of PPE at the workplace?",
+    "options": [
+      "Protect worker from hazards",
+      "Increase exposure",
+      "Replace training",
+      "Ignore risks"
+    ],
+    "correct_answer": 0,
+    "explanation": "PPE protects workers from physical, chemical, biological hazards.",
+    "learning_objective": "State purpose of PPE",
+    "reference": "Occupational Health 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q301",
+    "category": "community-health",
+    "subject": "occupational",
+    "topic": "waste",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "How should sharps waste be disposed?",
+    "options": [
+      "In puncture-proof sharps container",
+      "In ordinary bin",
+      "On floor",
+      "In water"
+    ],
+    "correct_answer": 0,
+    "explanation": "Sharps must be placed in puncture-proof, labelled sharps containers.",
+    "learning_objective": "State sharps disposal method",
+    "reference": "Occupational Health 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q302",
+    "category": "community-health",
+    "subject": "occupational",
+    "topic": "injection-safety",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "Which practice ensures injection safety?",
+    "options": [
+      "Reuse needles",
+      "Recap needles",
+      "Use sterile single-use needle and syringe",
+      "Share syringes"
+    ],
+    "correct_answer": 2,
+    "explanation": "Use sterile single-use needle and syringe for every injection.",
+    "learning_objective": "State injection safety rule",
+    "reference": "Occupational Health 2.2",
+    "review_status": "needs-medical-review"
+  },
+  {
+    "id": "q303",
+    "category": "community-health",
+    "subject": "occupational",
+    "topic": "workers-compensation",
+    "difficulty": "medium",
+    "type": "mcq",
+    "question": "What does Workers' Compensation Act cover?",
+    "options": [
+      "Compensation for workplace injuries/illness",
+      "Only holidays",
+      "Only salary increase",
+      "Only health insurance"
+    ],
+    "correct_answer": 0,
+    "explanation": "Workers' compensation compensates workplace injuries and diseases.",
+    "learning_objective": "Know Workers' Compensation coverage",
+    "reference": "Occupational Health 2.2",
+    "review_status": "needs-medical-review"
   }
 ]
